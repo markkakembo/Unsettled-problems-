@@ -1,0 +1,11 @@
+name: Result
+description: Report an attempt at a listed question, including one that failed
+title: "Result: "
+labels: [result]
+body:
+  - {type: input, id: question, attributes: {label: Question ID, description: "The part after #q- in the page address, for example meroitic"}, validations: {required: true}}
+  - {type: dropdown, id: verdict, attributes: {label: Your verdict, options: [Settled, Narrowed, Reframed, Did not hold]}, validations: {required: true}}
+  - {type: textarea, id: claim, attributes: {label: "What did you find?"}, validations: {required: true}}
+  - {type: textarea, id: evidence, attributes: {label: Evidence, description: "Links, shelf marks or a repository, one per line"}, validations: {required: true}}
+  - {type: textarea, id: wrong, attributes: {label: "What would show this is wrong?"}, validations: {required: true}}
+  - {type: textarea, id: ai, attributes: {label: "What did AI do, and what did a person check?"}, validations: {required: true}}

@@ -1,0 +1,10 @@
+name: New question or better test
+description: Propose a question, or fix a test that is unfair to one side
+title: "Proposal: "
+labels: [proposal]
+body:
+  - {type: textarea, id: question, attributes: {label: The question, description: "For a better test, give the question ID"}, validations: {required: true}}
+  - {type: textarea, id: sides, attributes: {label: "Who disagrees, and about what?"}, validations: {required: true}}
+  - {type: textarea, id: test, attributes: {label: "What would settle it?", description: At least two conditions a neutral person could check}, validations: {required: true}}
+  - {type: textarea, id: not, attributes: {label: "What would not count?"}, validations: {required: true}}
+  - {type: textarea, id: sources, attributes: {label: Sources, description: One link per line}, validations: {required: true}}

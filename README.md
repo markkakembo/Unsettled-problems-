@@ -1,0 +1,30 @@
+# Unsettled
+
+Open questions in history, literature, philosophy and psychology, each with a written test for what would settle it.
+
+## Run it
+
+Open `index.html` in a browser. There is no build step.
+
+| File | What it holds |
+|---|---|
+| `questions.js` | All the questions, their tests and sources. Edit this to add or fix one. |
+| `app.js` | Matching, saving, pages and the agent brief |
+| `style.css` | Colours and layout |
+| `tests/site.test.js` | Browser tests: `node tests/site.test.js` (needs Playwright) |
+
+## What readers save
+
+Interests, saved questions, progress and notes go to a private per-person store when the site runs on claude.ai and the reader is signed in. Anywhere else they stay in that browser.
+
+## Adding a question
+
+A question belongs here if informed people disagree about it and a neutral person could check the test. Each one needs at least two conditions that would settle it, one tempting argument that would not count, and sources that open.
+
+## Known limits
+
+- The tests are first drafts, prepared with AI help. No specialist has reviewed them.
+- Sources were checked through search listings and abstracts on 22 December 2026, not read in full.
+- No results have been submitted or judged.
+
+The format was inspired by [Left to Solve](https://lefttosolve.com/), which does this for mathematics. The projects are not affiliated.
