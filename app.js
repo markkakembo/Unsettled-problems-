@@ -15,7 +15,7 @@ const item=id=>me.items[id]||{},prefs=()=>({fields:[],ways:[],places:[],name:'',
 const push=async k=>{if(!col)return;if(busy[k]){again[k]=1;return}busy[k]=1;
  try{do{again[k]=0;await col.doc(k).set({...(k==='prefs'?me.prefs:item(k))})}while(again[k]);me.dirty=me.dirty.filter(x=>x!==k);local()}
  catch{where='browser'}finally{busy[k]=0;told()}};
-const put=(k,v)=>{if(k==='prefs')me.prefs={...me.prefs,...v};else me.items[k]={...item(k),...v};if(!me.dirty.includes(k))me.dirty.push(k);local();push(k)};
+const put=(k,v)=>{if(k==='prefs')me.prefs={...me.prefs,...v};else me.items[k]={...item(k),...v};if(!me.dirty.includes(k))me.dirty.push(k);local();push(k);badge()};
 const WHERE={account:'Saved privately to your Claude account.',browser:'Saved in this browser only.',none:'This browser is blocking storage, so changes will be lost when you leave.'};
 const told=()=>document.querySelectorAll('.where').forEach(e=>e.textContent=WHERE[where]);
 (async()=>{try{const [db,user]=await Promise.all([self.claude?.use?.('db'),self.claude?.use?.('user')]),id=await user?.id();if(!db||!id)return;
@@ -77,7 +77,7 @@ let editing=false;
 const chip=(n,v,l,on,c='')=>`<label class="chip ${c}" style="margin:0"><input type="checkbox" id="${n}-${v}" name="${n}" value="${v}" ${on?'checked':''}>${l}</label>`;
 const fillSetup=()=>{const p=prefs();$('c-fields').innerHTML=F.map(f=>chip('fields',f,cap(f),p.fields.includes(f),f)).join('');$('c-ways').innerHTML=[1,3,2,4].map(w=>chip('ways',w,W[w],p.ways.includes(w))).join('');$('c-places').innerHTML=PLACES.map(w=>chip('places',w,w,p.places.includes(w))).join('');$('name').value=p.name};
 $('setup').addEventListener('submit',e=>{e.preventDefault();const d=n=>[...document.querySelectorAll(`[name=${n}]:checked`)].map(x=>x.value),fields=d('fields'),ways=d('ways').map(Number),places=d('places');put('prefs',{fields,ways,places,name:$('name').value.trim(),set:true});editing=false;tab=chose()?'you':'all';refresh();$('questions').scrollIntoView()});
-const hero=()=>{const p=prefs(),on=p.set&&!editing;$('match').hidden=on;$('mine').hidden=!on;$('start-row').hidden=on;$('sub').hidden=on;$('hello').textContent=p.set&&p.name?`Welcome, ${p.name}`:'The world’s open questions, each with a test for settling it';if(!on)return;
+const hero=()=>{const p=prefs(),on=p.set&&!editing;$('match').hidden=on;$('mine').hidden=!on;$('gomatch').hidden=on;$('sub').hidden=on;$('hello').textContent=p.set&&p.name?`Welcome, ${p.name}`:'Travel the world through questions nobody has settled';if(!on)return;
  const l=byId(me.last),top=(chose()?forYou():Q).find(q=>q.id!==me.last);
  $('mine').innerHTML=(l?`<h2>Pick up where you left off</h2><p class="top"><a href="#q-${l.id}">${esc(l.t)}</a></p><p>${STAGE[item(l.id).stage||0]}${item(l.id).note?', with notes':''}</p>`:'')+(top?`<h2 ${l?'style="margin-top:20px"':''}>${why(top)?'Your best match':'A place to start'}</h2><p class="top"><a href="#q-${top.id}">${esc(top.t)}</a></p><p>${esc(why(top)||top.s)}</p>`:'')+`<div class="row"><a class="btn" href="#desk">Open my desk</a><button type="button" class="plain" id="edit">Change my interests</button></div>`;
  $('edit').onclick=()=>{editing=true;fillSetup();hero();$('match').scrollIntoView();$('setup').querySelector('input').focus({preventScroll:true})}};
@@ -98,12 +98,13 @@ for(const i of['find','field','region','check'])$(i).addEventListener('input',li
 
 // ---------- One question ----------
 let open='',timer=0;
+const hunchBox=q=>{const h=trip.hunch(q.id);return h?`<div><h2>Your answer on the journey</h2><p><b>${esc(h.t)}</b> (${h.sure})</p><p style="margin:0">To weigh against it: ${esc(h.doubt)}</p></div>\n`:''};
 const show=q=>{open=q.id;const it=item(q.id),next=ranked().map(x=>x[0]).filter(x=>x.id!==q.id&&!item(x.id).stage).sort((a,b)=>score(b)+(b.f===q.f)-score(a)-(a.f===q.f)).slice(0,3);
 $('v-question').innerHTML=`<div class="band ${q.f}"><div class="w split"><div><a href="#questions">All questions</a><h1 tabindex="-1">${esc(q.t)}</h1><p>${esc(q.s)}</p><div class="row">${knots(q)}<span id="sv">${saveBtn(q)}</span></div></div>${art(q)}</div></div>
 <section><div class="w q"><main><h2>Why it matters</h2><p>${esc(q.w)}</p><h2>What is known</h2>${q.k.map(x=>`<p>${esc(x)}</p>`).join('')}<h2>What would settle it</h2><ol>${q.y.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><h2>What would not count</h2><p>${esc(q.n)}</p><h2>A good first step</h2><p>${esc(q.d)}</p><h2>Sources</h2><ul>${q.r.map(x=>`<li><a href="${esc(x[1])}">${esc(x[0])}</a></li>`).join('')}</ul></main>
 <aside><div><h2>Your progress</h2><label for="stage" style="margin-top:0">Where are you with this?</label><select id="stage">${STAGE.map((s,i)=>`<option value="${i}">${s}</option>`).join('')}</select><label for="note">Your notes</label><textarea id="note" rows="6" maxlength="20000" placeholder="Ideas, doubts, things to look up"></textarea><p class="msg where" role="status">${WHERE[where]}</p></div>
 <div><h2>Give it to an agent</h2><p>The brief holds the test, the sources and the rules.</p><label class="tick"><input type="checkbox" id="mineb" checked>Add my notes and how I like to work</label><button id="cb">Copy the brief</button><p class="msg" id="cm" role="status"></p><pre id="cp" hidden tabindex="0"></pre></div>
-<div><h2>Where the evidence is</h2><p style="margin:0">${esc(q.p)}</p></div>
+${hunchBox(q)}<div><h2>Where the evidence is</h2><p style="margin:0">${esc(q.p)}</p>${JOURNEY.atlas[q.id]?`<p style="margin:10px 0 0">${esc(JOURNEY.atlas[q.id])}</p><p style="margin:10px 0 0"><a href="${ATLAS}">Open the Ubuntu Atlas</a></p>`:''}</div>
 <div><h2>How it is checked</h2>${knots(q)}<p style="margin:8px 0 0">${esc(K[q.c][1])}</p></div></aside></div>
 <div class="w"><p style="margin-top:20px"><a class="btn" href="#contribute" id="rep">Write up a result</a></p></div></section>
 <section class="tint"><div class="w"><h2>Where to go next</h2><ul class="cards">${next.map(card).join('')}</ul></div></section>`;
@@ -118,7 +119,7 @@ me.last=q.id;local()};
 const desk=()=>{const p=prefs(),s=saved(),g=[2,1,0,3].map(n=>[n,s.filter(q=>(item(q.id).stage||0)===n)]).filter(x=>x[1].length);
 $('v-desk').innerHTML=`<section><div class="w"><h1 tabindex="-1">${p.name?esc(p.name)+'’s desk':'My desk'}</h1><p style="margin-top:14px">${s.length?`${s.length} question${s.length>1?'s':''} on your desk, ${s.filter(q=>item(q.id).stage===3).length} finished.`:'Nothing here yet. Save a question, set its progress or write a note, and it will appear here.'} <span class="where">${WHERE[where]}</span></p>${s.length?'':'<a class="btn" href="#questions">Pick a question</a>'}
 ${g.map(([n,qs])=>`<h2 style="margin-top:32px">${n?STAGE[n]:'Saved for later'}</h2><ul class="cards">${qs.map(q=>card(q).replace('<div class="foot">',(item(q.id).note?`<p class="note"><b>Notes:</b> ${esc(item(q.id).note.slice(0,220))}${item(q.id).note.length>220?'…':''}</p>`:'')+'<div class="foot">')).join('')}</ul>`).join('')}</div></section>
-<section class="tint"><div class="w"><h2>What we know about you</h2><p style="margin-top:12px">${p.set?`Interests: ${p.fields.join(', ')||'none chosen'}. Ways of working: ${p.ways.map(w=>W[w].toLowerCase()).join(', ')||'none chosen'}. Places: ${p.places.join(', ')||'none chosen'}.`:'You have not chosen any interests yet.'} This only changes the order of questions and what goes in your briefs.</p><div class="row"><a class="btn" href="#match" id="chg">${p.set?'Change my interests':'Choose my interests'}</a>${p.set||s.length?'<button type="button" class="plain" id="wipe">Delete everything I saved</button>':''}</div><p class="msg" id="wm" role="status"></p></div></section>`;
+<section class="tint"><div class="w"><h2>What we know about you</h2><p style="margin-top:12px">${p.set?`Interests: ${p.fields.join(', ')||'none chosen'}. Ways of working: ${p.ways.map(w=>W[w].toLowerCase()).join(', ')||'none chosen'}. Places: ${p.places.join(', ')||'none chosen'}.`:'You have not chosen any interests yet.'} This only changes the order of questions and what goes in your briefs. Your answers on the journey are saved here too.</p><div class="row"><a class="btn" href="#match" id="chg">${p.set?'Change my interests':'Choose my interests'}</a>${p.set||s.length||p.step?'<button type="button" class="plain" id="wipe">Delete everything I saved</button>':''}</div><p class="msg" id="wm" role="status"></p></div></section>`;
 $('chg').onclick=()=>{editing=true;fillSetup()};
 if($('wipe'))$('wipe').onclick=async e=>{const b=e.currentTarget;if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Yes, delete my notes, progress and interests';$('wm').textContent='This cannot be undone.';return}
  b.disabled=true;try{if(col)for(const k of['prefs',...Object.keys(me.items)])await col.doc(k).delete();me={prefs:{},items:{},dirty:[],last:''};local();editing=false;tab='all';fillSetup();refresh()}catch{b.disabled=false;$('wm').textContent='Some of it could not be deleted. Check your connection and try again.'}}};
@@ -132,10 +133,11 @@ $('copyout').onclick=()=>copy($('outt').textContent,$('outm'));
 // ---------- Routing and refresh ----------
 const badge=()=>{const n=saved().length;$('badge').hidden=!n;$('badge').textContent=n};
 let view='home';
-const refresh=()=>{badge();if(!editing){if(!$('setup').contains(document.activeElement)||prefs().set)hero()}khipu();$('capt').textContent=CAP();list();if(view==='desk')desk();
+let live=true;const trip=makeTrip({$,esc,byId,item,put,prefs,art,knots,copy,isOn:()=>live});
+const refresh=()=>{badge();if(!editing){if(!$('setup').contains(document.activeElement)||prefs().set)hero()}khipu();$('capt').textContent=CAP();list();$('gotrip').textContent=trip.label();if(view==='journey')trip.refresh();if(view==='desk')desk();
  if(view==='question'){const q=byId(open),it=item(open);$('sv').innerHTML=saveBtn(q);if(document.activeElement!==$('stage'))$('stage').value=it.stage||0;if(document.activeElement!==$('note'))$('note').value=it.note||''}told()};
-const route=first=>{if(view==='question')$('note')?.onblur();const h=location.hash.slice(1),q=h.startsWith('q-')&&byId(h.slice(2));view=q?'question':['desk','how','contribute'].includes(h)?h:'home';
- for(const v of['home','question','desk','how','contribute'])$('v-'+v).hidden=v!==view;if(q)show(q);else open='';refresh();if(view==='home')hero();
+const route=first=>{if(view==='question')$('note')?.onblur();const h=location.hash.slice(1),q=h.startsWith('q-')&&byId(h.slice(2));view=q?'question':['journey','desk','how','contribute'].includes(h)?h:'home';
+ for(const v of['home','journey','question','desk','how','contribute'])$('v-'+v).hidden=v!==view;if(q)show(q);else open='';if(view==='journey')trip.open();else trip.leave();refresh();if(view==='home')hero();
  document.querySelectorAll('header a').forEach(a=>a.getAttribute('href')==='#'+h&&!a.classList.contains('logo')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  if(h==='questions'||h==='match')$(h).scrollIntoView();else{scrollTo(0,0);if(first!==true)$('v-'+view).querySelector('h1')?.focus({preventScroll:true})}};
 addEventListener('hashchange',route);addEventListener('pagehide',()=>{if(view==='question')$('note')?.onblur()});
@@ -143,7 +145,7 @@ addEventListener('claude:export',e=>e.detail.setRows('#list',Q.map(q=>({Question
 // ---------- Globe and movement ----------
 const spots=Q.filter(q=>q.at),globe=makeGlobe($('globe'),{pins:spots,onOpen:id=>location.hash='q-'+id,onFocus:id=>{const q=byId(id);$('stopt').innerHTML=`<b>${esc(q.p)}</b><a href="#q-${id}">${esc(q.t)}</a>`}});
 const calm=matchMedia('(prefers-reduced-motion: reduce)');let still=null;try{still=localStorage.getItem('unsettled-still')}catch{}
-const motion=()=>{const on=still===null?!calm.matches:still==='0';document.documentElement.classList.toggle('still',!on);$('motion').textContent=on?'Pause motion':'Play motion';globe.play(on);return on};
+const motion=()=>{const on=still===null?!calm.matches:still==='0';document.documentElement.classList.toggle('still',!on);$('motion').textContent=on?'Pause motion':'Play motion';live=on;globe.play(on);if(view==='journey')trip.play(on);return on};
 $('motion').onclick=()=>{still=motion()?'1':'0';try{localStorage.setItem('unsettled-still',still)}catch{}motion()};calm.addEventListener('change',motion);
 $('prev').onclick=()=>globe.step(-1);$('nxt').onclick=()=>globe.step(1);
 {const best=forYou().find(q=>q.at);globe.start(Math.max(0,spots.indexOf(best||byId('ajami'))))}motion();
