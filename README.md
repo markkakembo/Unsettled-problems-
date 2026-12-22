@@ -9,6 +9,8 @@ Open `index.html` in a browser. There is no build step.
 | File | What it holds |
 |---|---|
 | `questions.js` | All the questions, their tests and sources. Edit this to add or fix one. |
+| `art.js` | One animated drawing per question |
+| `globe.js`, `land.js` | The turning globe and its coastlines (Natural Earth, public domain) |
 | `app.js` | Matching, saving, pages and the agent brief |
 | `style.css` | Colours and layout |
 | `tests/site.test.js` | Browser tests: `node tests/site.test.js` (needs Playwright) |
