@@ -31,3 +31,7 @@ A question belongs here if informed people disagree about it and a neutral perso
 - No results have been submitted or judged.
 
 The format was inspired by [Left to Solve](https://lefttosolve.com/), which does this for mathematics. The projects are not affiliated.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). Coastlines in `land.js` come from Natural Earth, which is in the public domain. Linked sources belong to their publishers.
