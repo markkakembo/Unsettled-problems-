@@ -40,5 +40,12 @@
       "checked": "summary only"
     }
   ],
-  "log": []
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "result",
+      "note": "Technical note: khipus that break the number rule cluster by museum and place of origin, not by recording team or region."
+    }
+  ]
 }

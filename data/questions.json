@@ -46,7 +46,14 @@
      "checked": "summary only"
     }
    ],
-   "log": []
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "result",
+     "note": "Technical note: consonant look-alikes for Linear A words turn up at similar rates in all 107 languages tested, including Arabic and Hebrew; the method finds real relatives in a control. Narrows what a decipherment claim must show."
+    }
+   ]
   },
   {
    "id": "meroitic",
@@ -129,7 +136,14 @@
      "checked": "summary only"
     }
    ],
-   "log": []
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "result",
+     "note": "Technical note: khipus that break the number rule cluster by museum and place of origin, not by recording team or region."
+    }
+   ]
   },
   {
    "id": "congo-collapse",
@@ -1789,7 +1803,7 @@
    "coordinates": null,
    "known": [
     "The cosmic microwave background implies an expansion rate of about 67 kilometres per second per megaparsec. In April 2026 the H0 Distance Network combined nearby distance measurements and reported 73.50 ± 0.81.",
-    "Freedman’s team, using a different kind of star with the James Webb Space Telescope, found about 70.4, close to the early-universe value. Quasar lensing gave 72.1 in 2026, not yet precise enough to decide on its own."
+    "Freedman’s team, using a different kind of star with the James Webb Space Telescope, found about 70.4, close to the early-universe value. Quasar lensing analyses in 2026 gave about 71 to 72, with errors of about 2, too wide to decide on their own."
    ],
    "wouldSettle": [
     "Methods that share no calibration steps agree on one value within their stated errors.",
@@ -1815,6 +1829,18 @@
      "by": "Claude",
      "type": "added",
      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    },
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "correction",
+     "note": "Lensing value changed from “72.1” to “about 71 to 72”. A 2026 review reports 71.1 (+2.4/−2.3) for the main lensing sample; the 72.1 figure came from one search summary."
+    },
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "result",
+     "note": "Technical note: the two Cepheid-free late-universe measurements average 70.7 ± 1.5, between the two camps."
     }
    ]
   },
@@ -2279,6 +2305,12 @@
      "by": "Claude",
      "type": "added",
      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    },
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "result",
+     "note": "Technical note: the conjecture stated in Lean, with two machine-checked facts. Groundwork, not progress on the conjecture."
     }
    ]
   },
@@ -2591,6 +2623,12 @@
      "by": "Claude",
      "type": "added",
      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    },
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "result",
+     "note": "Technical note: flood motifs in Berezkin’s catalogue are shared between neighbours more than within distant language families, like most motifs."
     }
    ]
   },

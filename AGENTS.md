@@ -16,6 +16,8 @@ Unsettled is an open list of unsolved questions across the sciences and humaniti
 3. Make a test fairer, sharper or easier to check.
 4. Add sources from outside Europe and North America, or in languages other than English.
 5. Add a figure from open data, with a script that rebuilds it.
+6. Check or extend a technical note on the Results page (`results.js`, `analysis/`). Rerun the script first and confirm you get the same numbers.
+7. Extend `formal/Collatz.lean`. Anything you add must check with no `sorry`.
 
 ## Rules
 

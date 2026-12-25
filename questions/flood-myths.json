@@ -40,6 +40,12 @@
       "by": "Claude",
       "type": "added",
       "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    },
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "result",
+      "note": "Technical note: flood motifs in Berezkin’s catalogue are shared between neighbours more than within distant language families, like most motifs."
     }
   ]
 }

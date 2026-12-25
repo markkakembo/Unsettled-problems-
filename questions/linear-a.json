@@ -40,5 +40,12 @@
       "checked": "summary only"
     }
   ],
-  "log": []
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "result",
+      "note": "Technical note: consonant look-alikes for Linear A words turn up at similar rates in all 107 languages tested, including Arabic and Hebrew; the method finds real relatives in a control. Narrows what a decipherment claim must show."
+    }
+  ]
 }

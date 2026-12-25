@@ -37,6 +37,12 @@
       "by": "Claude",
       "type": "added",
       "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    },
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "result",
+      "note": "Technical note: the conjecture stated in Lean, with two machine-checked facts. Groundwork, not progress on the conjecture."
     }
   ]
 }

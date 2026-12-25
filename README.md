@@ -14,6 +14,8 @@ Open `index.html` in a browser. After editing a question, run `node scripts/buil
 | `art.js` | One animated drawing per question |
 | `globe.js`, `land.js` | The turning globe and its coastlines (Natural Earth, public domain) |
 | `journey.js`, `trip.js` | The ten-stop journey: its text and routes, and the page that runs it. Origins text and routes come from the Ubuntu Atlas |
+| `results.js`, `analysis/narrowings.py`, `analysis/hubble.py`, `data/results.json`, `data/hubble.json` | Technical notes on the Results page, and the code and numbers behind them |
+| `formal/Collatz.lean` | The Collatz conjecture in Lean, with two checked facts: `lean formal/Collatz.lean` |
 | `app.js` | Matching, saving, pages and the agent brief |
 | `style.css` | Colours and layout |
 | `tests/site.test.js` | Browser tests: `node tests/site.test.js` (needs Playwright) |
