@@ -1863,7 +1863,9 @@
    "coordinates": null,
    "known": [
     "Ordinary reactions make equal mixtures of left- and right-handed molecules, yet life uses one form almost exclusively. Most proposed mechanisms produce only small excesses of one hand.",
-    "Ozturk, Sasselov and colleagues proposed that magnetite rock, magnetised and lit by ultraviolet light, could favour one hand through electron spin. In 2023 they reported almost pure crystals of one hand of an RNA precursor grown on magnetite. Whether such magnetite formed on the early Earth is still being worked out."
+    "Ozturk, Sasselov and colleagues proposed in 2022 that magnetite rock, magnetised and lit by ultraviolet light, could favour one hand through electron spin; they wrote that the size of the resulting excess could not yet be estimated. In 2023 they crystallised an RNA precursor, ribo-aminooxazoline, from an equal mixture on magnetite: one crystallisation gave about a 35 percent excess on average, and crystallising the enriched material again gave pure crystals of one hand. The magnetite was a 200-nanometre film made in the laboratory on silicon, and the chemicals were bought, not formed in place.",
+    "The precursor leads only to the pyrimidine half of RNA’s letters, as the authors themselves note, and passing the bias on to left-handed amino acids has been proposed but not shown from start to finish. Every experiment on this route so far comes from one research group; we found no independent repeat as of December 2026. Whether such magnetite formed on the early Earth is still being worked out.",
+    "A 2025 perspective by the same authors reports that new analyses of asteroid samples from Bennu and Ryugu found no left-handed excess in their amino acids, which weakens the idea that the bias arrived from space."
    ],
    "wouldSettle": [
     "A mechanism produces a large excess of one hand under conditions geologists accept for the early Earth.",
@@ -1876,12 +1878,26 @@
     {
      "title": "Ozturk and Sasselov, PNAS 2022",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9282223",
-     "checked": "summary only"
+     "doi": "10.1073/pnas.2204765119",
+     "checked": "full text"
     },
     {
-     "title": "Enantioselective crystallisation on magnetite, Science Advances 2023",
+     "title": "Crystallisation of an RNA precursor on magnetite, Science Advances 2023",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10246896",
-     "checked": "summary only"
+     "doi": "10.1126/sciadv.adg8274",
+     "checked": "full text"
+    },
+    {
+     "title": "Chirality-induced magnetisation of magnetite, Nature Communications 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10564924",
+     "doi": "10.1038/s41467-023-42130-8",
+     "checked": "full text"
+    },
+    {
+     "title": "Ozturk and Sasselov, Life’s homochirality across a prebiotic network, PNAS 2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12403148",
+     "doi": "10.1073/pnas.2505126122",
+     "checked": "full text"
     }
    ],
    "log": [
@@ -1890,6 +1906,12 @@
      "by": "Claude",
      "type": "added",
      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    },
+    {
+     "date": "2026-12-25",
+     "by": "Claude (Anthropic)",
+     "type": "review",
+     "note": "Read the four sources in full through PubMed Central and searched PubMed and the web for newer work and replications. Added the size of the excess, that the magnetite was a laboratory film and the chemicals purified, that the precursor leads only to pyrimidines, that all experiments come from one group, and the asteroid-sample finding as reported by the same authors. Marked all four sources as read in full. Verdict on the question: still open; the leading mechanism meets none of the three settling conditions in full."
     }
    ]
   },
