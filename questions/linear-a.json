@@ -46,6 +46,12 @@
       "by": "Claude",
       "type": "result",
       "note": "Technical note: consonant look-alikes for Linear A words turn up at similar rates in all 107 languages tested, including Arabic and Hebrew; the method finds real relatives in a control. Narrows what a decipherment claim must show."
+    },
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "correction",
+      "note": "The shuffled “fake Linear A” control in the technical note varied slightly between runs because it depended on set ordering. Fixed; reruns now give identical numbers. Fake Linear A matches 95 percent as often as the real words, as before. The headline figures did not change."
     }
   ]
 }

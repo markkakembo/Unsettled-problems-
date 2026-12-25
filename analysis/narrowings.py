@@ -36,7 +36,7 @@ def la_skeleton(w):
             if ch not in CLS: return None
             out.append(CLS[ch])
     return "".join(out)
-la = {w: la_skeleton(w) for w in words}
+la = {w: la_skeleton(w) for w in sorted(words)}  # sorted, so the shuffles below do not depend on set order
 la = {w: s for w, s in la.items() if s and len(s) >= 2}
 IPA = [("P", "pbfɸβ"), ("T", "tdθðʈɖ"), ("K", "kgqɢxɣχʁcɟ"), ("R", "rlɾɹɫʎʀɽɭ"), ("S", "szʃʒɕʑʂʐ"),
        ("M", "mɱ"), ("N", "nɲŋɳ"), ("W", "wvʋ"), ("J", "j")]
