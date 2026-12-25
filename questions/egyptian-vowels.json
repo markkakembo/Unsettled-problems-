@@ -1,0 +1,45 @@
+{
+  "id": "egyptian-vowels",
+  "order": 56,
+  "field": "language",
+  "check": "expert judgement",
+  "title": "How did ancient Egyptian sound?",
+  "summary": "Hieroglyphs leave out vowels. The pronunciation Egyptologists use is largely a modern convention.",
+  "whyItMatters": "Hearing the language as spoken would change how its poetry, names and grammar are read.",
+  "place": "Amarna, Egypt",
+  "region": "Africa",
+  "coordinates": [
+    27.6,
+    30.9
+  ],
+  "known": [
+    "Egyptian writing records consonants only. Vowels must be inferred, mainly from Coptic, the last stage of the language, and from Egyptian words written in Greek and in cuneiform.",
+    "The earliest vowel evidence, in New Kingdom cuneiform, differs sharply from Coptic, so the changes in between must be reconstructed. James Allen notes that the usual pronunciation of many Egyptian sounds rests on little more than scholarly convention."
+  ],
+  "wouldSettle": [
+    "A reconstruction predicts how Egyptian words will look in newly found foreign transcriptions, before they are read.",
+    "Specialists agree in advance how to weigh Coptic, cuneiform and comparative evidence."
+  ],
+  "wouldNotCount": "A pronunciation that simply follows Egyptological habit.",
+  "firstStep": "Collect every Egyptian word written in cuneiform with its Coptic descendant, and test one reconstruction on them.",
+  "sources": [
+    {
+      "title": "Allen, Ancient Egyptian Phonology, Cambridge excerpt",
+      "url": "https://assets.cambridge.org/97811087/07305/excerpt/9781108707305_excerpt.pdf",
+      "checked": "summary only"
+    },
+    {
+      "title": "Peust, Egyptian Phonology, 1999, Heidelberg",
+      "url": "https://digi.ub.uni-heidelberg.de/diglit/peust1999/0199",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

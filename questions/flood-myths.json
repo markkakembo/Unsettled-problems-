@@ -1,0 +1,45 @@
+{
+  "id": "flood-myths",
+  "order": 61,
+  "field": "myth",
+  "check": "expert judgement",
+  "title": "Why do so many cultures tell of a great flood?",
+  "summary": "From Mesopotamia to the Americas, floods destroy the world. One memory, borrowing, or many separate floods?",
+  "whyItMatters": "It tests whether myths carry history, and how far stories travel.",
+  "place": "Uruk, Iraq",
+  "region": "Asia",
+  "coordinates": [
+    31.3,
+    45.6
+  ],
+  "known": [
+    "The Mesopotamian flood stories in Atrahasis and Gilgamesh belong to one connected literary tradition. Flood stories elsewhere, such as in India and Mesoamerica, share only general features such as gods, boats and heavy rain.",
+    "Proposed real floods include a rapid filling of the Black Sea around 5600 BCE, suggested by Ryan and Pitman and still contested, and the rise in sea level after the Ice Age. Floods happen everywhere, so separate invention is also likely."
+  ],
+  "wouldSettle": [
+    "Flood motifs in large story databases, coded by people unaware of the hypotheses, are shown to cluster by descent or by geography.",
+    "A proposed real flood predicts which peoples should tell the story, and the pattern holds."
+  ],
+  "wouldNotCount": "Pointing to similar stories without testing whether chance or ordinary floods explain them.",
+  "firstStep": "Code the flood motifs in an existing folklore database and compare their spread with language family trees.",
+  "sources": [
+    {
+      "title": "Flood myth, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Flood_myth",
+      "checked": "summary only"
+    },
+    {
+      "title": "Why flood myths are so common, Big Think",
+      "url": "https://bigthink.com/high-culture/flood-myth-origin/",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

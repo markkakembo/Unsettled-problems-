@@ -1,0 +1,45 @@
+{
+  "id": "superconductor",
+  "order": 46,
+  "field": "chemistry",
+  "check": "new evidence",
+  "title": "Can a material superconduct at room temperature and normal pressure?",
+  "summary": "The record without high pressure rose to 151 kelvin in 2026. Room temperature is about 300.",
+  "whyItMatters": "Power lines without losses and cheaper medical scanners depend on it.",
+  "place": "Houston, USA",
+  "region": "Americas",
+  "coordinates": [
+    29.7,
+    -95.4
+  ],
+  "known": [
+    "In 2026 a University of Houston team reported superconductivity at 151 kelvin and ambient pressure in a mercury-based copper oxide, by applying pressure, cooling and then releasing it. The previous record of 133 kelvin had stood since 1993.",
+    "Hydrogen-rich compounds superconduct near room temperature, but only when squeezed to well over a million times atmospheric pressure. Two Nature papers from 2020 and 2023 claiming room-temperature or near-ambient superconductivity were retracted."
+  ],
+  "wouldSettle": [
+    "Zero resistance and the expulsion of magnetic fields are both shown at room temperature and ordinary pressure.",
+    "At least two independent laboratories reproduce it with samples they make themselves."
+  ],
+  "wouldNotCount": "A drop in resistance alone, or a result only the original group can produce.",
+  "firstStep": "Collect the claims of the past decade and record which of the two signatures each showed, and who repeated it.",
+  "sources": [
+    {
+      "title": "Ambient-pressure superconductivity record, University of Houston 2026",
+      "url": "https://www.uh.edu/news-events/stories/2026/march/03102026-ambient-pressure-superconductivity-record.php",
+      "checked": "summary only"
+    },
+    {
+      "title": "Room-temperature superconductor, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Room-temperature_superconductor",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

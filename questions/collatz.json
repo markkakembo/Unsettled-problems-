@@ -1,0 +1,42 @@
+{
+  "id": "collatz",
+  "order": 54,
+  "field": "mathematics",
+  "check": "proof checker",
+  "title": "Does every number reach 1 in the Collatz game?",
+  "summary": "Halve even numbers; triple odd ones and add one. Every number tried falls to 1. Nobody knows why.",
+  "whyItMatters": "A one-line rule that defeats mathematics shows how little we understand simple processes.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Every starting number below 2^71, about 2.4 × 10^21, has been checked and reaches 1 (Barina, 2025).",
+    "In 2019 Terence Tao proved that almost all starting numbers eventually fall below any slowly growing bound. He notes that a full proof remains well beyond current methods."
+  ],
+  "wouldSettle": [
+    "A proof that a proof assistant accepts.",
+    "Or a starting number that loops forever or grows without limit, confirmed independently."
+  ],
+  "wouldNotCount": "Checking more numbers, or an argument about what happens on average.",
+  "firstStep": "Formalise Tao’s 2019 result in Lean, so later work can build on a checked base.",
+  "sources": [
+    {
+      "title": "Tao, almost all Collatz orbits attain almost bounded values",
+      "url": "https://arxiv.org/abs/1909.03562v5",
+      "checked": "summary only"
+    },
+    {
+      "title": "Barina, verification up to 2^71, Journal of Supercomputing 2025",
+      "url": "https://link.springer.com/article/10.1007/s11227-025-07337-0",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

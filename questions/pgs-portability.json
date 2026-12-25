@@ -1,0 +1,42 @@
+{
+  "id": "pgs-portability",
+  "order": 50,
+  "field": "biology",
+  "check": "rerun the code",
+  "title": "Why do genetic risk scores work worse outside European ancestry?",
+  "summary": "Most genetic studies sampled people of European descent. How much of the loss is genetics and how much circumstance is unclear.",
+  "whyItMatters": "Using these scores in clinics could widen health gaps instead of closing them.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Polygenic scores add up thousands of small genetic effects to estimate risk. Most of the studies behind them sampled people of European ancestry, and Martin and colleagues warned in 2019 that clinical use could widen health disparities.",
+    "In 2023 Ding and colleagues found that accuracy falls steadily with genetic distance from the study sample: across 84 traits, by 14 percent on average from the closest to the furthest tenth of people even within one broad ancestry group. A 2025 preprint reports that social and economic measures explain differences in accuracy about as well as genetic distance."
+  ],
+  "wouldSettle": [
+    "Scores built from equally large samples in several ancestries are compared on the same traits.",
+    "The analysis separates genetic causes from differences in environment and measurement."
+  ],
+  "wouldNotCount": "Comparing accuracy between groups without allowing for how many people of each group were studied.",
+  "firstStep": "Repeat the 2023 analysis with social and economic measures added, and see how much each explains.",
+  "sources": [
+    {
+      "title": "Accuracy across the ancestry continuum, Nature 2023",
+      "url": "https://doi.org/10.1038/s41586-023-06079-4",
+      "checked": "summary only"
+    },
+    {
+      "title": "Martin and colleagues, Nature Genetics 2019",
+      "url": "https://doi.org/10.1038/s41588-019-0379-x",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

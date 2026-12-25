@@ -1,0 +1,42 @@
+{
+  "id": "genome-function",
+  "order": 49,
+  "field": "biology",
+  "check": "new evidence",
+  "title": "How much of our DNA does anything?",
+  "summary": "Estimates run from about 8 percent to 80 percent, depending on what counts as doing something.",
+  "whyItMatters": "It decides how to read the millions of DNA differences found in patients.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "In 2012 the ENCODE project reported that about 80 percent of the human genome shows some biochemical activity. In 2014 Rands and colleagues estimated that 8.2 percent is kept by natural selection.",
+    "Dan Graur argued from the number of harmful mutations each generation that the functional share probably lies between 10 and 15 percent, with 25 percent as an upper limit. Much of the disagreement is about how to define function."
+  ],
+  "wouldSettle": [
+    "Researchers agree in advance on a definition of function that can be measured.",
+    "Deleting or scrambling regions in cells or animals shows effects in the proportion each estimate predicts."
+  ],
+  "wouldNotCount": "Biochemical activity alone, since random DNA also gets read and bound.",
+  "firstStep": "Write the main definitions of function side by side, with the measurement each one implies.",
+  "sources": [
+    {
+      "title": "8.2% of our DNA is functional, University of Oxford",
+      "url": "https://ox.ac.uk/node/21908",
+      "checked": "summary only"
+    },
+    {
+      "title": "New limits to the functional genome, University of Houston",
+      "url": "https://www.uh.edu/news-events/stories/2017/july/07142017graur-functional-genome.php",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

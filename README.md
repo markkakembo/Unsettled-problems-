@@ -1,6 +1,6 @@
 # Unsettled
 
-Open questions in history, literature, philosophy and psychology, each with a written test for what would settle it.
+Unsolved questions across the sciences and humanities: history, literature, philosophy, psychology, physics, chemistry, biology, mathematics, language and myth, each with a written test for what would settle it.
 
 ## Run it
 
@@ -33,7 +33,7 @@ A question belongs here if informed people disagree about it and a neutral perso
 ## Known limits
 
 - The tests are first drafts, prepared with AI help. No specialist has reviewed them.
-- 15 of 92 sources have been compared with their full text. The rest were checked only through summaries, and each source says which.
+- Only 15 sources have been compared with their full text. The rest were checked only through summaries, and each source says which.
 - No results have been submitted or judged.
 
 The format was inspired by [Left to Solve](https://lefttosolve.com/), which does this for mathematics. The projects are not affiliated.

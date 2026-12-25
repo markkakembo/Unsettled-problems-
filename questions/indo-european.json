@@ -1,0 +1,45 @@
+{
+  "id": "indo-european",
+  "order": 58,
+  "field": "language",
+  "check": "new evidence",
+  "title": "Where did the Indo-European languages begin?",
+  "summary": "From English to Hindi, they are spoken by billions. Ancient DNA and linguistics point to different homelands.",
+  "whyItMatters": "It traces how a few communities’ speech came to cover much of Eurasia.",
+  "place": "Lower Volga, Russia",
+  "region": "Europe",
+  "coordinates": [
+    48.5,
+    45
+  ],
+  "known": [
+    "In 2025 Lazaridis and colleagues reported in Nature that ancient DNA traces the Yamnaya to a population of the Caucasus and lower Volga, whom they propose as the speakers of the shared ancestor of Anatolian and the other Indo-European languages, around 4400 to 4000 BCE. They accept that DNA cannot show what language people spoke.",
+    "In 2023 Heggarty and colleagues argued for an older homeland south of the Caucasus, more than 8,000 years ago, with a later branch onto the steppe. Heggarty called the 2025 steppe argument “smoke and mirrors”."
+  ],
+  "wouldSettle": [
+    "Independent language-dating methods and ancient DNA agree on a place and time, within stated ranges.",
+    "Words reconstructed for crops, animals and wheels match what archaeology finds at that place and time."
+  ],
+  "wouldNotCount": "Genetic ancestry alone. Genes and languages can spread separately.",
+  "firstStep": "List the reconstructed words for farming, wheels and animals, and check each against archaeological dates for both homelands.",
+  "sources": [
+    {
+      "title": "Lazaridis and colleagues, Nature 2025, author copy",
+      "url": "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2025_LazaridisPattersonAnthonyVyazov_IndoEuropean_Nature.pdf",
+      "checked": "summary only"
+    },
+    {
+      "title": "New Indo-European genetic evidence, Language Log",
+      "url": "https://languagelog.ldc.upenn.edu/nll/?p=68247",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

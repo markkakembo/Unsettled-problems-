@@ -1,0 +1,42 @@
+{
+  "id": "riemann",
+  "order": 52,
+  "field": "mathematics",
+  "check": "proof checker",
+  "title": "Is the Riemann hypothesis true?",
+  "summary": "Every one of the first 12 trillion zeros checked lies exactly where it should. That is not a proof.",
+  "whyItMatters": "It governs how the prime numbers are spread out, which much of number theory assumes.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "The hypothesis says all the non-trivial zeros of the zeta function lie on one line. It is one of the Clay Mathematics Institute’s Millennium Prize problems.",
+    "Platt and Trudgian verified with exact interval arithmetic that the first 12,363,153,437,138 zeros lie on the line. Computers can check zeros, but never all of them, and claimed proofs appear often without surviving scrutiny."
+  ],
+  "wouldSettle": [
+    "A proof accepted by a proof assistant, or by specialists after thorough checking.",
+    "Or a zero off the line, confirmed by an independent calculation."
+  ],
+  "wouldNotCount": "More zeros checked, however many.",
+  "firstStep": "Formalise the statement and the main known partial results in Lean, so any claimed proof can be checked against them.",
+  "sources": [
+    {
+      "title": "Platt and Trudgian, the Riemann hypothesis is true up to 3·10^12",
+      "url": "https://arxiv.org/pdf/2004.09765",
+      "checked": "summary only"
+    },
+    {
+      "title": "Riemann hypothesis, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

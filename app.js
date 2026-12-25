@@ -1,6 +1,6 @@
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),cap=s=>s[0].toUpperCase()+s.slice(1);
-const F=['history','literature','philosophy','psychology'],W={1:'Reading and argument',2:'Running studies',3:'Code and data',4:'Formal proofs'},PLACES=['Africa','Americas','Asia','Europe','Pacific'],STAGE=['Not started','Reading','Working on it','Finished'];
+const FN={history:'History',literature:'Literature',philosophy:'Philosophy',psychology:'Psychology',physics:'Physics',chemistry:'Chemistry',biology:'Biology and genomes',mathematics:'Mathematics',language:'Language and writing',myth:'Myth and folklore'},F=['history','literature','philosophy','psychology','physics','chemistry','biology','mathematics','language','myth'],W={1:'Reading and argument',2:'Running studies',3:'Code and data',4:'Formal proofs'},PLACES=['Africa','Americas','Asia','Europe','Pacific'],STAGE=['Not started','Reading','Working on it','Finished'];
 // Mix the four fields so the list does not open with ten questions from one of them.
 {const n={},o=new Map(Q.map(q=>[q,(n[q.f]=(n[q.f]||0)+1)*4+F.indexOf(q.f)]));Q.sort((a,b)=>o.get(a)-o.get(b))}
 const REPO='https://github.com/markkakembo/Unsettled-problems-',fileOf=q=>`${REPO}/blob/main/questions/${q.id}.json`,rawOf=q=>`https://raw.githubusercontent.com/markkakembo/Unsettled-problems-/main/questions/${q.id}.json`;
@@ -39,7 +39,7 @@ const chose=()=>{const p=prefs();return p.fields.length+p.ways.length+p.places.l
 const art=q=>`<svg class="art" viewBox="0 0 240 150" aria-hidden="true">${ART[q.id]}</svg>`;
 const knots=q=>`<span class="kn">${'<i></i>'.repeat(q.c)}${K[q.c][0]}</span>`;
 const saveBtn=q=>`<button type="button" class="save" data-save="${q.id}" aria-pressed="${!!item(q.id).saved}" aria-label="${item(q.id).saved?'Saved':'Save'}: ${esc(q.t)}">${item(q.id).saved?'Saved':'Save'}</button>`;
-const card=q=>{const st=item(q.id).stage;return`<li class="card ${q.f}">${art(q)}<b>${cap(q.f)}, ${q.g==='Worldwide'?'worldwide':esc(q.p)}${st?', '+STAGE[st].toLowerCase():''}</b><h3><a href="#q-${q.id}">${esc(q.t)}</a></h3><p>${esc(q.s)}</p>${why(q)?`<p class="why">${esc(why(q))}</p>`:''}<div class="foot">${knots(q)}${saveBtn(q)}</div></li>`};
+const card=q=>{const st=item(q.id).stage;return`<li class="card ${q.f}">${art(q)}<b>${FN[q.f]}, ${q.g==='Worldwide'?'worldwide':esc(q.p)}${st?', '+STAGE[st].toLowerCase():''}</b><h3><a href="#q-${q.id}">${esc(q.t)}</a></h3><p>${esc(q.s)}</p>${why(q)?`<p class="why">${esc(why(q))}</p>`:''}<div class="foot">${knots(q)}${saveBtn(q)}</div></li>`};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(!b)return;const id=b.dataset.save;put(id,{saved:!item(id).saved});refresh();document.querySelector(`[data-save="${id}"]`)?.focus()});
 const copy=async(t,m,pre)=>{try{await navigator.clipboard.writeText(t);m.textContent='Copied.'}catch{m.textContent='Copying was blocked. Select the text and copy it yourself.';if(pre){pre.hidden=false;pre.textContent=t}}};
 const brief=(q,mine)=>{const p=prefs(),n=item(q.id).note;return`Work on one open question: ${q.t}
@@ -81,7 +81,7 @@ TO SEND IT BACK
 // ---------- Home ----------
 let editing=false;
 const chip=(n,v,l,on,c='')=>`<label class="chip ${c}" style="margin:0"><input type="checkbox" id="${n}-${v}" name="${n}" value="${v}" ${on?'checked':''}>${l}</label>`;
-const fillSetup=()=>{const p=prefs();$('c-fields').innerHTML=F.map(f=>chip('fields',f,cap(f),p.fields.includes(f),f)).join('');$('c-ways').innerHTML=[1,3,2,4].map(w=>chip('ways',w,W[w],p.ways.includes(w))).join('');$('c-places').innerHTML=PLACES.map(w=>chip('places',w,w,p.places.includes(w))).join('');$('name').value=p.name};
+const fillSetup=()=>{const p=prefs();$('c-fields').innerHTML=F.map(f=>chip('fields',f,FN[f],p.fields.includes(f),f)).join('');$('c-ways').innerHTML=[1,3,2,4].map(w=>chip('ways',w,W[w],p.ways.includes(w))).join('');$('c-places').innerHTML=PLACES.map(w=>chip('places',w,w,p.places.includes(w))).join('');$('name').value=p.name};
 $('setup').addEventListener('submit',e=>{e.preventDefault();const d=n=>[...document.querySelectorAll(`[name=${n}]:checked`)].map(x=>x.value),fields=d('fields'),ways=d('ways').map(Number),places=d('places');put('prefs',{fields,ways,places,name:$('name').value.trim(),set:true});editing=false;tab=chose()?'you':'all';refresh();$('questions').scrollIntoView()});
 const hero=()=>{const p=prefs(),on=p.set&&!editing;$('match').hidden=on;$('mine').hidden=!on;$('gomatch').hidden=on;$('sub').hidden=on;$('hello').textContent=p.set&&p.name?`Welcome, ${p.name}`:'Travel the world through questions nobody has settled';if(!on)return;
  const l=byId(me.last),top=(chose()?forYou():Q).find(q=>q.id!==me.last);
@@ -130,7 +130,7 @@ if($('wipe'))$('wipe').onclick=async e=>{const b=e.currentTarget;if(!b.dataset.s
 const kind=()=>{const k=$('kind').value;$('pickrow').hidden=k==='question';const T={result:['What did you find?','One or two sentences, then your verdict: settled, narrowed, reframed or did not hold.'],question:['What is the question, and what would settle it?','Name who disagrees, and give at least two conditions a neutral person could check.'],test:['What should the test say instead?','Say which side the current test is unfair to.']}[k];$('claimt').textContent=T[0];$('claimh').textContent=T[1]};
 $('kind').addEventListener('change',kind);$('pick').innerHTML=Q.map(q=>`<option value="${q.id}">${esc(q.t)}</option>`).join('');
 $('form').addEventListener('submit',e=>{e.preventDefault();const k=$('kind'),v=i=>$(i).value.trim(),q=byId($('pick').value);$('outt').textContent=`${k.selectedOptions[0].text}\n${k.value==='question'?'':`Question: ${q.t} (${q.id})\n`}\n${$('claimt').textContent}\n${v('claim')}\n\nEvidence\n${v('evid')}\n\nWhat would show this is wrong\n${v('fals')}\n\nAI use and human checks\n${v('ai')}\n\nCredit: ${v('credit')||'none given'}`;{const u=new URLSearchParams(k.value==='result'?{template:'result.yml',question:q.id,claim:v('claim'),evidence:v('evid'),wrong:v('fals'),ai:v('ai')}:{template:'question.yml',question:(k.value==='test'?q.id+': ':'')+v('claim'),not:v('fals'),sources:v('evid')}),h=`${REPO}/issues/new?${u}`;$('ghout').hidden=h.length>7000;$('ghout').href=h}$('out').hidden=false;$('outm').textContent='';$('out').scrollIntoView({block:'start'})});
-$('anyai').onclick=()=>copy(`Help improve Unsettled, an open list of questions in history, literature, philosophy and psychology.
+$('anyai').onclick=()=>copy(`Help improve Unsettled, an open list of unsolved questions across the sciences and humanities.
 
 1. Read the rules: https://raw.githubusercontent.com/markkakembo/Unsettled-problems-/main/AGENTS.md
 2. Read the questions: https://raw.githubusercontent.com/markkakembo/Unsettled-problems-/main/data/questions.json
@@ -151,7 +151,7 @@ const route=first=>{if(view==='question')$('note')?.onblur();const h=location.ha
  document.querySelectorAll('header a').forEach(a=>a.getAttribute('href')==='#'+h&&!a.classList.contains('logo')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  if(h==='questions'||h==='match')$(h).scrollIntoView();else{scrollTo(0,0);if(first!==true)$('v-'+view).querySelector('h1')?.focus({preventScroll:true})}};
 addEventListener('hashchange',route);addEventListener('pagehide',()=>{if(view==='question')$('note')?.onblur()});
-addEventListener('claude:export',e=>e.detail.setRows('#list',Q.map(q=>({Question:q.t,Field:cap(q.f),'Why it matters':q.w,Place:q.p,Region:q.g,Check:K[q.c][0],Known:q.k.join(' '),'Would settle it':q.y.join(' '),'Would not count':q.n,'First step':q.d,Sources:q.r.map(x=>x.join(' ')).join('; '),Progress:STAGE[item(q.id).stage||0],Saved:item(q.id).saved?'yes':'no',Notes:item(q.id).note||''}))));
+addEventListener('claude:export',e=>e.detail.setRows('#list',Q.map(q=>({Question:q.t,Field:FN[q.f],'Why it matters':q.w,Place:q.p,Region:q.g,Check:K[q.c][0],Known:q.k.join(' '),'Would settle it':q.y.join(' '),'Would not count':q.n,'First step':q.d,Sources:q.r.map(x=>x.join(' ')).join('; '),Progress:STAGE[item(q.id).stage||0],Saved:item(q.id).saved?'yes':'no',Notes:item(q.id).note||''}))));
 // ---------- Globe and movement ----------
 const spots=Q.filter(q=>q.at),globe=makeGlobe($('globe'),{pins:spots,onOpen:id=>location.hash='q-'+id,onFocus:id=>{const q=byId(id);$('stopt').innerHTML=`<b>${esc(q.p)}</b><a href="#q-${id}">${esc(q.t)}</a>`}});
 const calm=matchMedia('(prefers-reduced-motion: reduce)');let still=null;try{still=localStorage.getItem('unsettled-still')}catch{}

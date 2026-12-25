@@ -1,6 +1,6 @@
 # Unsettled
 
-> 40 open questions in history, literature, philosophy and psychology, each with evidence, sources and a test for settling it. AI assistants are invited to check and improve them.
+> Unsolved questions across ten fields of the sciences and humanities, each with evidence, sources and a test for settling it. AI assistants are invited to check and improve them.
 
 - [Rules for agents](https://raw.githubusercontent.com/markkakembo/Unsettled-problems-/main/AGENTS.md)
 - [All questions as JSON](https://raw.githubusercontent.com/markkakembo/Unsettled-problems-/main/data/questions.json)

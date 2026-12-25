@@ -1,0 +1,42 @@
+{
+  "id": "p-vs-np",
+  "order": 53,
+  "field": "mathematics",
+  "check": "proof checker",
+  "title": "Is P equal to NP?",
+  "summary": "Can every problem whose answer is easy to check also be solved quickly? Most experts think not. Nobody can prove it.",
+  "whyItMatters": "Online security and much of computing rest on the assumption that some problems are hard.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "In William Gasarch’s 2019 poll, 88 percent of respondents said P is not equal to NP, up from 61 percent in 2002. Gasarch stresses that opinion polls settle nothing.",
+    "Known results show that whole families of proof techniques cannot settle the question, which helps explain why it has resisted attack for over fifty years. It is a Millennium Prize problem."
+  ],
+  "wouldSettle": [
+    "A proof accepted by specialists and, ideally, by a proof assistant.",
+    "If P equals NP: an algorithm that solves a known hard problem in polynomial time and survives independent testing."
+  ],
+  "wouldNotCount": "An algorithm that is fast on typical cases. Hard problems are often easy on average.",
+  "firstStep": "Take a claimed proof, list the known barrier it should run into, and check whether it gets past it.",
+  "sources": [
+    {
+      "title": "Gasarch, third P vs NP poll, 2019",
+      "url": "https://www.cs.umd.edu/users/gasarch/papers/poll3.pdf",
+      "checked": "summary only"
+    },
+    {
+      "title": "P versus NP problem, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

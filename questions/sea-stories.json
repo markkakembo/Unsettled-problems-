@@ -1,0 +1,45 @@
+{
+  "id": "sea-stories",
+  "order": 60,
+  "field": "myth",
+  "check": "expert judgement",
+  "title": "Do Aboriginal stories remember the end of the Ice Age?",
+  "summary": "Stories from 21 places on Australia’s coast describe land now under the sea. The sea reached today’s level about 7,000 years ago.",
+  "whyItMatters": "If true, spoken tradition can keep facts far longer than most scholars think possible.",
+  "place": "Spencer Gulf, Australia",
+  "region": "Pacific",
+  "coordinates": [
+    -34,
+    137.5
+  ],
+  "known": [
+    "Patrick Nunn and Nicholas Reid matched stories from 21 coastal places with the sea depth that would have flooded the land each describes, and estimated that the stories have lasted between 7,250 and 13,070 years.",
+    "Many scholars think spoken traditions rarely stay accurate for more than about 800 years. David Henige argues that the claim can be neither verified nor falsified, and most of the stories were first written down by Europeans."
+  ],
+  "wouldSettle": [
+    "Stories recorded before the sea-level rise was widely known describe specific features that later surveys confirm.",
+    "Aboriginal custodians and outside scholars agree on how each story was recorded and handed down."
+  ],
+  "wouldNotCount": "A story about flooding that could fit many times and places.",
+  "firstStep": "List each of the 21 stories with when and by whom it was first written down.",
+  "sources": [
+    {
+      "title": "Nunn and Reid, Aboriginal memories of inundation, 2016",
+      "url": "https://rune.une.edu.au/web/handle/1959.11/22097",
+      "checked": "summary only"
+    },
+    {
+      "title": "Ancient sea rise tale told accurately for 10,000 years, Scientific American",
+      "url": "https://www.scientificamerican.com/article/ancient-sea-rise-tale-told-accurately-for-10-000-years/",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

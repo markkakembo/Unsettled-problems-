@@ -1,0 +1,45 @@
+{
+  "id": "vowel-shift",
+  "order": 59,
+  "field": "language",
+  "check": "expert judgement",
+  "title": "What caused the Great Vowel Shift?",
+  "summary": "Between about 1400 and 1700, English long vowels moved. That is why English spelling and sound disagree.",
+  "whyItMatters": "Every learner of English pays for it, and it is a test case for how sound change starts.",
+  "place": "London, England",
+  "region": "Europe",
+  "coordinates": [
+    51.5,
+    -0.1
+  ],
+  "known": [
+    "Over several centuries, centred on London, English long vowels rose and the highest became diphthongs. Scholars have long disagreed whether the high vowels moved first and drew the others up, or the middle vowels pushed them.",
+    "The most common explanation is migration to London after the Black Death, with speakers changing their vowels to mark social differences. No explanation has won agreement."
+  ],
+  "wouldSettle": [
+    "Dated spellings, rhymes and letters fix the order of the changes in each region.",
+    "A proposed cause predicts which places and groups changed first, and the dated evidence bears it out."
+  ],
+  "wouldNotCount": "A plausible social story with no dated linguistic evidence.",
+  "firstStep": "Collect dated rhymes and spellings by region and plot when each vowel moved.",
+  "sources": [
+    {
+      "title": "Great Vowel Shift, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Great_Vowel_Shift",
+      "checked": "summary only"
+    },
+    {
+      "title": "Push chains and the Great Vowel Shift, Cambridge Core",
+      "url": "https://www.cambridge.org/core/product/860ABAF54799623B8CA3241E541DB66D",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "quantum-gravity",
+  "order": 41,
+  "field": "physics",
+  "check": "new evidence",
+  "title": "Is gravity quantum?",
+  "summary": "Einstein’s gravity and quantum theory both pass every test, yet they contradict each other. No experiment has caught gravity acting quantumly.",
+  "whyItMatters": "Uniting the two is the unfinished half of Einstein’s work, and every candidate theory depends on the answer.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "General relativity describes gravity as curved spacetime. Quantum theory describes everything else. Attempts to merge them, such as string theory and loop quantum gravity, have produced no confirmed prediction.",
+    "Bose, Marletto, Vedral and others proposed letting two tiny masses interact only through gravity: if they become entangled, gravity can carry quantum information. Martín-Martínez and Perche argue that entanglement alone would not show that gravity itself is quantum, and Oppenheim has proposed a theory in which gravity stays classical. Even optimistic estimates put the experiment beyond the near future."
+  ],
+  "wouldSettle": [
+    "Two masses that interact only through gravity become entangled, and a second laboratory repeats the result.",
+    "Or precision tests find, or rule out, the random jitter that classical-gravity theories such as Oppenheim’s require.",
+    "Theorists agree in advance what each outcome would mean for each candidate theory."
+  ],
+  "wouldNotCount": "An elegant theory that makes no prediction a feasible experiment could fail.",
+  "firstStep": "List what each leading proposal predicts for the entanglement experiment, and mark where they would give the same answer.",
+  "sources": [
+    {
+      "title": "What gravity-mediated entanglement can really tell us, 2022",
+      "url": "https://arxiv.org/abs/2208.09489",
+      "checked": "summary only"
+    },
+    {
+      "title": "Plávala, Physical Review D 2026",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/87dc-qt73",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

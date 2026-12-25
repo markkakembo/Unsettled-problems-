@@ -1,0 +1,42 @@
+{
+  "id": "origin-of-life",
+  "order": 47,
+  "field": "biology",
+  "check": "new evidence",
+  "title": "Did life start with RNA or with metabolism?",
+  "summary": "One camp says a self-copying molecule came first, the other a self-sustaining cycle of reactions.",
+  "whyItMatters": "It shapes where, and how, to look for life beyond Earth.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "The RNA-world idea holds that RNA, which can both store information and speed up reactions, came before DNA and proteins. But long RNA breaks down on its own, and no RNA that fully copies itself has been made.",
+    "Metabolism-first ideas begin with cycles of reactions on minerals, such as a reversed citric-acid cycle. Recent reviews increasingly treat the two as compatible rather than rival, which makes a clean test harder to design."
+  ],
+  "wouldSettle": [
+    "A molecule or system copies itself and evolves under conditions geologists accept for the early Earth.",
+    "Or a network of reactions sustains and enlarges itself without enzymes, and comes to store information."
+  ],
+  "wouldNotCount": "A step shown only by adding purified chemicals by hand at just the right moment.",
+  "firstStep": "List the steps from simple chemicals to a self-copying system, and mark which have been shown under plausible conditions.",
+  "sources": [
+    {
+      "title": "The RNA world, RNA Biology 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11451275",
+      "checked": "summary only"
+    },
+    {
+      "title": "Metabolism first, Knowable Magazine 2025",
+      "url": "https://knowablemagazine.org/content/article/living-world/2025/evolution-of-life-metabolism-first",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "nitrogenase",
+  "order": 45,
+  "field": "chemistry",
+  "check": "new evidence",
+  "title": "How does nitrogenase break the nitrogen molecule?",
+  "summary": "One enzyme feeds most of life by splitting one of the toughest bonds in the air. How it does so is still argued over.",
+  "whyItMatters": "Factories make the same product with great heat and pressure; the enzyme works at room temperature.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Nitrogenase turns nitrogen gas into ammonia at a metal cluster called the FeMo-cofactor. At rest its metals have no obvious free place for nitrogen to attach.",
+    "One proposal holds that a sulfur atom leaves the cluster during the reaction to open a site. Computer studies have produced complete mechanisms both with and without that step. Where nitrogen binds, and in what order protons and electrons arrive, are still disputed."
+  ],
+  "wouldSettle": [
+    "A structure of the working enzyme with nitrogen or an intermediate bound is captured and reproduced by a second group.",
+    "A proposed mechanism predicts the effect of mutations or isotopes before they are measured."
+  ],
+  "wouldNotCount": "A calculated mechanism that fits known data but makes no new prediction.",
+  "firstStep": "Lay the published mechanisms side by side and mark the first step where they disagree.",
+  "sources": [
+    {
+      "title": "Review of the sulfur-displacement hypothesis, Dalton Transactions 2026",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2026/dt/d5dt02191j",
+      "checked": "summary only"
+    },
+    {
+      "title": "Nitrogen binding to FeMoco, computational study",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10091479/",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

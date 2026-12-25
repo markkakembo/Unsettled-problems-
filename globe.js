@@ -2,7 +2,7 @@
 const makeGlobe=(cv,{pins,onFocus,onOpen,tour=true,ms=1600,paths=null,past=null})=>{
 const ctx=cv.getContext('2d'),RAD=Math.PI/180,xyz=(la,lo)=>[Math.cos(la*RAD)*Math.sin(lo*RAD),Math.sin(la*RAD),Math.cos(la*RAD)*Math.cos(lo*RAD)];
 const rings=LAND.map(f=>{const o=[];for(let i=0;i<f.length;i+=2){const j=(i+2)%f.length,dx=((f[j]-f[i]+540)%360+360)%360-180,dy=f[j+1]-f[i+1],n=Math.max(1,Math.ceil(Math.hypot(dx,dy)/6));for(let k=0;k<n;k++)o.push(xyz(f[i+1]+dy*k/n,f[i]+dx*k/n))}return o});
-const P=pins.map(p=>({...p,v:xyz(...p.at)})),INK='#0a1640',COL={history:'#e3342b',literature:'#1f55e6',philosophy:'#ffd21f',psychology:'#9fd0ff'};
+const P=pins.map(p=>({...p,v:xyz(...p.at)})),INK='#0a1640',COL={history:'#e3342b',literature:'#1f55e6',philosophy:'#ffd21f',psychology:'#9fd0ff',physics:'#b49cff',chemistry:'#3fbf6a',biology:'#ff9a3c',mathematics:'#ffffff',language:'#ff86c6',myth:'#e8c552'};
 let lon=20,lat=12,cur=-1,S=0,R=0,from=null,drag=null,moving=false,raf=0,next=0,seen=true,fly=1;
 const turn=([x,y,z])=>{const a=-lon*RAD,b=lat*RAD,X=x*Math.cos(a)+z*Math.sin(a),Z=z*Math.cos(a)-x*Math.sin(a);return[X,y*Math.cos(b)-Z*Math.sin(b),y*Math.sin(b)+Z*Math.cos(b)]};
 const px=([x,y])=>[S/2+x*R,S/2-y*R];

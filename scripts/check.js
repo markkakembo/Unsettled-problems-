@@ -1,6 +1,6 @@
 // Checks every question file. Run: node scripts/check.js
 const fs=require('fs'),path=require('path'),dir=path.join(__dirname,'../questions'),bad=[],ids=new Set(),orders=new Set();
-const FIELD=['history','literature','philosophy','psychology'],CHECK=['expert judgement','new evidence','rerun the code','proof checker'],REGION=['Africa','Americas','Asia','Europe','Pacific','Worldwide'],LOG=['added','correction','review','specialist review','result'],SEEN=['full text','summary only'];
+const FIELD=['history','literature','philosophy','psychology','physics','chemistry','biology','mathematics','language','myth'],CHECK=['expert judgement','new evidence','rerun the code','proof checker'],REGION=['Africa','Americas','Asia','Europe','Pacific','Worldwide'],LOG=['added','correction','review','specialist review','result'],SEEN=['full text','summary only'];
 const KEYS=['id','order','field','check','title','summary','whyItMatters','place','region','coordinates','known','wouldSettle','wouldNotCount','firstStep','sources','log'];
 const all=fs.readdirSync(dir).filter(f=>f.endsWith('.json')).map(f=>{const say=m=>bad.push(`${f}: ${m}`);let q;try{q=JSON.parse(fs.readFileSync(path.join(dir,f),'utf8'))}catch(e){say('is not valid JSON. '+e.message);return null}
  for(const k of KEYS)if(!(k in q))say(`"${k}" is missing`);for(const k of Object.keys(q))if(!KEYS.includes(k))say(`"${k}" is not a known key`);

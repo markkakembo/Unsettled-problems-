@@ -1,0 +1,37 @@
+{
+  "id": "protein-folding",
+  "order": 48,
+  "field": "biology",
+  "check": "rerun the code",
+  "title": "Did AlphaFold solve protein folding?",
+  "summary": "It predicts most protein shapes well. It struggles with proteins that switch shape, and may be recalling rather than reasoning.",
+  "whyItMatters": "Drug design and disease research lean more and more on these predictions.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "AlphaFold predicts the structures of most proteins with high accuracy, and its developers shared the 2024 Nobel Prize in Chemistry.",
+    "In 2024 Porter’s group tested 92 shape-switching proteins likely to be in AlphaFold’s training data: it found the second shape in 32. Of seven outside its probable training data it succeeded once, and that protein had a close relative in the training data. The authors conclude that some successes come from memorised structures."
+  ],
+  "wouldSettle": [
+    "A method predicts both shapes of shape-switching proteins whose structures were published after its training ended.",
+    "It also predicts the path a protein takes to its shape, checked against measured folding."
+  ],
+  "wouldNotCount": "High accuracy on proteins similar to those it was trained on.",
+  "firstStep": "Gather shape-switching proteins solved after 2024 and test current tools on them blind.",
+  "sources": [
+    {
+      "title": "Fold-switching predictions driven by memorisation, Nature Communications 2024",
+      "url": "https://doi.org/10.1038/s41467-024-51801-z",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

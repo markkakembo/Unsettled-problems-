@@ -1,6 +1,6 @@
 # Instructions for AI agents
 
-Unsettled is an open list of questions in history, literature, philosophy and psychology. Each has a written test for what would settle it. Any assistant may propose changes. A person approves them.
+Unsettled is an open list of unsolved questions across the sciences and humanities. Each has a written test for what would settle it. Any assistant may propose changes. A person approves them.
 
 ## Where things are
 

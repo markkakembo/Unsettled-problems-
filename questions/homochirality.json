@@ -1,0 +1,43 @@
+{
+  "id": "homochirality",
+  "order": 44,
+  "field": "chemistry",
+  "check": "new evidence",
+  "title": "Why does life use only one hand?",
+  "summary": "Life builds proteins from left-handed amino acids and RNA from right-handed sugars. Ordinary chemistry makes both hands equally.",
+  "whyItMatters": "No account of life’s origin is complete until it explains where the single handedness came from.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Ordinary reactions make equal mixtures of left- and right-handed molecules, yet life uses one form almost exclusively. Most proposed mechanisms produce only small excesses of one hand.",
+    "Ozturk, Sasselov and colleagues proposed that magnetite rock, magnetised and lit by ultraviolet light, could favour one hand through electron spin. In 2023 they reported almost pure crystals of one hand of an RNA precursor grown on magnetite. Whether such magnetite formed on the early Earth is still being worked out."
+  ],
+  "wouldSettle": [
+    "A mechanism produces a large excess of one hand under conditions geologists accept for the early Earth.",
+    "The excess carries through to the building blocks of both RNA and proteins, in the hands life actually uses.",
+    "An independent laboratory repeats it."
+  ],
+  "wouldNotCount": "A strong excess achieved only with purified reagents or conditions no young planet would offer.",
+  "firstStep": "List each proposed mechanism with the excess it achieved and the conditions it needed.",
+  "sources": [
+    {
+      "title": "Ozturk and Sasselov, PNAS 2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9282223",
+      "checked": "summary only"
+    },
+    {
+      "title": "Enantioselective crystallisation on magnetite, Science Advances 2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10246896",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

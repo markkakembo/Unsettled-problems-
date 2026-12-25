@@ -1,0 +1,45 @@
+{
+  "id": "egypt-writing",
+  "order": 55,
+  "field": "language",
+  "check": "new evidence",
+  "title": "Did Egypt invent writing on its own?",
+  "summary": "Signs on labels from a tomb at Abydos rival the earliest Mesopotamian tablets. Who was first, and did either borrow?",
+  "whyItMatters": "Writing was invented from scratch only a few times. Each case shows how it can happen.",
+  "place": "Abydos, Egypt",
+  "region": "Africa",
+  "coordinates": [
+    26.2,
+    31.9
+  ],
+  "known": [
+    "Tomb U-j at Abydos, dated to around 3300 to 3150 BCE, held small labels with signs, most of which reappear in later hieroglyphs. The earliest proto-cuneiform tablets from Uruk in Mesopotamia date to roughly the same centuries.",
+    "Dates on both sides rest on limited evidence; those for Uruk rely largely on one deep excavation. Scholars also disagree whether the Abydos signs are full writing or an earlier stage, and Andréas Stauder argues that writing can emerge gradually."
+  ],
+  "wouldSettle": [
+    "New radiocarbon dates from both sites, measured the same way, fix their order within known error.",
+    "Experts agree beforehand what would show borrowing, such as shared sign shapes or sound values, and then look for it."
+  ],
+  "wouldNotCount": "A resemblance between a few signs.",
+  "firstStep": "Gather the published dates for tomb U-j and early Uruk, with their error ranges, in one chart.",
+  "sources": [
+    {
+      "title": "Stauder, the earliest Egyptian writing, Presses universitaires",
+      "url": "https://books.openedition.org/pup/40828",
+      "checked": "summary only"
+    },
+    {
+      "title": "Egypt’s earliest writing, Archaeology magazine 1999",
+      "url": "https://archive.archaeology.org/9903/newsbriefs/egypt.html",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

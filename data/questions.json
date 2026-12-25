@@ -1,5 +1,5 @@
 {
- "about": "Open questions in history, literature, philosophy and psychology, each with a test for settling it.",
+ "about": "Unsolved questions across the sciences and humanities, each with a test for settling it.",
  "home": "https://github.com/markkakembo/Unsettled-problems-",
  "license": "MIT",
  "howToContribute": "https://github.com/markkakembo/Unsettled-problems-/blob/main/AGENTS.md",
@@ -1688,6 +1688,954 @@
      "by": "Claude",
      "type": "review",
      "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+   ]
+  },
+  {
+   "id": "quantum-gravity",
+   "order": 41,
+   "field": "physics",
+   "check": "new evidence",
+   "title": "Is gravity quantum?",
+   "summary": "Einstein’s gravity and quantum theory both pass every test, yet they contradict each other. No experiment has caught gravity acting quantumly.",
+   "whyItMatters": "Uniting the two is the unfinished half of Einstein’s work, and every candidate theory depends on the answer.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "General relativity describes gravity as curved spacetime. Quantum theory describes everything else. Attempts to merge them, such as string theory and loop quantum gravity, have produced no confirmed prediction.",
+    "Bose, Marletto, Vedral and others proposed letting two tiny masses interact only through gravity: if they become entangled, gravity can carry quantum information. Martín-Martínez and Perche argue that entanglement alone would not show that gravity itself is quantum, and Oppenheim has proposed a theory in which gravity stays classical. Even optimistic estimates put the experiment beyond the near future."
+   ],
+   "wouldSettle": [
+    "Two masses that interact only through gravity become entangled, and a second laboratory repeats the result.",
+    "Or precision tests find, or rule out, the random jitter that classical-gravity theories such as Oppenheim’s require.",
+    "Theorists agree in advance what each outcome would mean for each candidate theory."
+   ],
+   "wouldNotCount": "An elegant theory that makes no prediction a feasible experiment could fail.",
+   "firstStep": "List what each leading proposal predicts for the entanglement experiment, and mark where they would give the same answer.",
+   "sources": [
+    {
+     "title": "What gravity-mediated entanglement can really tell us, 2022",
+     "url": "https://arxiv.org/abs/2208.09489",
+     "checked": "summary only"
+    },
+    {
+     "title": "Plávala, Physical Review D 2026",
+     "url": "https://journals.aps.org/prd/abstract/10.1103/87dc-qt73",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "measurement-problem",
+   "order": 42,
+   "field": "physics",
+   "check": "new evidence",
+   "title": "What happens when a quantum measurement is made?",
+   "summary": "The equations say things stay in superposition. We always see one result. A century on, physicists disagree about why.",
+   "whyItMatters": "Quantum theory runs lasers, chips and scanners, yet nobody agrees on what it says about reality.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "In a 2025 Nature survey of more than 1,100 researchers, 36 percent favoured the Copenhagen interpretation and only 24 percent would call their preferred interpretation correct. They split 45 to 45 on whether there is a boundary between the quantum and classical worlds.",
+    "Most interpretations predict exactly the same results, so experiments cannot choose between them. Spontaneous-collapse models are different: they predict tiny extra effects, such as faint heating or radiation, that experiments can look for."
+   ],
+   "wouldSettle": [
+    "A collapse model’s predicted effect is detected, or ruled out across its free settings, by experiments planned in advance.",
+    "Superpositions of ever larger objects survive, or fail, where each model says they should."
+   ],
+   "wouldNotCount": "Preferring an interpretation because it feels simpler, when it predicts the same results as the others.",
+   "firstStep": "Tabulate the current experimental limits on the main collapse models and show which settings remain open.",
+   "sources": [
+    {
+     "title": "The measurement problem, measured: Nature survey summary, CERN Courier",
+     "url": "https://cerncourier.com/a/the-measurement-problem-measured/",
+     "checked": "summary only"
+    },
+    {
+     "title": "Physicists divided on what quantum mechanics says about reality, Scientific American",
+     "url": "https://scientificamerican.com/article/physicists-divided-on-what-quantum-mechanics-says-about-reality",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "hubble-tension",
+   "order": 43,
+   "field": "physics",
+   "check": "new evidence",
+   "title": "How fast is the universe expanding?",
+   "summary": "Nearby stars give one answer, the early universe another. The gap has survived a decade of checks.",
+   "whyItMatters": "If the gap is real, the standard model of cosmology is missing something.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "The cosmic microwave background implies an expansion rate of about 67 kilometres per second per megaparsec. In April 2026 the H0 Distance Network combined nearby distance measurements and reported 73.50 ± 0.81.",
+    "Freedman’s team, using a different kind of star with the James Webb Space Telescope, found about 70.4, close to the early-universe value. Quasar lensing gave 72.1 in 2026, not yet precise enough to decide on its own."
+   ],
+   "wouldSettle": [
+    "Methods that share no calibration steps agree on one value within their stated errors.",
+    "Or the gap persists in all of them, and a proposed new physics explains it while passing other cosmological tests."
+   ],
+   "wouldNotCount": "A new model tuned to remove the gap that makes agreement with other data worse.",
+   "firstStep": "Put every recent measurement in one table, marking which calibration steps each shares with the others.",
+   "sources": [
+    {
+     "title": "Cosmic conflict continues, Physics World",
+     "url": "https://physicsworld.com/a/cosmic-conflict-continues-new-data-fuel-the-hubble-tension-debate/",
+     "checked": "summary only"
+    },
+    {
+     "title": "TDCOSMO 2026, strong lensing time delays",
+     "url": "https://arxiv.org/pdf/2610.14881",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "homochirality",
+   "order": 44,
+   "field": "chemistry",
+   "check": "new evidence",
+   "title": "Why does life use only one hand?",
+   "summary": "Life builds proteins from left-handed amino acids and RNA from right-handed sugars. Ordinary chemistry makes both hands equally.",
+   "whyItMatters": "No account of life’s origin is complete until it explains where the single handedness came from.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Ordinary reactions make equal mixtures of left- and right-handed molecules, yet life uses one form almost exclusively. Most proposed mechanisms produce only small excesses of one hand.",
+    "Ozturk, Sasselov and colleagues proposed that magnetite rock, magnetised and lit by ultraviolet light, could favour one hand through electron spin. In 2023 they reported almost pure crystals of one hand of an RNA precursor grown on magnetite. Whether such magnetite formed on the early Earth is still being worked out."
+   ],
+   "wouldSettle": [
+    "A mechanism produces a large excess of one hand under conditions geologists accept for the early Earth.",
+    "The excess carries through to the building blocks of both RNA and proteins, in the hands life actually uses.",
+    "An independent laboratory repeats it."
+   ],
+   "wouldNotCount": "A strong excess achieved only with purified reagents or conditions no young planet would offer.",
+   "firstStep": "List each proposed mechanism with the excess it achieved and the conditions it needed.",
+   "sources": [
+    {
+     "title": "Ozturk and Sasselov, PNAS 2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9282223",
+     "checked": "summary only"
+    },
+    {
+     "title": "Enantioselective crystallisation on magnetite, Science Advances 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10246896",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "nitrogenase",
+   "order": 45,
+   "field": "chemistry",
+   "check": "new evidence",
+   "title": "How does nitrogenase break the nitrogen molecule?",
+   "summary": "One enzyme feeds most of life by splitting one of the toughest bonds in the air. How it does so is still argued over.",
+   "whyItMatters": "Factories make the same product with great heat and pressure; the enzyme works at room temperature.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Nitrogenase turns nitrogen gas into ammonia at a metal cluster called the FeMo-cofactor. At rest its metals have no obvious free place for nitrogen to attach.",
+    "One proposal holds that a sulfur atom leaves the cluster during the reaction to open a site. Computer studies have produced complete mechanisms both with and without that step. Where nitrogen binds, and in what order protons and electrons arrive, are still disputed."
+   ],
+   "wouldSettle": [
+    "A structure of the working enzyme with nitrogen or an intermediate bound is captured and reproduced by a second group.",
+    "A proposed mechanism predicts the effect of mutations or isotopes before they are measured."
+   ],
+   "wouldNotCount": "A calculated mechanism that fits known data but makes no new prediction.",
+   "firstStep": "Lay the published mechanisms side by side and mark the first step where they disagree.",
+   "sources": [
+    {
+     "title": "Review of the sulfur-displacement hypothesis, Dalton Transactions 2026",
+     "url": "https://pubs.rsc.org/en/content/articlehtml/2026/dt/d5dt02191j",
+     "checked": "summary only"
+    },
+    {
+     "title": "Nitrogen binding to FeMoco, computational study",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10091479/",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "superconductor",
+   "order": 46,
+   "field": "chemistry",
+   "check": "new evidence",
+   "title": "Can a material superconduct at room temperature and normal pressure?",
+   "summary": "The record without high pressure rose to 151 kelvin in 2026. Room temperature is about 300.",
+   "whyItMatters": "Power lines without losses and cheaper medical scanners depend on it.",
+   "place": "Houston, USA",
+   "region": "Americas",
+   "coordinates": [
+    29.7,
+    -95.4
+   ],
+   "known": [
+    "In 2026 a University of Houston team reported superconductivity at 151 kelvin and ambient pressure in a mercury-based copper oxide, by applying pressure, cooling and then releasing it. The previous record of 133 kelvin had stood since 1993.",
+    "Hydrogen-rich compounds superconduct near room temperature, but only when squeezed to well over a million times atmospheric pressure. Two Nature papers from 2020 and 2023 claiming room-temperature or near-ambient superconductivity were retracted."
+   ],
+   "wouldSettle": [
+    "Zero resistance and the expulsion of magnetic fields are both shown at room temperature and ordinary pressure.",
+    "At least two independent laboratories reproduce it with samples they make themselves."
+   ],
+   "wouldNotCount": "A drop in resistance alone, or a result only the original group can produce.",
+   "firstStep": "Collect the claims of the past decade and record which of the two signatures each showed, and who repeated it.",
+   "sources": [
+    {
+     "title": "Ambient-pressure superconductivity record, University of Houston 2026",
+     "url": "https://www.uh.edu/news-events/stories/2026/march/03102026-ambient-pressure-superconductivity-record.php",
+     "checked": "summary only"
+    },
+    {
+     "title": "Room-temperature superconductor, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Room-temperature_superconductor",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "origin-of-life",
+   "order": 47,
+   "field": "biology",
+   "check": "new evidence",
+   "title": "Did life start with RNA or with metabolism?",
+   "summary": "One camp says a self-copying molecule came first, the other a self-sustaining cycle of reactions.",
+   "whyItMatters": "It shapes where, and how, to look for life beyond Earth.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "The RNA-world idea holds that RNA, which can both store information and speed up reactions, came before DNA and proteins. But long RNA breaks down on its own, and no RNA that fully copies itself has been made.",
+    "Metabolism-first ideas begin with cycles of reactions on minerals, such as a reversed citric-acid cycle. Recent reviews increasingly treat the two as compatible rather than rival, which makes a clean test harder to design."
+   ],
+   "wouldSettle": [
+    "A molecule or system copies itself and evolves under conditions geologists accept for the early Earth.",
+    "Or a network of reactions sustains and enlarges itself without enzymes, and comes to store information."
+   ],
+   "wouldNotCount": "A step shown only by adding purified chemicals by hand at just the right moment.",
+   "firstStep": "List the steps from simple chemicals to a self-copying system, and mark which have been shown under plausible conditions.",
+   "sources": [
+    {
+     "title": "The RNA world, RNA Biology 2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11451275",
+     "checked": "summary only"
+    },
+    {
+     "title": "Metabolism first, Knowable Magazine 2025",
+     "url": "https://knowablemagazine.org/content/article/living-world/2025/evolution-of-life-metabolism-first",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "protein-folding",
+   "order": 48,
+   "field": "biology",
+   "check": "rerun the code",
+   "title": "Did AlphaFold solve protein folding?",
+   "summary": "It predicts most protein shapes well. It struggles with proteins that switch shape, and may be recalling rather than reasoning.",
+   "whyItMatters": "Drug design and disease research lean more and more on these predictions.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "AlphaFold predicts the structures of most proteins with high accuracy, and its developers shared the 2024 Nobel Prize in Chemistry.",
+    "In 2024 Porter’s group tested 92 shape-switching proteins likely to be in AlphaFold’s training data: it found the second shape in 32. Of seven outside its probable training data it succeeded once, and that protein had a close relative in the training data. The authors conclude that some successes come from memorised structures."
+   ],
+   "wouldSettle": [
+    "A method predicts both shapes of shape-switching proteins whose structures were published after its training ended.",
+    "It also predicts the path a protein takes to its shape, checked against measured folding."
+   ],
+   "wouldNotCount": "High accuracy on proteins similar to those it was trained on.",
+   "firstStep": "Gather shape-switching proteins solved after 2024 and test current tools on them blind.",
+   "sources": [
+    {
+     "title": "Fold-switching predictions driven by memorisation, Nature Communications 2024",
+     "url": "https://doi.org/10.1038/s41467-024-51801-z",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "genome-function",
+   "order": 49,
+   "field": "biology",
+   "check": "new evidence",
+   "title": "How much of our DNA does anything?",
+   "summary": "Estimates run from about 8 percent to 80 percent, depending on what counts as doing something.",
+   "whyItMatters": "It decides how to read the millions of DNA differences found in patients.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "In 2012 the ENCODE project reported that about 80 percent of the human genome shows some biochemical activity. In 2014 Rands and colleagues estimated that 8.2 percent is kept by natural selection.",
+    "Dan Graur argued from the number of harmful mutations each generation that the functional share probably lies between 10 and 15 percent, with 25 percent as an upper limit. Much of the disagreement is about how to define function."
+   ],
+   "wouldSettle": [
+    "Researchers agree in advance on a definition of function that can be measured.",
+    "Deleting or scrambling regions in cells or animals shows effects in the proportion each estimate predicts."
+   ],
+   "wouldNotCount": "Biochemical activity alone, since random DNA also gets read and bound.",
+   "firstStep": "Write the main definitions of function side by side, with the measurement each one implies.",
+   "sources": [
+    {
+     "title": "8.2% of our DNA is functional, University of Oxford",
+     "url": "https://ox.ac.uk/node/21908",
+     "checked": "summary only"
+    },
+    {
+     "title": "New limits to the functional genome, University of Houston",
+     "url": "https://www.uh.edu/news-events/stories/2017/july/07142017graur-functional-genome.php",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "pgs-portability",
+   "order": 50,
+   "field": "biology",
+   "check": "rerun the code",
+   "title": "Why do genetic risk scores work worse outside European ancestry?",
+   "summary": "Most genetic studies sampled people of European descent. How much of the loss is genetics and how much circumstance is unclear.",
+   "whyItMatters": "Using these scores in clinics could widen health gaps instead of closing them.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Polygenic scores add up thousands of small genetic effects to estimate risk. Most of the studies behind them sampled people of European ancestry, and Martin and colleagues warned in 2019 that clinical use could widen health disparities.",
+    "In 2023 Ding and colleagues found that accuracy falls steadily with genetic distance from the study sample: across 84 traits, by 14 percent on average from the closest to the furthest tenth of people even within one broad ancestry group. A 2025 preprint reports that social and economic measures explain differences in accuracy about as well as genetic distance."
+   ],
+   "wouldSettle": [
+    "Scores built from equally large samples in several ancestries are compared on the same traits.",
+    "The analysis separates genetic causes from differences in environment and measurement."
+   ],
+   "wouldNotCount": "Comparing accuracy between groups without allowing for how many people of each group were studied.",
+   "firstStep": "Repeat the 2023 analysis with social and economic measures added, and see how much each explains.",
+   "sources": [
+    {
+     "title": "Accuracy across the ancestry continuum, Nature 2023",
+     "url": "https://doi.org/10.1038/s41586-023-06079-4",
+     "checked": "summary only"
+    },
+    {
+     "title": "Martin and colleagues, Nature Genetics 2019",
+     "url": "https://doi.org/10.1038/s41588-019-0379-x",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "abc",
+   "order": 51,
+   "field": "mathematics",
+   "check": "proof checker",
+   "title": "Has the abc conjecture been proved?",
+   "summary": "Mochizuki says yes, since 2012. Scholze and Stix found a gap in a key step. Machine checking has begun.",
+   "whyItMatters": "It tests how mathematics decides when a proof is a proof.",
+   "place": "Kyoto, Japan",
+   "region": "Asia",
+   "coordinates": [
+    35,
+    135.8
+   ],
+   "known": [
+    "The abc conjecture links adding and multiplying whole numbers, and would imply many other results. In 2012 Shinichi Mochizuki released a proof built on his own inter-universal Teichmüller theory.",
+    "In 2018 Peter Scholze and Jakob Stix reported a gap in Corollary 3.12. Mochizuki replied that they had oversimplified his work. Most number theorists do not accept the proof, and work in 2026 to check it in the Lean proof assistant had not settled the matter when we looked."
+   ],
+   "wouldSettle": [
+    "A proof assistant such as Lean accepts a complete proof of the conjecture.",
+    "Or specialists on both sides agree on a precise statement of where the argument fails."
+   ],
+   "wouldNotCount": "A vote of mathematicians, or how many papers cite the theory.",
+   "firstStep": "State Corollary 3.12 and the disputed step from Theorem 3.11 in a form both sides accept as fair.",
+   "sources": [
+    {
+     "title": "Inter-universal Teichmüller theory, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Inter-universal_Teichm%C3%BCller_theory",
+     "checked": "summary only"
+    },
+    {
+     "title": "Joshi, arguing the proof is complete, 2025",
+     "url": "https://arxiv.org/pdf/2505.10568",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "riemann",
+   "order": 52,
+   "field": "mathematics",
+   "check": "proof checker",
+   "title": "Is the Riemann hypothesis true?",
+   "summary": "Every one of the first 12 trillion zeros checked lies exactly where it should. That is not a proof.",
+   "whyItMatters": "It governs how the prime numbers are spread out, which much of number theory assumes.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "The hypothesis says all the non-trivial zeros of the zeta function lie on one line. It is one of the Clay Mathematics Institute’s Millennium Prize problems.",
+    "Platt and Trudgian verified with exact interval arithmetic that the first 12,363,153,437,138 zeros lie on the line. Computers can check zeros, but never all of them, and claimed proofs appear often without surviving scrutiny."
+   ],
+   "wouldSettle": [
+    "A proof accepted by a proof assistant, or by specialists after thorough checking.",
+    "Or a zero off the line, confirmed by an independent calculation."
+   ],
+   "wouldNotCount": "More zeros checked, however many.",
+   "firstStep": "Formalise the statement and the main known partial results in Lean, so any claimed proof can be checked against them.",
+   "sources": [
+    {
+     "title": "Platt and Trudgian, the Riemann hypothesis is true up to 3·10^12",
+     "url": "https://arxiv.org/pdf/2004.09765",
+     "checked": "summary only"
+    },
+    {
+     "title": "Riemann hypothesis, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "p-vs-np",
+   "order": 53,
+   "field": "mathematics",
+   "check": "proof checker",
+   "title": "Is P equal to NP?",
+   "summary": "Can every problem whose answer is easy to check also be solved quickly? Most experts think not. Nobody can prove it.",
+   "whyItMatters": "Online security and much of computing rest on the assumption that some problems are hard.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "In William Gasarch’s 2019 poll, 88 percent of respondents said P is not equal to NP, up from 61 percent in 2002. Gasarch stresses that opinion polls settle nothing.",
+    "Known results show that whole families of proof techniques cannot settle the question, which helps explain why it has resisted attack for over fifty years. It is a Millennium Prize problem."
+   ],
+   "wouldSettle": [
+    "A proof accepted by specialists and, ideally, by a proof assistant.",
+    "If P equals NP: an algorithm that solves a known hard problem in polynomial time and survives independent testing."
+   ],
+   "wouldNotCount": "An algorithm that is fast on typical cases. Hard problems are often easy on average.",
+   "firstStep": "Take a claimed proof, list the known barrier it should run into, and check whether it gets past it.",
+   "sources": [
+    {
+     "title": "Gasarch, third P vs NP poll, 2019",
+     "url": "https://www.cs.umd.edu/users/gasarch/papers/poll3.pdf",
+     "checked": "summary only"
+    },
+    {
+     "title": "P versus NP problem, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "collatz",
+   "order": 54,
+   "field": "mathematics",
+   "check": "proof checker",
+   "title": "Does every number reach 1 in the Collatz game?",
+   "summary": "Halve even numbers; triple odd ones and add one. Every number tried falls to 1. Nobody knows why.",
+   "whyItMatters": "A one-line rule that defeats mathematics shows how little we understand simple processes.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Every starting number below 2^71, about 2.4 × 10^21, has been checked and reaches 1 (Barina, 2025).",
+    "In 2019 Terence Tao proved that almost all starting numbers eventually fall below any slowly growing bound. He notes that a full proof remains well beyond current methods."
+   ],
+   "wouldSettle": [
+    "A proof that a proof assistant accepts.",
+    "Or a starting number that loops forever or grows without limit, confirmed independently."
+   ],
+   "wouldNotCount": "Checking more numbers, or an argument about what happens on average.",
+   "firstStep": "Formalise Tao’s 2019 result in Lean, so later work can build on a checked base.",
+   "sources": [
+    {
+     "title": "Tao, almost all Collatz orbits attain almost bounded values",
+     "url": "https://arxiv.org/abs/1909.03562v5",
+     "checked": "summary only"
+    },
+    {
+     "title": "Barina, verification up to 2^71, Journal of Supercomputing 2025",
+     "url": "https://link.springer.com/article/10.1007/s11227-025-07337-0",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "egypt-writing",
+   "order": 55,
+   "field": "language",
+   "check": "new evidence",
+   "title": "Did Egypt invent writing on its own?",
+   "summary": "Signs on labels from a tomb at Abydos rival the earliest Mesopotamian tablets. Who was first, and did either borrow?",
+   "whyItMatters": "Writing was invented from scratch only a few times. Each case shows how it can happen.",
+   "place": "Abydos, Egypt",
+   "region": "Africa",
+   "coordinates": [
+    26.2,
+    31.9
+   ],
+   "known": [
+    "Tomb U-j at Abydos, dated to around 3300 to 3150 BCE, held small labels with signs, most of which reappear in later hieroglyphs. The earliest proto-cuneiform tablets from Uruk in Mesopotamia date to roughly the same centuries.",
+    "Dates on both sides rest on limited evidence; those for Uruk rely largely on one deep excavation. Scholars also disagree whether the Abydos signs are full writing or an earlier stage, and Andréas Stauder argues that writing can emerge gradually."
+   ],
+   "wouldSettle": [
+    "New radiocarbon dates from both sites, measured the same way, fix their order within known error.",
+    "Experts agree beforehand what would show borrowing, such as shared sign shapes or sound values, and then look for it."
+   ],
+   "wouldNotCount": "A resemblance between a few signs.",
+   "firstStep": "Gather the published dates for tomb U-j and early Uruk, with their error ranges, in one chart.",
+   "sources": [
+    {
+     "title": "Stauder, the earliest Egyptian writing, Presses universitaires",
+     "url": "https://books.openedition.org/pup/40828",
+     "checked": "summary only"
+    },
+    {
+     "title": "Egypt’s earliest writing, Archaeology magazine 1999",
+     "url": "https://archive.archaeology.org/9903/newsbriefs/egypt.html",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "egyptian-vowels",
+   "order": 56,
+   "field": "language",
+   "check": "expert judgement",
+   "title": "How did ancient Egyptian sound?",
+   "summary": "Hieroglyphs leave out vowels. The pronunciation Egyptologists use is largely a modern convention.",
+   "whyItMatters": "Hearing the language as spoken would change how its poetry, names and grammar are read.",
+   "place": "Amarna, Egypt",
+   "region": "Africa",
+   "coordinates": [
+    27.6,
+    30.9
+   ],
+   "known": [
+    "Egyptian writing records consonants only. Vowels must be inferred, mainly from Coptic, the last stage of the language, and from Egyptian words written in Greek and in cuneiform.",
+    "The earliest vowel evidence, in New Kingdom cuneiform, differs sharply from Coptic, so the changes in between must be reconstructed. James Allen notes that the usual pronunciation of many Egyptian sounds rests on little more than scholarly convention."
+   ],
+   "wouldSettle": [
+    "A reconstruction predicts how Egyptian words will look in newly found foreign transcriptions, before they are read.",
+    "Specialists agree in advance how to weigh Coptic, cuneiform and comparative evidence."
+   ],
+   "wouldNotCount": "A pronunciation that simply follows Egyptological habit.",
+   "firstStep": "Collect every Egyptian word written in cuneiform with its Coptic descendant, and test one reconstruction on them.",
+   "sources": [
+    {
+     "title": "Allen, Ancient Egyptian Phonology, Cambridge excerpt",
+     "url": "https://assets.cambridge.org/97811087/07305/excerpt/9781108707305_excerpt.pdf",
+     "checked": "summary only"
+    },
+    {
+     "title": "Peust, Egyptian Phonology, 1999, Heidelberg",
+     "url": "https://digi.ub.uni-heidelberg.de/diglit/peust1999/0199",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "impossible-languages",
+   "order": 57,
+   "field": "language",
+   "check": "new evidence",
+   "title": "Do language models show that grammar is not built in?",
+   "summary": "Chomsky says children need built-in grammar. Some say AI that learns language from text proves otherwise.",
+   "whyItMatters": "It is one of the oldest disputes about the human mind, now with a new kind of evidence.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Noam Chomsky argued that children could not learn language from what they hear without built-in knowledge of grammar, and that language models learn possible and impossible languages equally well. Steven Piantadosi argued in 2024 that modern language models refute that approach.",
+    "Kallini and colleagues found in 2024 that GPT-2 learns some impossible languages less easily than English. Bowers and Mitchell reply that some impossible languages were learned almost as easily, and the hard ones were simply more random. Models also see far more text than any child hears."
+   ],
+   "wouldSettle": [
+    "A model trained on about as much language as a child hears learns grammar about as well as a child.",
+    "It also finds hard the impossible languages that linguists choose before training."
+   ],
+   "wouldNotCount": "A model trained on billions of words performing well. Children hear far fewer.",
+   "firstStep": "Train small models on child-sized amounts of text and compare how they learn possible and impossible languages.",
+   "sources": [
+    {
+     "title": "Kallini and colleagues, Mission: Impossible Language Models, 2024",
+     "url": "https://arxiv.org/html/2401.06416v1",
+     "checked": "summary only"
+    },
+    {
+     "title": "Bowers and Mitchell, reply, 2025",
+     "url": "https://arxiv.org/pdf/2511.11389",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "indo-european",
+   "order": 58,
+   "field": "language",
+   "check": "new evidence",
+   "title": "Where did the Indo-European languages begin?",
+   "summary": "From English to Hindi, they are spoken by billions. Ancient DNA and linguistics point to different homelands.",
+   "whyItMatters": "It traces how a few communities’ speech came to cover much of Eurasia.",
+   "place": "Lower Volga, Russia",
+   "region": "Europe",
+   "coordinates": [
+    48.5,
+    45
+   ],
+   "known": [
+    "In 2025 Lazaridis and colleagues reported in Nature that ancient DNA traces the Yamnaya to a population of the Caucasus and lower Volga, whom they propose as the speakers of the shared ancestor of Anatolian and the other Indo-European languages, around 4400 to 4000 BCE. They accept that DNA cannot show what language people spoke.",
+    "In 2023 Heggarty and colleagues argued for an older homeland south of the Caucasus, more than 8,000 years ago, with a later branch onto the steppe. Heggarty called the 2025 steppe argument “smoke and mirrors”."
+   ],
+   "wouldSettle": [
+    "Independent language-dating methods and ancient DNA agree on a place and time, within stated ranges.",
+    "Words reconstructed for crops, animals and wheels match what archaeology finds at that place and time."
+   ],
+   "wouldNotCount": "Genetic ancestry alone. Genes and languages can spread separately.",
+   "firstStep": "List the reconstructed words for farming, wheels and animals, and check each against archaeological dates for both homelands.",
+   "sources": [
+    {
+     "title": "Lazaridis and colleagues, Nature 2025, author copy",
+     "url": "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2025_LazaridisPattersonAnthonyVyazov_IndoEuropean_Nature.pdf",
+     "checked": "summary only"
+    },
+    {
+     "title": "New Indo-European genetic evidence, Language Log",
+     "url": "https://languagelog.ldc.upenn.edu/nll/?p=68247",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "vowel-shift",
+   "order": 59,
+   "field": "language",
+   "check": "expert judgement",
+   "title": "What caused the Great Vowel Shift?",
+   "summary": "Between about 1400 and 1700, English long vowels moved. That is why English spelling and sound disagree.",
+   "whyItMatters": "Every learner of English pays for it, and it is a test case for how sound change starts.",
+   "place": "London, England",
+   "region": "Europe",
+   "coordinates": [
+    51.5,
+    -0.1
+   ],
+   "known": [
+    "Over several centuries, centred on London, English long vowels rose and the highest became diphthongs. Scholars have long disagreed whether the high vowels moved first and drew the others up, or the middle vowels pushed them.",
+    "The most common explanation is migration to London after the Black Death, with speakers changing their vowels to mark social differences. No explanation has won agreement."
+   ],
+   "wouldSettle": [
+    "Dated spellings, rhymes and letters fix the order of the changes in each region.",
+    "A proposed cause predicts which places and groups changed first, and the dated evidence bears it out."
+   ],
+   "wouldNotCount": "A plausible social story with no dated linguistic evidence.",
+   "firstStep": "Collect dated rhymes and spellings by region and plot when each vowel moved.",
+   "sources": [
+    {
+     "title": "Great Vowel Shift, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Great_Vowel_Shift",
+     "checked": "summary only"
+    },
+    {
+     "title": "Push chains and the Great Vowel Shift, Cambridge Core",
+     "url": "https://www.cambridge.org/core/product/860ABAF54799623B8CA3241E541DB66D",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "sea-stories",
+   "order": 60,
+   "field": "myth",
+   "check": "expert judgement",
+   "title": "Do Aboriginal stories remember the end of the Ice Age?",
+   "summary": "Stories from 21 places on Australia’s coast describe land now under the sea. The sea reached today’s level about 7,000 years ago.",
+   "whyItMatters": "If true, spoken tradition can keep facts far longer than most scholars think possible.",
+   "place": "Spencer Gulf, Australia",
+   "region": "Pacific",
+   "coordinates": [
+    -34,
+    137.5
+   ],
+   "known": [
+    "Patrick Nunn and Nicholas Reid matched stories from 21 coastal places with the sea depth that would have flooded the land each describes, and estimated that the stories have lasted between 7,250 and 13,070 years.",
+    "Many scholars think spoken traditions rarely stay accurate for more than about 800 years. David Henige argues that the claim can be neither verified nor falsified, and most of the stories were first written down by Europeans."
+   ],
+   "wouldSettle": [
+    "Stories recorded before the sea-level rise was widely known describe specific features that later surveys confirm.",
+    "Aboriginal custodians and outside scholars agree on how each story was recorded and handed down."
+   ],
+   "wouldNotCount": "A story about flooding that could fit many times and places.",
+   "firstStep": "List each of the 21 stories with when and by whom it was first written down.",
+   "sources": [
+    {
+     "title": "Nunn and Reid, Aboriginal memories of inundation, 2016",
+     "url": "https://rune.une.edu.au/web/handle/1959.11/22097",
+     "checked": "summary only"
+    },
+    {
+     "title": "Ancient sea rise tale told accurately for 10,000 years, Scientific American",
+     "url": "https://www.scientificamerican.com/article/ancient-sea-rise-tale-told-accurately-for-10-000-years/",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "flood-myths",
+   "order": 61,
+   "field": "myth",
+   "check": "expert judgement",
+   "title": "Why do so many cultures tell of a great flood?",
+   "summary": "From Mesopotamia to the Americas, floods destroy the world. One memory, borrowing, or many separate floods?",
+   "whyItMatters": "It tests whether myths carry history, and how far stories travel.",
+   "place": "Uruk, Iraq",
+   "region": "Asia",
+   "coordinates": [
+    31.3,
+    45.6
+   ],
+   "known": [
+    "The Mesopotamian flood stories in Atrahasis and Gilgamesh belong to one connected literary tradition. Flood stories elsewhere, such as in India and Mesoamerica, share only general features such as gods, boats and heavy rain.",
+    "Proposed real floods include a rapid filling of the Black Sea around 5600 BCE, suggested by Ryan and Pitman and still contested, and the rise in sea level after the Ice Age. Floods happen everywhere, so separate invention is also likely."
+   ],
+   "wouldSettle": [
+    "Flood motifs in large story databases, coded by people unaware of the hypotheses, are shown to cluster by descent or by geography.",
+    "A proposed real flood predicts which peoples should tell the story, and the pattern holds."
+   ],
+   "wouldNotCount": "Pointing to similar stories without testing whether chance or ordinary floods explain them.",
+   "firstStep": "Code the flood motifs in an existing folklore database and compare their spread with language family trees.",
+   "sources": [
+    {
+     "title": "Flood myth, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Flood_myth",
+     "checked": "summary only"
+    },
+    {
+     "title": "Why flood myths are so common, Big Think",
+     "url": "https://bigthink.com/high-culture/flood-myth-origin/",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+   ]
+  },
+  {
+   "id": "troy",
+   "order": 62,
+   "field": "myth",
+   "check": "new evidence",
+   "title": "Did the Trojan War happen?",
+   "summary": "A city at Hisarlik burned around 1180 BCE, and Hittite letters name a disputed Wilusa. Is that Homer’s war?",
+   "whyItMatters": "It is the classic test of how much history an epic can carry.",
+   "place": "Hisarlik, Türkiye",
+   "region": "Asia",
+   "coordinates": [
+    39.96,
+    26.24
+   ],
+   "known": [
+    "Excavations at Hisarlik show a city destroyed around 1180 BCE. Hittite documents name Wilusa, widely identified with Troy, as a point of dispute with Ahhiyawa, now widely taken to mean the Mycenaean Greeks.",
+    "The excavator Manfred Korfmann cautioned that the destruction need not be the war of legend. Frank Kolb argued there is no historical basis for the war at Hisarlik, and Trevor Bryce notes that the Hittite texts never say Greeks attacked Wilusa."
+   ],
+   "wouldSettle": [
+    "A text from the time describes a Mycenaean attack on Wilusa.",
+    "Or the destruction layer at Hisarlik shows attackers using Mycenaean weapons, dated to the right decades."
+   ],
+   "wouldNotCount": "Matching details in the Iliad to finds, since poets added details from later times.",
+   "firstStep": "List every Hittite reference to Wilusa and Ahhiyawa, with its date and what it actually says.",
+   "sources": [
+    {
+     "title": "Was there a Trojan War?, Archaeology magazine",
+     "url": "https://archaeology.org/issues/online/features/was-there-a-trojan-war/",
+     "checked": "summary only"
+    },
+    {
+     "title": "Historicity of the Iliad, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Historicity_of_the_Iliad",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "added",
+     "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
     }
    ]
   }

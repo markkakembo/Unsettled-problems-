@@ -1,0 +1,45 @@
+{
+  "id": "abc",
+  "order": 51,
+  "field": "mathematics",
+  "check": "proof checker",
+  "title": "Has the abc conjecture been proved?",
+  "summary": "Mochizuki says yes, since 2012. Scholze and Stix found a gap in a key step. Machine checking has begun.",
+  "whyItMatters": "It tests how mathematics decides when a proof is a proof.",
+  "place": "Kyoto, Japan",
+  "region": "Asia",
+  "coordinates": [
+    35,
+    135.8
+  ],
+  "known": [
+    "The abc conjecture links adding and multiplying whole numbers, and would imply many other results. In 2012 Shinichi Mochizuki released a proof built on his own inter-universal Teichmüller theory.",
+    "In 2018 Peter Scholze and Jakob Stix reported a gap in Corollary 3.12. Mochizuki replied that they had oversimplified his work. Most number theorists do not accept the proof, and work in 2026 to check it in the Lean proof assistant had not settled the matter when we looked."
+  ],
+  "wouldSettle": [
+    "A proof assistant such as Lean accepts a complete proof of the conjecture.",
+    "Or specialists on both sides agree on a precise statement of where the argument fails."
+  ],
+  "wouldNotCount": "A vote of mathematicians, or how many papers cite the theory.",
+  "firstStep": "State Corollary 3.12 and the disputed step from Theorem 3.11 in a form both sides accept as fair.",
+  "sources": [
+    {
+      "title": "Inter-universal Teichmüller theory, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Inter-universal_Teichm%C3%BCller_theory",
+      "checked": "summary only"
+    },
+    {
+      "title": "Joshi, arguing the proof is complete, 2025",
+      "url": "https://arxiv.org/pdf/2505.10568",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

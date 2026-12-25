@@ -1,0 +1,42 @@
+{
+  "id": "measurement-problem",
+  "order": 42,
+  "field": "physics",
+  "check": "new evidence",
+  "title": "What happens when a quantum measurement is made?",
+  "summary": "The equations say things stay in superposition. We always see one result. A century on, physicists disagree about why.",
+  "whyItMatters": "Quantum theory runs lasers, chips and scanners, yet nobody agrees on what it says about reality.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "In a 2025 Nature survey of more than 1,100 researchers, 36 percent favoured the Copenhagen interpretation and only 24 percent would call their preferred interpretation correct. They split 45 to 45 on whether there is a boundary between the quantum and classical worlds.",
+    "Most interpretations predict exactly the same results, so experiments cannot choose between them. Spontaneous-collapse models are different: they predict tiny extra effects, such as faint heating or radiation, that experiments can look for."
+  ],
+  "wouldSettle": [
+    "A collapse model’s predicted effect is detected, or ruled out across its free settings, by experiments planned in advance.",
+    "Superpositions of ever larger objects survive, or fail, where each model says they should."
+  ],
+  "wouldNotCount": "Preferring an interpretation because it feels simpler, when it predicts the same results as the others.",
+  "firstStep": "Tabulate the current experimental limits on the main collapse models and show which settings remain open.",
+  "sources": [
+    {
+      "title": "The measurement problem, measured: Nature survey summary, CERN Courier",
+      "url": "https://cerncourier.com/a/the-measurement-problem-measured/",
+      "checked": "summary only"
+    },
+    {
+      "title": "Physicists divided on what quantum mechanics says about reality, Scientific American",
+      "url": "https://scientificamerican.com/article/physicists-divided-on-what-quantum-mechanics-says-about-reality",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

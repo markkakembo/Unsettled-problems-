@@ -1,0 +1,45 @@
+{
+  "id": "troy",
+  "order": 62,
+  "field": "myth",
+  "check": "new evidence",
+  "title": "Did the Trojan War happen?",
+  "summary": "A city at Hisarlik burned around 1180 BCE, and Hittite letters name a disputed Wilusa. Is that Homer’s war?",
+  "whyItMatters": "It is the classic test of how much history an epic can carry.",
+  "place": "Hisarlik, Türkiye",
+  "region": "Asia",
+  "coordinates": [
+    39.96,
+    26.24
+  ],
+  "known": [
+    "Excavations at Hisarlik show a city destroyed around 1180 BCE. Hittite documents name Wilusa, widely identified with Troy, as a point of dispute with Ahhiyawa, now widely taken to mean the Mycenaean Greeks.",
+    "The excavator Manfred Korfmann cautioned that the destruction need not be the war of legend. Frank Kolb argued there is no historical basis for the war at Hisarlik, and Trevor Bryce notes that the Hittite texts never say Greeks attacked Wilusa."
+  ],
+  "wouldSettle": [
+    "A text from the time describes a Mycenaean attack on Wilusa.",
+    "Or the destruction layer at Hisarlik shows attackers using Mycenaean weapons, dated to the right decades."
+  ],
+  "wouldNotCount": "Matching details in the Iliad to finds, since poets added details from later times.",
+  "firstStep": "List every Hittite reference to Wilusa and Ahhiyawa, with its date and what it actually says.",
+  "sources": [
+    {
+      "title": "Was there a Trojan War?, Archaeology magazine",
+      "url": "https://archaeology.org/issues/online/features/was-there-a-trojan-war/",
+      "checked": "summary only"
+    },
+    {
+      "title": "Historicity of the Iliad, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Historicity_of_the_Iliad",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}

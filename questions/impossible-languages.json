@@ -1,0 +1,42 @@
+{
+  "id": "impossible-languages",
+  "order": 57,
+  "field": "language",
+  "check": "new evidence",
+  "title": "Do language models show that grammar is not built in?",
+  "summary": "Chomsky says children need built-in grammar. Some say AI that learns language from text proves otherwise.",
+  "whyItMatters": "It is one of the oldest disputes about the human mind, now with a new kind of evidence.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Noam Chomsky argued that children could not learn language from what they hear without built-in knowledge of grammar, and that language models learn possible and impossible languages equally well. Steven Piantadosi argued in 2024 that modern language models refute that approach.",
+    "Kallini and colleagues found in 2024 that GPT-2 learns some impossible languages less easily than English. Bowers and Mitchell reply that some impossible languages were learned almost as easily, and the hard ones were simply more random. Models also see far more text than any child hears."
+  ],
+  "wouldSettle": [
+    "A model trained on about as much language as a child hears learns grammar about as well as a child.",
+    "It also finds hard the impossible languages that linguists choose before training."
+  ],
+  "wouldNotCount": "A model trained on billions of words performing well. Children hear far fewer.",
+  "firstStep": "Train small models on child-sized amounts of text and compare how they learn possible and impossible languages.",
+  "sources": [
+    {
+      "title": "Kallini and colleagues, Mission: Impossible Language Models, 2024",
+      "url": "https://arxiv.org/html/2401.06416v1",
+      "checked": "summary only"
+    },
+    {
+      "title": "Bowers and Mitchell, reply, 2025",
+      "url": "https://arxiv.org/pdf/2511.11389",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "added",
+      "note": "Added from search summaries and abstracts. No source has yet been compared with its full text."
+    }
+  ]
+}
