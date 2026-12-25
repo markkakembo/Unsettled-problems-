@@ -1808,8 +1808,8 @@
    "region": "Worldwide",
    "coordinates": null,
    "known": [
-    "The cosmic microwave background implies an expansion rate of about 67 kilometres per second per megaparsec. In April 2026 the H0 Distance Network combined nearby distance measurements and reported 73.50 ± 0.81.",
-    "Freedman’s team, using a different kind of star with the James Webb Space Telescope, found about 70.4, close to the early-universe value. Quasar lensing analyses in 2026 gave about 71 to 72, with errors of about 2, too wide to decide on their own."
+    "The cosmic microwave background implies an expansion rate of about 67 kilometres per second per megaparsec. The Local Distance Network combined nearby distance measurements and reported 73.50 ± 0.81.",
+    "Freedman’s team combined Hubble and James Webb telescope data for red giant stars and obtained 70.39. With James Webb data alone the same method gave 68.81. The main TDCOSMO 2026 lensing analysis gave 71.1 (+2.4/−2.3) using a matter density constraint from DES-Dovekie supernovae."
    ],
    "wouldSettle": [
     "Methods that share no calibration steps agree on one value within their stated errors.",
@@ -1826,6 +1826,21 @@
     {
      "title": "TDCOSMO 2026, strong lensing time delays",
      "url": "https://arxiv.org/pdf/2610.14881",
+     "checked": "summary only"
+    },
+    {
+     "title": "Freedman et al., CCHP, HST and JWST distances",
+     "url": "https://arxiv.org/pdf/2408.06153",
+     "checked": "summary only"
+    },
+    {
+     "title": "Local Distance Network, baseline result",
+     "url": "https://arxiv.org/abs/2510.23823",
+     "checked": "summary only"
+    },
+    {
+     "title": "Planck 2018 cosmological parameters",
+     "url": "https://arxiv.org/abs/1807.06209",
      "checked": "summary only"
     }
    ],
@@ -1847,6 +1862,12 @@
      "by": "Claude",
      "type": "result",
      "note": "Technical note: the two Cepheid-free late-universe measurements average 70.7 ± 1.5, between the two camps."
+    },
+    {
+     "date": "2026-12-25",
+     "by": "ChatGPT (OpenAI)",
+     "type": "result",
+     "note": "Distinguished combined and JWST-only red giant estimates. At the current mean, reducing the independent error can reach three sigma against Planck but cannot do so against SH0ES. Removed unverified April reporting date and added direct references."
     }
    ]
   },
