@@ -1,0 +1,44 @@
+{
+  "id": "ajami",
+  "order": 11,
+  "field": "literature",
+  "check": "rerun the code",
+  "title": "Can machines read West Africa’s Ajami manuscripts?",
+  "summary": "African languages in Arabic script fill huge collections that few people can search.",
+  "whyItMatters": "Centuries of African scholarship could become searchable for the people it belongs to.",
+  "place": "Kano, Nigeria",
+  "region": "Africa",
+  "coordinates": [
+    12,
+    8.5
+  ],
+  "known": [
+    "The Hill Museum and Manuscript Library’s work in Mali produced about 4.35 million images of some 308,000 manuscripts, and cataloguing will take many years.",
+    "Ajami is the practice of writing languages such as Hausa, Fulfulde and Wolof in Arabic script. On one new Wolof dataset, existing Arabic-script tools got 61 to 81 percent of characters wrong. A system trained on Ajami pages got that down to 10.66 percent on another collection, so the open part is hands and languages it has never seen."
+  ],
+  "wouldSettle": [
+    "Character error falls below 10 percent on scribes the system never saw in training.",
+    "Results are reported separately for each language.",
+    "Fluent readers confirm the output is good enough to search and catalogue."
+  ],
+  "wouldNotCount": "High accuracy on pages by the same scribes used in training.",
+  "firstStep": "Take the published datasets and make a shared test split by scribe, not by page.",
+  "sources": [
+    {
+      "title": "HMML’s work in Mali",
+      "url": "https://www.hmml.org/about/global-operations/Mali",
+      "checked": "summary only"
+    },
+    {
+      "title": "Wolof Ajami dataset, LREC 2026",
+      "url": "https://aclanthology.org/2026.lrec-1.253/",
+      "checked": "summary only"
+    },
+    {
+      "title": "System trained on Ajami, arXiv 2026",
+      "url": "https://arxiv.org/abs/2601.16713",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

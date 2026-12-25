@@ -1,0 +1,49 @@
+{
+  "id": "ego-depletion",
+  "order": 21,
+  "field": "psychology",
+  "check": "new evidence",
+  "title": "Does willpower run out?",
+  "summary": "A once-standard finding shrank from 0.62 to almost nothing. Almost.",
+  "whyItMatters": "Advice on diet, study and addiction was built on it.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "An early pooled estimate put the effect of tiring out self-control at d = 0.62. A 23-lab study in 2016 found 0.04, and a 36-lab study of 3,531 people in 2021 found 0.06. Neither differed reliably from zero.",
+    "A separate 12-lab study with another task did find a small effect of 0.10."
+  ],
+  "wouldSettle": [
+    "The task is first shown to cause real mental fatigue.",
+    "Sessions last long enough to resemble daily life, not a few minutes.",
+    "Both sides sign off on the design and on the smallest effect that would matter."
+  ],
+  "wouldNotCount": "Another short lab task with a small sample.",
+  "firstStep": "Pool only the multi-lab studies and estimate the largest effect the data still allow.",
+  "sources": [
+    {
+      "title": "Vohs et al. 2021, 36 labs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34520296/",
+      "checked": "summary only"
+    },
+    {
+      "title": "12-lab replication",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186735",
+      "doi": "10.1177/1948550619887702",
+      "checked": "full text"
+    },
+    {
+      "title": "Hagger and Chatzisarantis 2016",
+      "url": "https://nature.berkeley.edu/garbelottoat/wp-content/uploads/hagger-chatzisarantis-2016.pdf",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "review",
+      "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "future-people",
+  "order": 36,
+  "field": "philosophy",
+  "check": "expert judgement",
+  "title": "How much should we count people not yet born?",
+  "summary": "One small percentage shapes how much governments spend to prevent future climate harm.",
+  "whyItMatters": "It changes how much is spent now on climate, nuclear waste and pandemics.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "The social discount rate says how much less a benefit is worth because it comes later. A survey of more than 200 experts found recommendations from 0 to 10 percent, though most could accept 2 percent.",
+    "A 2023 survey found that philosophers and economists largely agree on about 2 percent, for different reasons. Philosophers are less willing to discount people simply for living later. Agreement on a number is not a justification for it."
+  ],
+  "wouldSettle": [
+    "Each argument is written out so that its moral and factual premises are separate.",
+    "Specialists on both sides agree which premise they reject.",
+    "People from low-income and climate-exposed countries take part, not only experts from rich ones."
+  ],
+  "wouldNotCount": "The market interest rate on its own. It shows what people do, not what they owe each other.",
+  "firstStep": "Write the case for 0 percent and the case for 2 percent as numbered premises, and mark the first point where they part.",
+  "sources": [
+    {
+      "title": "Discounting disentangled, LSE",
+      "url": "https://www.lse.ac.uk/granthaminstitute/publication/discounting-disentangled",
+      "checked": "summary only"
+    },
+    {
+      "title": "Philosophers and economists compared, CESifo working paper",
+      "url": "https://www.cesifo.org/DocDL/cesifo1_wp9930.pdf",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

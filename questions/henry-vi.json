@@ -1,0 +1,44 @@
+{
+  "id": "henry-vi",
+  "order": 9,
+  "field": "literature",
+  "check": "rerun the code",
+  "title": "Did Marlowe co-write the Henry VI plays?",
+  "summary": "A major edition says yes. Critics say the method was never properly tested.",
+  "whyItMatters": "Courts, scholars and AI detectors all lean on methods like the one in dispute.",
+  "place": "London, England",
+  "region": "Europe",
+  "coordinates": [
+    51.5,
+    -0.1
+  ],
+  "known": [
+    "The New Oxford Shakespeare credited Christopher Marlowe as co-author in 2016. Support came partly from a 2016 study of how function words follow one another.",
+    "Ros Barber and Pervez Rizvi have each published critiques of that method. Darren Freebury-Jones has argued for Thomas Kyd’s hand in Part One instead."
+  ],
+  "wouldSettle": [
+    "The method is tested blind on scenes of known authorship, at the same length as the disputed ones.",
+    "“None of these authors” is an allowed answer, and is given when it should be.",
+    "Two unrelated methods agree scene by scene."
+  ],
+  "wouldNotCount": "Rare phrases shared with one writer, without counting how often such matches happen by chance.",
+  "firstStep": "Publish a blind test set of scenes by Marlowe, Kyd, Shakespeare and others, with the answers sealed.",
+  "sources": [
+    {
+      "title": "Segarra et al. 2016, Shakespeare Quarterly",
+      "url": "https://muse.jhu.edu/article/643795",
+      "checked": "summary only"
+    },
+    {
+      "title": "Barber’s critique, Goldsmiths repository",
+      "url": "https://research.gold.ac.uk/id/eprint/26737",
+      "checked": "summary only"
+    },
+    {
+      "title": "New Oxford announcement, NPR",
+      "url": "https://www.npr.org/sections/thetwo-way/2016/10/24/499144368/christopher-marlowe-officially-credited-as-co-author-of-3-shakespeare-plays",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

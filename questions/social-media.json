@@ -1,0 +1,31 @@
+{
+  "id": "social-media",
+  "order": 24,
+  "field": "psychology",
+  "check": "new evidence",
+  "title": "Does social media harm teenagers’ mental health?",
+  "summary": "The US National Academies found the evidence did not show a population-wide effect.",
+  "whyItMatters": "Countries are writing age limits into law now.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "A 2024 National Academies report concluded that the research did not support saying social media causes changes in adolescent health across the population. Most studies could not tell which came first, the use or the distress.",
+    "The same report noted stronger evidence of harm from Facebook’s staggered arrival at US colleges, and possible benefits as well as harms."
+  ],
+  "wouldSettle": [
+    "Access changes for reasons unrelated to the teenagers, such as a law or a staged rollout.",
+    "Outcomes and vulnerable groups are named in advance.",
+    "Results are given for each group, since an average of zero can hide harm."
+  ],
+  "wouldNotCount": "Correlations between screen time and mood, however large the survey.",
+  "firstStep": "List school phone bans and age laws with clear start dates, and check which have health data from before and after.",
+  "sources": [
+    {
+      "title": "Social Media and Adolescent Health, National Academies 2024",
+      "url": "https://www.nationalacademies.org/read/27396/chapter/2",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "homer",
+  "order": 30,
+  "field": "literature",
+  "check": "rerun the code",
+  "title": "Did one poet compose both the Iliad and the Odyssey?",
+  "summary": "People have argued about it since antiquity, and new tools have not ended it.",
+  "whyItMatters": "It is the test case for how great works arise without a single known author.",
+  "place": "Aegean coast",
+  "region": "Europe",
+  "coordinates": [
+    38.4,
+    26.1
+  ],
+  "known": [
+    "Some ancient readers already gave the two poems to different poets. Milman Parry and Albert Lord showed how such poems can be composed in performance from inherited phrases, which complicates the idea of a single author.",
+    "In 2022 Pavlopoulos and Konstantinidou used statistical language models to find passages in each poem whose language stands apart. A shared tradition can hide differences between poets, and the medieval text is very uniform."
+  ],
+  "wouldSettle": [
+    "A method correctly separates poets who share one oral tradition, on recorded songs where the singer is known.",
+    "The same method, unchanged, is run on both poems.",
+    "It reports how often it would be wrong on poems this old."
+  ],
+  "wouldNotCount": "Differences in subject. A war poem and a voyage home will use different words.",
+  "firstStep": "Find recorded epics by several singers from one tradition, and test whether any method can tell the singers apart.",
+  "sources": [
+    {
+      "title": "Computational authorship analysis of the Homeric poems, 2022",
+      "url": "https://link.springer.com/article/10.1007/s42803-022-00046-7",
+      "checked": "summary only"
+    },
+    {
+      "title": "Homeric Question, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Homeric_Question",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "slave-trades",
+  "order": 26,
+  "field": "history",
+  "check": "rerun the code",
+  "title": "How much of Africa’s income gap comes from the slave trades?",
+  "summary": "A landmark study found a lasting cost. Critics ask whether maps can mislead statistics.",
+  "whyItMatters": "The size of the damage matters to debates on aid, debt and repair.",
+  "place": "Ouidah, Benin",
+  "region": "Africa",
+  "coordinates": [
+    6.4,
+    2.1
+  ],
+  "known": [
+    "In 2008 Nathan Nunn linked the number of people taken from each African country to lower income today. Morgan Kelly later tested 27 studies of this kind and argued that many could be fitting geographic noise, because neighbouring places resemble each other.",
+    "A 2021 re-analysis reported that the income result is sensitive to adding a measure of malaria. It also found that results for literacy depend on how geography is handled. The harm of the trades is not in question here, only the size of the measured effect on incomes now."
+  ],
+  "wouldSettle": [
+    "The original data are re-run with methods for neighbouring places that both sides accept beforehand.",
+    "Malaria, terrain and colonial rule are included by a rule fixed in advance.",
+    "The estimate is reported as a range, and repeated on data the original study did not use."
+  ],
+  "wouldNotCount": "Choosing the one map correction that makes the effect vanish, or the one that makes it largest.",
+  "firstStep": "Reproduce the 2008 result from its public data, then replace the key variable with artificial geographic noise and compare.",
+  "sources": [
+    {
+      "title": "Kelly on persistence studies, CEPR",
+      "url": "https://cepr.org/voxeu/columns/standard-errors-persistence",
+      "checked": "summary only"
+    },
+    {
+      "title": "Re-analysis of slavery and education, 2021",
+      "url": "https://nowpublishers.com/article/Details/HPE-0015",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

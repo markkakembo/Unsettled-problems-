@@ -1,0 +1,39 @@
+{
+  "id": "great-divergence",
+  "order": 6,
+  "field": "history",
+  "check": "rerun the code",
+  "title": "When did Europe pull ahead of China?",
+  "summary": "The answer moves by a century or more depending on how you measure.",
+  "whyItMatters": "Every theory of why some countries became rich depends on the date.",
+  "place": "Yangzi Delta, China",
+  "region": "Asia",
+  "coordinates": [
+    31.2,
+    120.6
+  ],
+  "known": [
+    "Kenneth Pomeranz argued that England and the Lower Yangzi had similar living standards until about 1800. Broadberry, Guan and Li estimated output for China from 980 to 1850 and concluded the gap opened earlier than the nineteenth century.",
+    "Part of the dispute is about error: one Oxford discussion paper argues their error margins should be much wider."
+  ],
+  "wouldSettle": [
+    "All the main wage, price and output series are put in one open dataset.",
+    "The date of divergence is reported as a range, with every source of error carried through.",
+    "The range holds when any single series is removed."
+  ],
+  "wouldNotCount": "A new point estimate with no error range, or England compared with all of China instead of its richest region.",
+  "firstStep": "Reproduce one published series, then widen its margins and see how far the date moves.",
+  "sources": [
+    {
+      "title": "Broadberry, Guan and Li 2018, Journal of Economic History",
+      "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/china-europe-and-the-great-divergence-a-study-in-historical-national-accounting-9801850/6451E62524E28874293D8ED6DED9A24F/core-reader",
+      "checked": "summary only"
+    },
+    {
+      "title": "Lower Yangzi real wages, LSE working paper",
+      "url": "https://www.lse.ac.uk/asset-library/information/liu-updated-wp-339.pdf",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

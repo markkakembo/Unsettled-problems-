@@ -1,0 +1,44 @@
+{
+  "id": "linear-a",
+  "order": 1,
+  "field": "history",
+  "check": "rerun the code",
+  "title": "What language does Linear A record?",
+  "summary": "About 1,400 Minoan inscriptions survive, and nobody can read them.",
+  "whyItMatters": "A reading would open the records of one of Europe’s earliest literate societies.",
+  "place": "Crete, Greece",
+  "region": "Europe",
+  "coordinates": [
+    35.3,
+    25.2
+  ],
+  "known": [
+    "Linear A was used on Bronze Age Crete. The surviving corpus is about 1,427 objects carrying roughly 7,400 signs, which is very little text to test a theory on. The related script Linear B was read in 1952 and turned out to be early Greek.",
+    "In 2026 an engineer working with AI claimed the language is Semitic. That claim was reported in the press and had not passed peer review when we checked."
+  ],
+  "wouldSettle": [
+    "Sound values and a word list are published before testing.",
+    "They give sensible readings on inscriptions held back from the start, scored by people who do not know which readings are real.",
+    "The same method, run on shuffled inscriptions, fails."
+  ],
+  "wouldNotCount": "A list of words that resemble a known language. With so few signs, chance matches are easy to find.",
+  "firstStep": "Use the open SigLA database to set aside a random fifth of the inscriptions, then publish which ones.",
+  "sources": [
+    {
+      "title": "SigLA: the signs of Linear A, Cambridge repository",
+      "url": "https://www.repository.cam.ac.uk/items/25c5d712-6e4c-4435-86a5-30f769ea4072",
+      "checked": "summary only"
+    },
+    {
+      "title": "Linear A, corpus figures, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Linear_A",
+      "checked": "summary only"
+    },
+    {
+      "title": "Report of the 2026 claim, Greek Reporter",
+      "url": "https://greekreporter.com/2026/07/30/ai-engineer-claim-decipher-linear-a/",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

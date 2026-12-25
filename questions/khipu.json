@@ -1,0 +1,44 @@
+{
+  "id": "khipu",
+  "order": 3,
+  "field": "history",
+  "check": "rerun the code",
+  "title": "Do any khipus record language?",
+  "summary": "Inca knotted cords hold numbers. Whether some also hold words is disputed.",
+  "whyItMatters": "If khipus hold stories, the Inca wrote their own history, and we have been reading only the invaders’.",
+  "place": "Cusco, Peru",
+  "region": "Americas",
+  "coordinates": [
+    -13.5,
+    -72
+  ],
+  "known": [
+    "Sabine Hyland studied two khipus from Collata, Peru, that their keepers describe as letters. She counted 95 distinct cord symbols, within the range of a writing system, and proposed readings for two lineage names.",
+    "The Open Khipu Repository still describes the system as undeciphered. A 2026 preprint warns that patterns found across that collection can come from how records were made, not from the khipus."
+  ],
+  "wouldSettle": [
+    "A proposed reading predicts features of khipus not used to build it.",
+    "The result survives controls for missing data and for which museum recorded the khipu.",
+    "At least one reading is backed by a separate written document."
+  ],
+  "wouldNotCount": "Clusters in the database with no check against incomplete records.",
+  "firstStep": "Rerun one published pattern in the open data after shuffling cords within each khipu.",
+  "sources": [
+    {
+      "title": "Collata khipus, Current Anthropology press release",
+      "url": "https://www.journals.uchicago.edu/journals/ca/pr/170419",
+      "checked": "summary only"
+    },
+    {
+      "title": "Open Khipu Repository, Zenodo",
+      "url": "https://zenodo.org/records/18025748",
+      "checked": "summary only"
+    },
+    {
+      "title": "Structural pattern mining audit, arXiv 2026",
+      "url": "https://arxiv.org/abs/2607.00185",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

@@ -1,0 +1,36 @@
+{
+  "id": "story-arcs",
+  "order": 10,
+  "field": "literature",
+  "check": "rerun the code",
+  "title": "Do stories everywhere share the same few shapes?",
+  "summary": "Six emotional arcs were found in English-language books. Nobody has shown they travel.",
+  "whyItMatters": "If plots have universal shapes, that says something about minds and not only books.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Reagan and colleagues traced the emotional rise and fall of more than a thousand Project Gutenberg stories in 2016 and reported six basic arcs.",
+    "A 2023 Leiden thesis using another technique found most of the shapes again, though some stories changed category. We found no test on oral traditions or on non-English collections."
+  ],
+  "wouldSettle": [
+    "The same analysis is run on several large collections outside English, scored in the original language.",
+    "The shapes appear more often than in scrambled versions of the same stories.",
+    "Two different ways of scoring emotion agree."
+  ],
+  "wouldNotCount": "Translated texts scored with an English word list.",
+  "firstStep": "Repeat the original study with scrambled chapters as a control, then try one African or Asian language collection.",
+  "sources": [
+    {
+      "title": "Reagan et al. 2016, arXiv",
+      "url": "https://arxiv.org/abs/1606.07772v3",
+      "checked": "summary only"
+    },
+    {
+      "title": "Leiden replication thesis, 2023",
+      "url": "https://studenttheses.universiteitleiden.nl/access/item%3A3641795/download",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

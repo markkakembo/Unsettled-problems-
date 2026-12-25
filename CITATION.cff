@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: To cite this collection, use the details below. To cite a finding, cite the original paper.
+title: "Unsettled: open questions in history, literature, philosophy and psychology"
+type: dataset
+authors:
+  - given-names: Mark
+    family-names: Kakembo
+license: MIT
+repository-code: https://github.com/markkakembo/Unsettled-problems-
+date-released: 2026-12-25

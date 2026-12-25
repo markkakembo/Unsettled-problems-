@@ -1,0 +1,43 @@
+{
+  "id": "lost-books",
+  "order": 32,
+  "field": "literature",
+  "check": "rerun the code",
+  "title": "How much of the world’s literature has been lost?",
+  "summary": "For medieval European romances, a method from ecology says most manuscripts are gone.",
+  "whyItMatters": "Knowing what is missing changes what we can say about what remains.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "In 2022 Mike Kestemont, Folgert Karsdorp and colleagues borrowed a method ecologists use to count unseen species. They estimated that more than 90 percent of the manuscripts of medieval chivalric and heroic tales are lost.",
+    "Survival varied widely: about 19 percent of the Irish manuscripts against 5 percent of the English ones. The study covered European languages only."
+  ],
+  "wouldSettle": [
+    "The method predicts losses in a collection whose full original catalogue survives.",
+    "It is run on at least two traditions outside Europe, such as Arabic, Sanskrit, Chinese or Ge’ez.",
+    "The estimates come with error ranges and hold when copies are not lost at random."
+  ],
+  "wouldNotCount": "Counting what survives, or multiplying one library fire by a guess.",
+  "firstStep": "Find a library with both an old catalogue and a modern one, hide the old one, and test the prediction.",
+  "sources": [
+    {
+      "title": "Forgotten books, Science 2022, Oxford repository",
+      "url": "https://ora.ox.ac.uk/objects/uuid:3a462be7-d808-4267-a554-4ba199ddde72",
+      "checked": "summary only"
+    },
+    {
+      "title": "Summary, University of Oxford",
+      "url": "https://www.ox.ac.uk/news/2022-02-18-everyone-has-heard-king-arthur-90-medieval-manuscripts-chivalry-and-heroism-have",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "correction",
+      "note": "English manuscript survival changed from 7 to 5 percent. The first figure came from a press release; the authors’ published results give 4.9 percent."
+    }
+  ]
+}

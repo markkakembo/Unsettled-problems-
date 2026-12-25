@@ -1,0 +1,10 @@
+name: Review a question
+description: Check a question against its sources, as a specialist, a reader or with an AI
+title: "Review: "
+labels: [review]
+body:
+  - {type: input, id: question, attributes: {label: Question ID, description: "For example linear-a"}, validations: {required: true}}
+  - {type: textarea, id: found, attributes: {label: "What is right, wrong or missing?", description: "For each correction, give the source and the passage"}, validations: {required: true}}
+  - {type: textarea, id: opened, attributes: {label: "Which sources did you read in full?"}, validations: {required: true}}
+  - {type: input, id: who, attributes: {label: "Who did the review?", description: "Your name or handle, or the AI and what you checked yourself"}, validations: {required: true}}
+  - {type: input, id: link, attributes: {label: "Specialist? A link that shows your field", description: "Optional. A university or ORCID page"}}

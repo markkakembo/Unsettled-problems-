@@ -1,0 +1,39 @@
+{
+  "id": "consciousness",
+  "order": 14,
+  "field": "philosophy",
+  "check": "new evidence",
+  "title": "Which theory of consciousness survives a fair test?",
+  "summary": "Two leading theories agreed on a test in advance. Both came out damaged.",
+  "whyItMatters": "Doctors need an answer for patients who cannot respond.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Supporters of integrated information theory and global neuronal workspace theory agreed on predictions beforehand. The study of 256 people appeared in Nature in 2025.",
+    "Some predictions of each theory held, while key claims of both were seriously challenged. That leaves the field with better tests and no winner."
+  ],
+  "wouldSettle": [
+    "A new test targets a prediction on which the theories truly disagree.",
+    "Each side states in writing which result would make it give up a core claim.",
+    "Two independent teams get the same answer."
+  ],
+  "wouldNotCount": "Finding brain activity that goes along with awareness. Every theory expects that.",
+  "firstStep": "Read the 2025 paper and list which failed predictions each side now calls essential, and which optional.",
+  "sources": [
+    {
+      "title": "Cogitate Consortium 2025, Nature, PubMed record",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40307561/",
+      "doi": "10.1038/s41586-025-08888-1",
+      "checked": "full text"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "review",
+      "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+  ]
+}

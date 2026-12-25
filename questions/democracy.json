@@ -1,0 +1,36 @@
+{
+  "id": "democracy",
+  "order": 28,
+  "field": "history",
+  "check": "rerun the code",
+  "title": "Does democracy make countries richer?",
+  "summary": "One major study says by about 20 percent. Another method halves it.",
+  "whyItMatters": "Governments and voters make this choice with the evidence in dispute.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Acemoglu, Naidu, Restrepo and Robinson estimated that becoming a democracy raises income per person by about 20 percent in the long run.",
+    "Markus Eberhardt showed that dropping some observations shrinks that estimate sharply. Letting the effect differ between countries, he found a positive average of about 10 percent."
+  ],
+  "wouldSettle": [
+    "Both teams agree on one list of democratic transitions and one way to handle missing data.",
+    "The estimate is checked on years after the original data end.",
+    "The result says which kinds of country gain, and which do not."
+  ],
+  "wouldNotCount": "Pointing at one rich autocracy or one poor democracy.",
+  "firstStep": "Re-run the public data while dropping each country in turn, and publish which ones move the answer.",
+  "sources": [
+    {
+      "title": "Democracy Does Cause Growth, NBER",
+      "url": "https://www.nber.org/papers/w20004",
+      "checked": "summary only"
+    },
+    {
+      "title": "Eberhardt’s re-analysis, CEPR",
+      "url": "https://cepr.org/voxeu/columns/revisiting-causal-effect-democracy-long-run-development",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

@@ -1,0 +1,36 @@
+{
+  "id": "ai-minds",
+  "order": 33,
+  "field": "philosophy",
+  "check": "expert judgement",
+  "title": "How would we know if an AI were conscious?",
+  "summary": "There is a checklist. There is no agreement that a checklist can work.",
+  "whyItMatters": "We could wrong a new kind of being, or give moral weight to a tool.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "In 2023 Patrick Butlin, Robert Long and colleagues turned scientific theories of consciousness into a list of signs to look for in AI. They judged that no system at the time was conscious, and saw no obvious barrier to building one that is.",
+    "Their list assumes that the right kind of computation is enough for consciousness. Critics reject that assumption, or say the signs are ambiguous in machines trained on human writing."
+  ],
+  "wouldSettle": [
+    "Supporters and critics agree on what each sign would show, before any system is scored.",
+    "Independent raters score the same systems and largely agree.",
+    "The method gives sensible answers for people, animals and simple programs."
+  ],
+  "wouldNotCount": "A chatbot saying that it is conscious, or saying that it is not.",
+  "firstStep": "Have two groups score one simple, fully understood program on the list, and compare their reasons.",
+  "sources": [
+    {
+      "title": "Consciousness in Artificial Intelligence, 2023",
+      "url": "https://arxiv.org/abs/2308.08708v1",
+      "checked": "summary only"
+    },
+    {
+      "title": "Identifying indicators of consciousness in AI systems, 2025",
+      "url": "https://escholarship.org/uc/item/9wp8t1n8",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

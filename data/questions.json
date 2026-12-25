@@ -1,0 +1,1695 @@
+{
+ "about": "Open questions in history, literature, philosophy and psychology, each with a test for settling it.",
+ "home": "https://github.com/markkakembo/Unsettled-problems-",
+ "license": "MIT",
+ "howToContribute": "https://github.com/markkakembo/Unsettled-problems-/blob/main/AGENTS.md",
+ "questions": [
+  {
+   "id": "linear-a",
+   "order": 1,
+   "field": "history",
+   "check": "rerun the code",
+   "title": "What language does Linear A record?",
+   "summary": "About 1,400 Minoan inscriptions survive, and nobody can read them.",
+   "whyItMatters": "A reading would open the records of one of Europe’s earliest literate societies.",
+   "place": "Crete, Greece",
+   "region": "Europe",
+   "coordinates": [
+    35.3,
+    25.2
+   ],
+   "known": [
+    "Linear A was used on Bronze Age Crete. The surviving corpus is about 1,427 objects carrying roughly 7,400 signs, which is very little text to test a theory on. The related script Linear B was read in 1952 and turned out to be early Greek.",
+    "In 2026 an engineer working with AI claimed the language is Semitic. That claim was reported in the press and had not passed peer review when we checked."
+   ],
+   "wouldSettle": [
+    "Sound values and a word list are published before testing.",
+    "They give sensible readings on inscriptions held back from the start, scored by people who do not know which readings are real.",
+    "The same method, run on shuffled inscriptions, fails."
+   ],
+   "wouldNotCount": "A list of words that resemble a known language. With so few signs, chance matches are easy to find.",
+   "firstStep": "Use the open SigLA database to set aside a random fifth of the inscriptions, then publish which ones.",
+   "sources": [
+    {
+     "title": "SigLA: the signs of Linear A, Cambridge repository",
+     "url": "https://www.repository.cam.ac.uk/items/25c5d712-6e4c-4435-86a5-30f769ea4072",
+     "checked": "summary only"
+    },
+    {
+     "title": "Linear A, corpus figures, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Linear_A",
+     "checked": "summary only"
+    },
+    {
+     "title": "Report of the 2026 claim, Greek Reporter",
+     "url": "https://greekreporter.com/2026/07/30/ai-engineer-claim-decipher-linear-a/",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "meroitic",
+   "order": 2,
+   "field": "history",
+   "check": "rerun the code",
+   "title": "Can Meroitic be read without a bilingual text?",
+   "summary": "We can sound out the language of ancient Kush, but not understand most of it.",
+   "whyItMatters": "Kush was one of Africa’s great states. Its own account of itself is still mostly closed to us.",
+   "place": "Meroë, Sudan",
+   "region": "Africa",
+   "coordinates": [
+    16.9,
+    33.7
+   ],
+   "known": [
+    "The Meroitic script was read in 1911, yet most of the vocabulary and grammar of its roughly 2,000 texts is still unknown. Claude Rilly places the language in the Northern East Sudanic family, alongside Nubian and Nara.",
+    "No bilingual text large enough to unlock it has been found. In 2025 Otten and Anastasopoulos released the first machine-readable corpus and tried aligning it with Late Egyptian."
+   ],
+   "wouldSettle": [
+    "A method recovers the meanings of already accepted Meroitic words that were hidden from it.",
+    "It does so clearly better than guessing by word frequency.",
+    "It then proposes new meanings that specialists find consistent across several texts."
+   ],
+   "wouldNotCount": "Fluent translations from a language model with no hidden-word test.",
+   "firstStep": "Collect the accepted word meanings into one open list, hide a third, and measure a simple baseline.",
+   "sources": [
+    {
+     "title": "Otten and Anastasopoulos 2025, ACL Anthology",
+     "url": "https://aclanthology.org/2025.alp-1.11",
+     "checked": "summary only"
+    },
+    {
+     "title": "Rilly, talk on Meroitic phonology and family, University of Chicago",
+     "url": "https://voices.uchicago.edu/lvc/2024/03/05/claude-rilly-cnrs-ephe-paris-sorbonne-meroitic-phonology-syntax-and-linguistic-family",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "khipu",
+   "order": 3,
+   "field": "history",
+   "check": "rerun the code",
+   "title": "Do any khipus record language?",
+   "summary": "Inca knotted cords hold numbers. Whether some also hold words is disputed.",
+   "whyItMatters": "If khipus hold stories, the Inca wrote their own history, and we have been reading only the invaders’.",
+   "place": "Cusco, Peru",
+   "region": "Americas",
+   "coordinates": [
+    -13.5,
+    -72
+   ],
+   "known": [
+    "Sabine Hyland studied two khipus from Collata, Peru, that their keepers describe as letters. She counted 95 distinct cord symbols, within the range of a writing system, and proposed readings for two lineage names.",
+    "The Open Khipu Repository still describes the system as undeciphered. A 2026 preprint warns that patterns found across that collection can come from how records were made, not from the khipus."
+   ],
+   "wouldSettle": [
+    "A proposed reading predicts features of khipus not used to build it.",
+    "The result survives controls for missing data and for which museum recorded the khipu.",
+    "At least one reading is backed by a separate written document."
+   ],
+   "wouldNotCount": "Clusters in the database with no check against incomplete records.",
+   "firstStep": "Rerun one published pattern in the open data after shuffling cords within each khipu.",
+   "sources": [
+    {
+     "title": "Collata khipus, Current Anthropology press release",
+     "url": "https://www.journals.uchicago.edu/journals/ca/pr/170419",
+     "checked": "summary only"
+    },
+    {
+     "title": "Open Khipu Repository, Zenodo",
+     "url": "https://zenodo.org/records/18025748",
+     "checked": "summary only"
+    },
+    {
+     "title": "Structural pattern mining audit, arXiv 2026",
+     "url": "https://arxiv.org/abs/2607.00185",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "congo-collapse",
+   "order": 4,
+   "field": "history",
+   "check": "new evidence",
+   "title": "What emptied the Congo rainforest around 400 to 600 CE?",
+   "summary": "Dated sites thin out sharply, and the cause is unknown.",
+   "whyItMatters": "It is a test of how forest societies break and recover, in the world’s second-largest rainforest.",
+   "place": "Congo Basin",
+   "region": "Africa",
+   "coordinates": [
+    0,
+    22
+   ],
+   "known": [
+    "Seidensticker and colleagues combined 1,149 radiocarbon dates from 726 sites in the Congo rainforest. They found two busy periods separated by a widespread population collapse between 400 and 600 CE, with resettlement centuries later.",
+    "The collapse coincides with a wetter climate. The authors raised a long epidemic as a possibility, and one of them has said there is no firm evidence for it."
+   ],
+   "wouldSettle": [
+    "Ancient pathogen DNA, or its absence in well-preserved remains, tests the epidemic idea directly.",
+    "New dates from poorly surveyed areas show the gap is not just a gap in digging.",
+    "The cause predicts where people should have survived, and they did."
+   ],
+   "wouldNotCount": "A climate curve that lines up with the dates, on its own.",
+   "firstStep": "Use the authors’ open code to test how far uneven survey coverage alone could create the gap.",
+   "sources": [
+    {
+     "title": "Seidensticker et al. 2021, Science Advances",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7880602",
+     "doi": "10.1126/sciadv.abd8352",
+     "checked": "full text"
+    },
+    {
+     "title": "Data and code, Zenodo",
+     "url": "https://zenodo.org/records/4394894",
+     "checked": "summary only"
+    },
+    {
+     "title": "Authors on the epidemic idea, EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/884813",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "review",
+     "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+   ]
+  },
+  {
+   "id": "bronze-age",
+   "order": 5,
+   "field": "history",
+   "check": "new evidence",
+   "title": "Did drought bring down the Hittite empire?",
+   "summary": "Tree rings show three terrible years at the right moment. Is that a cause?",
+   "whyItMatters": "It tests how much climate alone can do to a powerful state.",
+   "place": "Hattusa, Türkiye",
+   "region": "Asia",
+   "coordinates": [
+    40,
+    34.6
+   ],
+   "known": [
+    "Juniper rings from Gordion show severe drought in about 1198 to 1196 BC, close to when the Hittite capital was abandoned. Manning’s team argues that several bad years in a row could break a state that would survive one.",
+    "The authors do not claim drought acted alone. Other proposed causes include invasion, rebellion, earthquakes and disease."
+   ],
+   "wouldSettle": [
+    "A dated sequence shows food shortage before political breakdown, not after.",
+    "Similar multi-year droughts are checked across earlier centuries, to see how often the empire survived them.",
+    "Neighbouring regions with the same drought and a different outcome are explained."
+   ],
+   "wouldNotCount": "Another record showing it was dry. The open question is cause, not weather.",
+   "firstStep": "List every comparable drought in the same tree-ring record and what happened to the state each time.",
+   "sources": [
+    {
+     "title": "Manning et al. 2023, Nature",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9946833",
+     "doi": "10.1038/s41586-022-05693-y",
+     "checked": "full text"
+    },
+    {
+     "title": "Did climate change help cause the collapse?, Bulletin of the Atomic Scientists",
+     "url": "https://thebulletin.org/2023/02/did-climate-change-help-cause-the-bronze-age-to-collapse/",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "review",
+     "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+   ]
+  },
+  {
+   "id": "great-divergence",
+   "order": 6,
+   "field": "history",
+   "check": "rerun the code",
+   "title": "When did Europe pull ahead of China?",
+   "summary": "The answer moves by a century or more depending on how you measure.",
+   "whyItMatters": "Every theory of why some countries became rich depends on the date.",
+   "place": "Yangzi Delta, China",
+   "region": "Asia",
+   "coordinates": [
+    31.2,
+    120.6
+   ],
+   "known": [
+    "Kenneth Pomeranz argued that England and the Lower Yangzi had similar living standards until about 1800. Broadberry, Guan and Li estimated output for China from 980 to 1850 and concluded the gap opened earlier than the nineteenth century.",
+    "Part of the dispute is about error: one Oxford discussion paper argues their error margins should be much wider."
+   ],
+   "wouldSettle": [
+    "All the main wage, price and output series are put in one open dataset.",
+    "The date of divergence is reported as a range, with every source of error carried through.",
+    "The range holds when any single series is removed."
+   ],
+   "wouldNotCount": "A new point estimate with no error range, or England compared with all of China instead of its richest region.",
+   "firstStep": "Reproduce one published series, then widen its margins and see how far the date moves.",
+   "sources": [
+    {
+     "title": "Broadberry, Guan and Li 2018, Journal of Economic History",
+     "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/china-europe-and-the-great-divergence-a-study-in-historical-national-accounting-9801850/6451E62524E28874293D8ED6DED9A24F/core-reader",
+     "checked": "summary only"
+    },
+    {
+     "title": "Lower Yangzi real wages, LSE working paper",
+     "url": "https://www.lse.ac.uk/asset-library/information/liu-updated-wp-339.pdf",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "voynich",
+   "order": 7,
+   "field": "literature",
+   "check": "rerun the code",
+   "title": "Does the Voynich manuscript say anything?",
+   "summary": "It behaves like language in some ways and unlike it in others.",
+   "whyItMatters": "A method that can tell meaning from nonsense would help with every unread script.",
+   "place": "Northern Italy, by its style",
+   "region": "Europe",
+   "coordinates": [
+    45.4,
+    10.5
+   ],
+   "known": [
+    "The manuscript’s script has never been read. In 2025 Michael Greshko published a cipher that can be worked by hand and turns Latin or Italian into text sharing many of the manuscript’s statistical habits.",
+    "He says it is almost certainly not how the manuscript was made. It shows that a cipher is possible, not that there is a message."
+   ],
+   "wouldSettle": [
+    "A reading or generating method is fixed on some pages and tested on others.",
+    "It reproduces features that rival explanations, including meaningless copying, get wrong.",
+    "Any translation can be repeated by someone else using only the written rules."
+   ],
+   "wouldNotCount": "A translation that needs the translator’s judgement at every word.",
+   "firstStep": "Agree a public list of statistical features first, then score cipher, hoax and language models on the same list.",
+   "sources": [
+    {
+     "title": "Greshko 2025, Cryptologia",
+     "url": "https://tandfonline.com/doi/full/10.1080/01611194.2025.2566408",
+     "checked": "summary only"
+    },
+    {
+     "title": "Coverage with the author’s caveats, Live Science",
+     "url": "https://www.livescience.com/archaeology/mysterious-voynich-manuscript-may-be-a-cipher-a-new-study-suggests",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "genji",
+   "order": 8,
+   "field": "literature",
+   "check": "rerun the code",
+   "title": "Did one author write all of The Tale of Genji?",
+   "summary": "The last ten chapters read differently. Style can shift with age as well as author.",
+   "whyItMatters": "It is often called the world’s first novel, and a woman wrote it.",
+   "place": "Kyoto, Japan",
+   "region": "Asia",
+   "coordinates": [
+    35,
+    135.8
+   ],
+   "known": [
+    "Readers have long noticed a change in the ten Uji chapters. A 1990s project led by Murakami found that their style does differ, but could not rule out Murasaki Shikibu’s own style changing over time.",
+    "Later work by Tsuchiyama and Murakami found no strong evidence for a second author. Most specialists accept single authorship."
+   ],
+   "wouldSettle": [
+    "A method first separates known authors of the period from each other.",
+    "It also measures how much one author drifts across a long career.",
+    "The Uji gap is then placed on that scale, with an error range."
+   ],
+   "wouldNotCount": "A significant difference between chapters with no measure of normal drift.",
+   "firstStep": "Build the drift scale from long works of undisputed authorship before touching Genji.",
+   "sources": [
+    {
+     "title": "Quantitative analysis of the authorship problem, De Gruyter",
+     "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110763560-014/html",
+     "checked": "summary only"
+    },
+    {
+     "title": "Murakami project summary, KAKEN",
+     "url": "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-06451163",
+     "checked": "summary only"
+    },
+    {
+     "title": "Tsuchiyama project, KAKEN",
+     "url": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-19K20627",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "henry-vi",
+   "order": 9,
+   "field": "literature",
+   "check": "rerun the code",
+   "title": "Did Marlowe co-write the Henry VI plays?",
+   "summary": "A major edition says yes. Critics say the method was never properly tested.",
+   "whyItMatters": "Courts, scholars and AI detectors all lean on methods like the one in dispute.",
+   "place": "London, England",
+   "region": "Europe",
+   "coordinates": [
+    51.5,
+    -0.1
+   ],
+   "known": [
+    "The New Oxford Shakespeare credited Christopher Marlowe as co-author in 2016. Support came partly from a 2016 study of how function words follow one another.",
+    "Ros Barber and Pervez Rizvi have each published critiques of that method. Darren Freebury-Jones has argued for Thomas Kyd’s hand in Part One instead."
+   ],
+   "wouldSettle": [
+    "The method is tested blind on scenes of known authorship, at the same length as the disputed ones.",
+    "“None of these authors” is an allowed answer, and is given when it should be.",
+    "Two unrelated methods agree scene by scene."
+   ],
+   "wouldNotCount": "Rare phrases shared with one writer, without counting how often such matches happen by chance.",
+   "firstStep": "Publish a blind test set of scenes by Marlowe, Kyd, Shakespeare and others, with the answers sealed.",
+   "sources": [
+    {
+     "title": "Segarra et al. 2016, Shakespeare Quarterly",
+     "url": "https://muse.jhu.edu/article/643795",
+     "checked": "summary only"
+    },
+    {
+     "title": "Barber’s critique, Goldsmiths repository",
+     "url": "https://research.gold.ac.uk/id/eprint/26737",
+     "checked": "summary only"
+    },
+    {
+     "title": "New Oxford announcement, NPR",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/10/24/499144368/christopher-marlowe-officially-credited-as-co-author-of-3-shakespeare-plays",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "story-arcs",
+   "order": 10,
+   "field": "literature",
+   "check": "rerun the code",
+   "title": "Do stories everywhere share the same few shapes?",
+   "summary": "Six emotional arcs were found in English-language books. Nobody has shown they travel.",
+   "whyItMatters": "If plots have universal shapes, that says something about minds and not only books.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Reagan and colleagues traced the emotional rise and fall of more than a thousand Project Gutenberg stories in 2016 and reported six basic arcs.",
+    "A 2023 Leiden thesis using another technique found most of the shapes again, though some stories changed category. We found no test on oral traditions or on non-English collections."
+   ],
+   "wouldSettle": [
+    "The same analysis is run on several large collections outside English, scored in the original language.",
+    "The shapes appear more often than in scrambled versions of the same stories.",
+    "Two different ways of scoring emotion agree."
+   ],
+   "wouldNotCount": "Translated texts scored with an English word list.",
+   "firstStep": "Repeat the original study with scrambled chapters as a control, then try one African or Asian language collection.",
+   "sources": [
+    {
+     "title": "Reagan et al. 2016, arXiv",
+     "url": "https://arxiv.org/abs/1606.07772v3",
+     "checked": "summary only"
+    },
+    {
+     "title": "Leiden replication thesis, 2023",
+     "url": "https://studenttheses.universiteitleiden.nl/access/item%3A3641795/download",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "ajami",
+   "order": 11,
+   "field": "literature",
+   "check": "rerun the code",
+   "title": "Can machines read West Africa’s Ajami manuscripts?",
+   "summary": "African languages in Arabic script fill huge collections that few people can search.",
+   "whyItMatters": "Centuries of African scholarship could become searchable for the people it belongs to.",
+   "place": "Kano, Nigeria",
+   "region": "Africa",
+   "coordinates": [
+    12,
+    8.5
+   ],
+   "known": [
+    "The Hill Museum and Manuscript Library’s work in Mali produced about 4.35 million images of some 308,000 manuscripts, and cataloguing will take many years.",
+    "Ajami is the practice of writing languages such as Hausa, Fulfulde and Wolof in Arabic script. On one new Wolof dataset, existing Arabic-script tools got 61 to 81 percent of characters wrong. A system trained on Ajami pages got that down to 10.66 percent on another collection, so the open part is hands and languages it has never seen."
+   ],
+   "wouldSettle": [
+    "Character error falls below 10 percent on scribes the system never saw in training.",
+    "Results are reported separately for each language.",
+    "Fluent readers confirm the output is good enough to search and catalogue."
+   ],
+   "wouldNotCount": "High accuracy on pages by the same scribes used in training.",
+   "firstStep": "Take the published datasets and make a shared test split by scribe, not by page.",
+   "sources": [
+    {
+     "title": "HMML’s work in Mali",
+     "url": "https://www.hmml.org/about/global-operations/Mali",
+     "checked": "summary only"
+    },
+    {
+     "title": "Wolof Ajami dataset, LREC 2026",
+     "url": "https://aclanthology.org/2026.lrec-1.253/",
+     "checked": "summary only"
+    },
+    {
+     "title": "System trained on Ajami, arXiv 2026",
+     "url": "https://arxiv.org/abs/2601.16713",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "fiction-empathy",
+   "order": 12,
+   "field": "literature",
+   "check": "new evidence",
+   "title": "Does reading literary fiction help you read people?",
+   "summary": "A famous 2013 result has been repeated by some teams and not by others.",
+   "whyItMatters": "Reading programmes in some schools and prisons rest on this hope.",
+   "place": "New York, USA",
+   "region": "Americas",
+   "coordinates": [
+    40.7,
+    -74
+   ],
+   "known": [
+    "Kidd and Castano reported that a short literary passage improved scores on a test of reading emotions from eyes. Three groups led by Panero, with 792 participants, found no such benefit.",
+    "Van Kuijk and colleagues did find a similar effect in 2018, but their pooled estimate across replications was small and not significant."
+   ],
+   "wouldSettle": [
+    "A preregistered study is large enough to detect a small effect.",
+    "It uses more than one measure of understanding others.",
+    "It tests months of reading, not only one short passage."
+   ],
+   "wouldNotCount": "Surveys showing that keen readers are more empathetic. Empathetic people may simply read more.",
+   "firstStep": "Work out the sample size needed for the pooled effect. It will show which past studies could have found it.",
+   "sources": [
+    {
+     "title": "Panero et al. 2016",
+     "url": "https://www.gwern.net/doc/culture/2016-panero.pdf",
+     "checked": "summary only"
+    },
+    {
+     "title": "Van Kuijk et al. 2018, Erasmus University",
+     "url": "https://pure.eur.nl/en/publications/the-effect-of-reading-a-short-passage-of-literary-fiction-on-theo/",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "hatata",
+   "order": 13,
+   "field": "philosophy",
+   "check": "expert judgement",
+   "title": "Who wrote the Hatata of Zera Yacob?",
+   "summary": "Either a landmark of Ethiopian philosophy or a missionary’s invention.",
+   "whyItMatters": "The answer decides whether a founding text of African philosophy is what it says it is.",
+   "place": "Aksum, Ethiopia",
+   "region": "Africa",
+   "coordinates": [
+    14.1,
+    38.7
+   ],
+   "known": [
+    "The Hatata presents itself as the work of a seventeenth-century Ethiopian thinker. In 1920 Carlo Conti Rossini argued that Giusto da Urbino, the Italian missionary who supplied the manuscripts, had written it.",
+    "Claude Sumner and Getatchew Haile defended Ethiopian authorship. Anaïs Wion has argued for Giusto from the manuscripts themselves. An open-access volume in 2024 set the arguments side by side."
+   ],
+   "wouldSettle": [
+    "The text’s language is compared with Giusto’s known Ge’ez and with Ethiopian writers of both centuries.",
+    "Physical and textual evidence from the manuscripts is scored by specialists from both camps.",
+    "Both camps agree beforehand what each finding would mean."
+   ],
+   "wouldNotCount": "Arguments that the ideas are too modern, or too European, for their author.",
+   "firstStep": "Find out whether enough of Giusto’s own Ge’ez survives to compare. If not, say so: that narrows the question.",
+   "sources": [
+    {
+     "title": "In Search of Zär’a Ya‛ǝqob, De Gruyter 2024",
+     "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110725810/html",
+     "checked": "summary only"
+    },
+    {
+     "title": "On the origins of the controversy, Cambridge repository",
+     "url": "https://www.repository.cam.ac.uk/items/d5c5469f-1334-4aaa-95cd-c786a5b8cf03",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "consciousness",
+   "order": 14,
+   "field": "philosophy",
+   "check": "new evidence",
+   "title": "Which theory of consciousness survives a fair test?",
+   "summary": "Two leading theories agreed on a test in advance. Both came out damaged.",
+   "whyItMatters": "Doctors need an answer for patients who cannot respond.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Supporters of integrated information theory and global neuronal workspace theory agreed on predictions beforehand. The study of 256 people appeared in Nature in 2025.",
+    "Some predictions of each theory held, while key claims of both were seriously challenged. That leaves the field with better tests and no winner."
+   ],
+   "wouldSettle": [
+    "A new test targets a prediction on which the theories truly disagree.",
+    "Each side states in writing which result would make it give up a core claim.",
+    "Two independent teams get the same answer."
+   ],
+   "wouldNotCount": "Finding brain activity that goes along with awareness. Every theory expects that.",
+   "firstStep": "Read the 2025 paper and list which failed predictions each side now calls essential, and which optional.",
+   "sources": [
+    {
+     "title": "Cogitate Consortium 2025, Nature, PubMed record",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40307561/",
+     "doi": "10.1038/s41586-025-08888-1",
+     "checked": "full text"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "review",
+     "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+   ]
+  },
+  {
+   "id": "population-ethics",
+   "order": 15,
+   "field": "philosophy",
+   "check": "proof checker",
+   "title": "Do the impossibility theorems of population ethics check out?",
+   "summary": "Proofs say no theory of future populations can satisfy us. No machine has checked them, as far as we found.",
+   "whyItMatters": "Climate and family policy both assume an answer about how many people should live.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Gustaf Arrhenius proved that several modest-looking conditions on comparing populations cannot all hold. Teruji Thomas later rebuilt the theorems with explicit premises.",
+    "Parent and Benzmüller encoded the related repugnant conclusion in the Isabelle proof assistant. We found no machine-checked version of Arrhenius’s own theorems."
+   ],
+   "wouldSettle": [
+    "Each theorem is stated in Lean or Isabelle with every premise visible.",
+    "The proof is accepted with no gaps or added axioms.",
+    "A specialist confirms the formal conditions match the published ones."
+   ],
+   "wouldNotCount": "A proof of a simpler theorem under the same name.",
+   "firstStep": "Formalise the first theorem in Thomas’s reconstruction. Search again for existing work before you begin.",
+   "sources": [
+    {
+     "title": "Thomas, Reconstructing Arrhenius’s impossibility theorems",
+     "url": "https://users.ox.ac.uk/~mert2060/webfiles/Reconstructing-Arrhenius-for-web.pdf",
+     "checked": "summary only"
+    },
+    {
+     "title": "Parent and Benzmüller, arXiv",
+     "url": "https://arxiv.org/abs/2308.10686",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "gettier",
+   "order": 16,
+   "field": "philosophy",
+   "check": "new evidence",
+   "title": "Do people everywhere mean the same thing by “knowing”?",
+   "summary": "Early studies said no. Larger ones mostly say yes, with loose ends.",
+   "whyItMatters": "If “knowing” differs by culture, so may the standards of courts and science.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Gettier cases are stories in which someone has a justified true belief that does not seem to be knowledge. In 2001 Weinberg, Nichols and Stich reported cultural differences in how people judge them, and later studies failed to repeat that.",
+    "A 2024 study of 4,724 people in 19 regions found the usual judgement again, but noted that it may also depend on features of the story unrelated to knowledge."
+   ],
+   "wouldSettle": [
+    "Stories are written within each culture, not only translated from English.",
+    "Languages with several verbs for “know” are included and analysed separately.",
+    "The story features that shift answers are predicted in advance."
+   ],
+   "wouldNotCount": "More samples of university students answering the same translated story.",
+   "firstStep": "Reanalyse the 2024 data to find which story features moved answers the most.",
+   "sources": [
+    {
+     "title": "2024 Registered Replication Report, Maastricht University",
+     "url": "https://cris.maastrichtuniversity.nl/en/publications/registered-replication-report-a-large-multilab-cross-cultural-con/",
+     "checked": "summary only"
+    },
+    {
+     "title": "Gonnerman et al. 2023, US and India",
+     "url": "https://link.springer.com/article/10.1007/s13164-021-00586-x",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "theory-graveyard",
+   "order": 17,
+   "field": "philosophy",
+   "check": "expert judgement",
+   "title": "How often do successful scientific theories turn out false?",
+   "summary": "The case against trusting science rests on a list nobody drew at random.",
+   "whyItMatters": "It tells us how far to trust today’s best science.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "The pessimistic induction says that past successful theories were mostly wrong, so ours probably are too. Critics reply that its examples were hand-picked.",
+    "Moti Mizrahi has tried random samples and argues that the graveyard of theories may be a myth. Others dispute how those samples were drawn."
+   ],
+   "wouldSettle": [
+    "“Successful”, “theory” and “abandoned” are defined before sampling.",
+    "Theories are drawn at random from a list historians accept as fair.",
+    "Two historians code each one separately, and their agreement is reported."
+   ],
+   "wouldNotCount": "Another list of famous failures, or of famous successes.",
+   "firstStep": "Write the definitions and try them on 20 theories. If two people cannot agree, that is a finding.",
+   "sources": [
+    {
+     "title": "Mizrahi 2016, PhilSci Archive",
+     "url": "https://philsci-archive.pitt.edu/12897",
+     "checked": "summary only"
+    },
+    {
+     "title": "Wray, Discarded theories, Cambridge",
+     "url": "https://www.cambridge.org/core/books/resisting-scientific-realism/discarded-theories/A1ECAFBD68554DD634C05A4A5FBB9DDF",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "ubuntu",
+   "order": 18,
+   "field": "philosophy",
+   "check": "expert judgement",
+   "title": "Can ubuntu ground individual rights?",
+   "summary": "If a person is a person through others, what protects the person from the others?",
+   "whyItMatters": "It shapes how African courts and constitutions balance person and community.",
+   "place": "Johannesburg, South Africa",
+   "region": "Africa",
+   "coordinates": [
+    -26.2,
+    28
+   ],
+   "known": [
+    "Thaddeus Metz built a moral theory from ubuntu in which right action honours relationships of shared life and care. He argues that it supports human rights.",
+    "Anthony Oyowe replies that making room for individual freedom changes the theory so much that it stops being communal. Motsamai Molefe raises a related problem about what we owe to ourselves and those close to us."
+   ],
+   "wouldSettle": [
+    "The theory is stated as explicit principles, fixed in advance.",
+    "It is applied to hard cases chosen by its critics.",
+    "Scholars of African philosophy, including critics, judge whether the answers follow and whether the result is still ubuntu."
+   ],
+   "wouldNotCount": "Showing that ubuntu and rights are both good things, or defining ubuntu so broadly that nothing conflicts with it.",
+   "firstStep": "Write Metz’s principle and Oyowe’s objection as numbered premises, then mark the exact step they dispute.",
+   "sources": [
+    {
+     "title": "Metz, Toward an African moral theory, PhilArchive",
+     "url": "https://philarchive.org/archive/METTAA",
+     "checked": "summary only"
+    },
+    {
+     "title": "Oyowe, African Human Rights Law Journal",
+     "url": "https://www.ahrlj.up.ac.za/oyowe-a-o",
+     "checked": "summary only"
+    },
+    {
+     "title": "Metz’s 2014 reply",
+     "url": "https://www.ahrlj.up.ac.za/metz-t-2014",
+     "checked": "summary only"
+    },
+    {
+     "title": "Molefe on partiality",
+     "url": "https://philarchive.org/archive/MOLREA-3",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "dunning-kruger",
+   "order": 19,
+   "field": "psychology",
+   "check": "rerun the code",
+   "title": "Is the Dunning–Kruger effect real?",
+   "summary": "The famous chart may come mostly from arithmetic.",
+   "whyItMatters": "It is used to dismiss people, often by those who have not seen the critique.",
+   "place": "Ithaca, New York, USA",
+   "region": "Americas",
+   "coordinates": [
+    42.4,
+    -76.5
+   ],
+   "known": [
+    "Low scorers overrate themselves, but a similar chart can appear from random error and from scores that have a floor and a ceiling. Gignac and Zajenkowski made that case in 2020 with 929 people.",
+    "Dunkel and colleagues, using a large national sample, reported that a small but significant effect remains."
+   ],
+   "wouldSettle": [
+    "Ability is measured twice, so error in the first test can be removed.",
+    "A model with no psychological effect is fitted first, and the data must beat it.",
+    "The leftover effect is given as a size, not just as significant."
+   ],
+   "wouldNotCount": "The classic four-bar chart of quartiles.",
+   "firstStep": "Simulate people with no self-insight problem at all, and see how much of the chart appears.",
+   "sources": [
+    {
+     "title": "Gignac and Zajenkowski 2020",
+     "url": "https://www.gwern.net/doc/iq/2020-gignac.pdf",
+     "checked": "summary only"
+    },
+    {
+     "title": "Dunkel et al. 2023, Intelligence",
+     "url": "https://ideas.repec.org/a/eee/intell/v96y2023ics0160289622000988.html",
+     "checked": "summary only"
+    },
+    {
+     "title": "Magnus and Peresetsky 2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8992690",
+     "doi": "10.3389/fpsyg.2022.840180",
+     "checked": "full text"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "review",
+     "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+   ]
+  },
+  {
+   "id": "big-five",
+   "order": 20,
+   "field": "psychology",
+   "check": "new evidence",
+   "title": "Is the Big Five human nature, or a product of who was asked?",
+   "summary": "The five traits blur in face-to-face surveys outside rich countries.",
+   "whyItMatters": "The test is used worldwide, including with groups it was never checked on.",
+   "place": "Tsimane territory, Bolivia",
+   "region": "Americas",
+   "coordinates": [
+    -15,
+    -66.9
+   ],
+   "known": [
+    "Laajaj and colleagues studied 94,751 people surveyed face to face in 23 low- and middle-income countries. Standard questions often failed to measure the intended traits, though internet samples from the same countries looked much better.",
+    "Among the Tsimane of Bolivia, Gurven’s team found two broad factors instead of five. Is that a different personality structure, or a questionnaire that does not work there?"
+   ],
+   "wouldSettle": [
+    "Personality items are built from local descriptions in several non-industrial societies.",
+    "The habit of agreeing with every question is measured and removed.",
+    "Ratings by others give the same structure as self-ratings."
+   ],
+   "wouldNotCount": "Translating a Western questionnaire once more.",
+   "firstStep": "Reanalyse the open survey data to see how much structure returns once agreeing-with-everything is removed.",
+   "sources": [
+    {
+     "title": "Laajaj et al. 2019, Science Advances, PubMed record",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31309152/",
+     "doi": "10.1126/sciadv.aaw5226",
+     "checked": "full text"
+    },
+    {
+     "title": "Gurven et al. 2013",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4104167",
+     "doi": "10.1037/a0030841",
+     "checked": "full text"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "review",
+     "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+   ]
+  },
+  {
+   "id": "ego-depletion",
+   "order": 21,
+   "field": "psychology",
+   "check": "new evidence",
+   "title": "Does willpower run out?",
+   "summary": "A once-standard finding shrank from 0.62 to almost nothing. Almost.",
+   "whyItMatters": "Advice on diet, study and addiction was built on it.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "An early pooled estimate put the effect of tiring out self-control at d = 0.62. A 23-lab study in 2016 found 0.04, and a 36-lab study of 3,531 people in 2021 found 0.06. Neither differed reliably from zero.",
+    "A separate 12-lab study with another task did find a small effect of 0.10."
+   ],
+   "wouldSettle": [
+    "The task is first shown to cause real mental fatigue.",
+    "Sessions last long enough to resemble daily life, not a few minutes.",
+    "Both sides sign off on the design and on the smallest effect that would matter."
+   ],
+   "wouldNotCount": "Another short lab task with a small sample.",
+   "firstStep": "Pool only the multi-lab studies and estimate the largest effect the data still allow.",
+   "sources": [
+    {
+     "title": "Vohs et al. 2021, 36 labs",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34520296/",
+     "checked": "summary only"
+    },
+    {
+     "title": "12-lab replication",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186735",
+     "doi": "10.1177/1948550619887702",
+     "checked": "full text"
+    },
+    {
+     "title": "Hagger and Chatzisarantis 2016",
+     "url": "https://nature.berkeley.edu/garbelottoat/wp-content/uploads/hagger-chatzisarantis-2016.pdf",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "review",
+     "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+   ]
+  },
+  {
+   "id": "growth-mindset",
+   "order": 22,
+   "field": "psychology",
+   "check": "rerun the code",
+   "title": "Who, if anyone, does growth mindset training help?",
+   "summary": "Two teams reviewed the evidence in the same period and disagreed.",
+   "whyItMatters": "School systems in many countries have paid for it.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "A US study of 12,490 ninth-graders found that a session of under an hour raised grades for lower-achieving students.",
+    "Macnamara and Burgoyne pooled 63 studies and found a small average effect of 0.05, which fell to 0.02 in the best six and was no longer reliable. Burnette and colleagues found benefits in the groups each study had targeted, and critics answer that some of those groups may have been chosen after the fact."
+   ],
+   "wouldSettle": [
+    "Both teams agree one list of studies and one quality score.",
+    "Groups named in advance are separated from groups chosen later.",
+    "A new trial in the predicted group confirms the size of the benefit."
+   ],
+   "wouldNotCount": "An average across all students, or a benefit in a group picked after seeing the results.",
+   "firstStep": "Code every study in both reviews for whether its target group was registered beforehand.",
+   "sources": [
+    {
+     "title": "Commentary on the two reviews",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10495100/",
+     "doi": "10.1037/bul0000384",
+     "checked": "full text"
+    },
+    {
+     "title": "Macnamara and Burgoyne, PubMed record",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36326645/",
+     "checked": "summary only"
+    },
+    {
+     "title": "Yeager et al. 2019, Nature",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6786290",
+     "doi": "10.1038/s41586-019-1466-y",
+     "checked": "full text"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "review",
+     "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+   ]
+  },
+  {
+   "id": "implicit-bias",
+   "order": 23,
+   "field": "psychology",
+   "check": "new evidence",
+   "title": "If you change implicit bias, does behaviour change?",
+   "summary": "492 studies later, the link has not shown up.",
+   "whyItMatters": "Companies and police forces buy training based on the link.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Forscher and colleagues pooled 492 studies with 87,418 participants. Implicit measures can be shifted, but those shifts did not explain changes in what people said or did.",
+    "That may mean the link is absent. It may also mean that behaviour was measured too briefly or too narrowly to see it."
+   ],
+   "wouldSettle": [
+    "The change in the implicit measure is large and lasts for weeks.",
+    "Behaviour is observed in a real setting and chosen in advance.",
+    "The study could detect a small link, so finding none would mean something."
+   ],
+   "wouldNotCount": "A training course that improves scores on the implicit test itself.",
+   "firstStep": "List the pooled studies that measured real behaviour more than a day later. The number will be telling.",
+   "sources": [
+    {
+     "title": "Forscher et al. 2019",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6687518/",
+     "doi": "10.1037/pspa0000160",
+     "checked": "full text"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "review",
+     "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+   ]
+  },
+  {
+   "id": "social-media",
+   "order": 24,
+   "field": "psychology",
+   "check": "new evidence",
+   "title": "Does social media harm teenagers’ mental health?",
+   "summary": "The US National Academies found the evidence did not show a population-wide effect.",
+   "whyItMatters": "Countries are writing age limits into law now.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "A 2024 National Academies report concluded that the research did not support saying social media causes changes in adolescent health across the population. Most studies could not tell which came first, the use or the distress.",
+    "The same report noted stronger evidence of harm from Facebook’s staggered arrival at US colleges, and possible benefits as well as harms."
+   ],
+   "wouldSettle": [
+    "Access changes for reasons unrelated to the teenagers, such as a law or a staged rollout.",
+    "Outcomes and vulnerable groups are named in advance.",
+    "Results are given for each group, since an average of zero can hide harm."
+   ],
+   "wouldNotCount": "Correlations between screen time and mood, however large the survey.",
+   "firstStep": "List school phone bans and age laws with clear start dates, and check which have health data from before and after.",
+   "sources": [
+    {
+     "title": "Social Media and Adolescent Health, National Academies 2024",
+     "url": "https://www.nationalacademies.org/read/27396/chapter/2",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "indus",
+   "order": 25,
+   "field": "history",
+   "check": "rerun the code",
+   "title": "Is the Indus script writing at all?",
+   "summary": "Thousands of seals from one of the first great city cultures, and no agreement that they spell anything.",
+   "whyItMatters": "Between one and six million people are thought to have lived in this culture. We cannot read a word of theirs.",
+   "place": "Mohenjo-daro, Pakistan",
+   "region": "Asia",
+   "coordinates": [
+    27.3,
+    68.1
+   ],
+   "known": [
+    "In 2004 Farmer, Sproat and Witzel argued that the signs do not record language. In 2009 Rao and colleagues replied in Science that the order of the signs behaves more like language than like other systems. The two sides then disputed whether that comparison was fair.",
+    "In January 2025 the Indian state of Tamil Nadu offered one million US dollars for a decipherment that archaeologists accept. Several recent claims have reached the press, and at least one was still an unreviewed preprint when reported."
+   ],
+   "wouldSettle": [
+    "A test separates known writing from known non-writing, such as heraldry and makers’ marks, on examples held back in advance.",
+    "Both sides agree beforehand on which comparison systems are fair.",
+    "The Indus signs are then scored once, and the result is published whichever way it falls."
+   ],
+   "wouldNotCount": "A reading of a few seals in a favourite language, or a statistic tried only against invented data.",
+   "firstStep": "Collect short non-linguistic sign systems with a similar number of signs, and publish the set for both sides to criticise.",
+   "sources": [
+    {
+     "title": "Rao and colleagues, Science 2009, author copy",
+     "url": "https://homes.cs.washington.edu/~rao/ScienceIndus.pdf",
+     "checked": "summary only"
+    },
+    {
+     "title": "Critique and context, Language Log",
+     "url": "https://languagelog.ldc.upenn.edu/nll/?p=1374",
+     "checked": "summary only"
+    },
+    {
+     "title": "The 2025 prize, Scroll.in",
+     "url": "https://scroll.in/latest/1077596/tamil-nadu-announces-1-million-prize-for-deciphering-indus-valley-civilisation-script",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "slave-trades",
+   "order": 26,
+   "field": "history",
+   "check": "rerun the code",
+   "title": "How much of Africa’s income gap comes from the slave trades?",
+   "summary": "A landmark study found a lasting cost. Critics ask whether maps can mislead statistics.",
+   "whyItMatters": "The size of the damage matters to debates on aid, debt and repair.",
+   "place": "Ouidah, Benin",
+   "region": "Africa",
+   "coordinates": [
+    6.4,
+    2.1
+   ],
+   "known": [
+    "In 2008 Nathan Nunn linked the number of people taken from each African country to lower income today. Morgan Kelly later tested 27 studies of this kind and argued that many could be fitting geographic noise, because neighbouring places resemble each other.",
+    "A 2021 re-analysis reported that the income result is sensitive to adding a measure of malaria. It also found that results for literacy depend on how geography is handled. The harm of the trades is not in question here, only the size of the measured effect on incomes now."
+   ],
+   "wouldSettle": [
+    "The original data are re-run with methods for neighbouring places that both sides accept beforehand.",
+    "Malaria, terrain and colonial rule are included by a rule fixed in advance.",
+    "The estimate is reported as a range, and repeated on data the original study did not use."
+   ],
+   "wouldNotCount": "Choosing the one map correction that makes the effect vanish, or the one that makes it largest.",
+   "firstStep": "Reproduce the 2008 result from its public data, then replace the key variable with artificial geographic noise and compare.",
+   "sources": [
+    {
+     "title": "Kelly on persistence studies, CEPR",
+     "url": "https://cepr.org/voxeu/columns/standard-errors-persistence",
+     "checked": "summary only"
+    },
+    {
+     "title": "Re-analysis of slavery and education, 2021",
+     "url": "https://nowpublishers.com/article/Details/HPE-0015",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "plague-africa",
+   "order": 27,
+   "field": "history",
+   "check": "new evidence",
+   "title": "Did the Black Death cross the Sahara?",
+   "summary": "Settlements emptied and plague strains hint at it. No ancient DNA has confirmed it.",
+   "whyItMatters": "The history of one of the deadliest pandemics may be missing most of a continent.",
+   "place": "Ile-Ife, Nigeria",
+   "region": "Africa",
+   "coordinates": [
+    7.5,
+    4.6
+   ],
+   "known": [
+    "Gérard Chouin’s excavations in West Africa found settlements abandoned in the fourteenth century. Monica Green points to a branch of the plague bacterium found only in East and Central Africa that is related to the strain that struck Europe.",
+    "Remains from West African cemeteries have been tested without finding plague DNA. Heat and humidity destroy DNA, so a negative result does not settle the matter."
+   ],
+   "wouldSettle": [
+    "Plague DNA is recovered from securely dated fourteenth-century remains south of the Sahara, and a second laboratory confirms it.",
+    "Or enough well-preserved remains test negative that a large epidemic becomes unlikely, by a threshold set in advance."
+   ],
+   "wouldNotCount": "Abandoned towns alone. War, drought and trade shifts also empty towns.",
+   "firstStep": "List fourteenth-century burials in cooler, drier highland sites, where DNA has the best chance of surviving.",
+   "sources": [
+    {
+     "title": "Did the second plague pandemic reach sub-Saharan Africa? William & Mary",
+     "url": "https://www.wm.edu/news/stories/2017/did-the-second-plague-pandemic-reach-sub-saharan-africa.php",
+     "checked": "summary only"
+    },
+    {
+     "title": "Report of the evidence, Archaeology magazine 2019",
+     "url": "https://archaeology.org/news/2019/03/07/190307-africa-black-death/",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "democracy",
+   "order": 28,
+   "field": "history",
+   "check": "rerun the code",
+   "title": "Does democracy make countries richer?",
+   "summary": "One major study says by about 20 percent. Another method halves it.",
+   "whyItMatters": "Governments and voters make this choice with the evidence in dispute.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Acemoglu, Naidu, Restrepo and Robinson estimated that becoming a democracy raises income per person by about 20 percent in the long run.",
+    "Markus Eberhardt showed that dropping some observations shrinks that estimate sharply. Letting the effect differ between countries, he found a positive average of about 10 percent."
+   ],
+   "wouldSettle": [
+    "Both teams agree on one list of democratic transitions and one way to handle missing data.",
+    "The estimate is checked on years after the original data end.",
+    "The result says which kinds of country gain, and which do not."
+   ],
+   "wouldNotCount": "Pointing at one rich autocracy or one poor democracy.",
+   "firstStep": "Re-run the public data while dropping each country in turn, and publish which ones move the answer.",
+   "sources": [
+    {
+     "title": "Democracy Does Cause Growth, NBER",
+     "url": "https://www.nber.org/papers/w20004",
+     "checked": "summary only"
+    },
+    {
+     "title": "Eberhardt’s re-analysis, CEPR",
+     "url": "https://cepr.org/voxeu/columns/revisiting-causal-effect-democracy-long-run-development",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "rongorongo",
+   "order": 29,
+   "field": "literature",
+   "check": "new evidence",
+   "title": "Did Rapa Nui invent writing on its own?",
+   "summary": "If so, it joins a very short list of places on Earth.",
+   "whyItMatters": "Writing was invented from nothing only a handful of times in human history.",
+   "place": "Rapa Nui, Chile",
+   "region": "Pacific",
+   "coordinates": [
+    -27.1,
+    -109.3
+   ],
+   "known": [
+    "Rongorongo is an unread script carved on wooden tablets from Rapa Nui, also called Easter Island. A 2024 study dated four tablets. The wood of one was most likely cut between about 1493 and 1509, long before Europeans arrived in the 1720s. Two others most likely date to the nineteenth century, and the last to between 1694 and 1840.",
+    "The date shows when the tree died, not when it was carved. The wood of the early tablet is identified as a tree from southeastern Africa, so it may have drifted in or come from a European ship. One early tablet is also a sample of one."
+   ],
+   "wouldSettle": [
+    "More tablets are dated, and at least one more is securely older than European contact.",
+    "A method dates the carving itself, or shows that the wood was carved while fresh.",
+    "Curators and the Rapa Nui community approve the sampling."
+   ],
+   "wouldNotCount": "The look of the signs, or old wood with no evidence of when it was carved.",
+   "firstStep": "List the surviving tablets, their wood species and whether each has been dated.",
+   "sources": [
+    {
+     "title": "New radiocarbon dates on rongorongo, Scientific Reports 2024",
+     "url": "https://doi.org/10.1038/s41598-024-53063-7",
+     "doi": "10.1038/s41598-024-53063-7",
+     "checked": "full text"
+    },
+    {
+     "title": "Summary, Archaeology magazine",
+     "url": "https://archaeology.org/news/2024/02/09/240212-rongorongo-tablet-glyph/",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "correction",
+     "note": "The dates of the other three tablets were too simple. The full paper gives a wider range for tablet C, and sets aside later ranges for tablets A and B because they fall after the tablets were collected."
+    },
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "correction",
+     "note": "Added the identification of the early tablet’s wood, which makes its history harder to read."
+    }
+   ]
+  },
+  {
+   "id": "homer",
+   "order": 30,
+   "field": "literature",
+   "check": "rerun the code",
+   "title": "Did one poet compose both the Iliad and the Odyssey?",
+   "summary": "People have argued about it since antiquity, and new tools have not ended it.",
+   "whyItMatters": "It is the test case for how great works arise without a single known author.",
+   "place": "Aegean coast",
+   "region": "Europe",
+   "coordinates": [
+    38.4,
+    26.1
+   ],
+   "known": [
+    "Some ancient readers already gave the two poems to different poets. Milman Parry and Albert Lord showed how such poems can be composed in performance from inherited phrases, which complicates the idea of a single author.",
+    "In 2022 Pavlopoulos and Konstantinidou used statistical language models to find passages in each poem whose language stands apart. A shared tradition can hide differences between poets, and the medieval text is very uniform."
+   ],
+   "wouldSettle": [
+    "A method correctly separates poets who share one oral tradition, on recorded songs where the singer is known.",
+    "The same method, unchanged, is run on both poems.",
+    "It reports how often it would be wrong on poems this old."
+   ],
+   "wouldNotCount": "Differences in subject. A war poem and a voyage home will use different words.",
+   "firstStep": "Find recorded epics by several singers from one tradition, and test whether any method can tell the singers apart.",
+   "sources": [
+    {
+     "title": "Computational authorship analysis of the Homeric poems, 2022",
+     "url": "https://link.springer.com/article/10.1007/s42803-022-00046-7",
+     "checked": "summary only"
+    },
+    {
+     "title": "Homeric Question, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Homeric_Question",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "folktales",
+   "order": 31,
+   "field": "literature",
+   "check": "rerun the code",
+   "title": "Are some folktales older than writing?",
+   "summary": "One study traces a tale of a smith and a devil to the Bronze Age.",
+   "whyItMatters": "Stories could be a record of the past where no writing or ruins survive.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Sara Graça da Silva and Jamshid Tehrani compared 275 magic tales across Indo-European languages, treating stories as if they were inherited. They concluded that “The Smith and the Devil” may go back to the Bronze Age.",
+    "Stories also spread between neighbours, and there is little early evidence to check against. The study covers one language family, so most of the world’s storytelling is untested."
+   ],
+   "wouldSettle": [
+    "The method recovers the known age of tales whose history is documented.",
+    "It separates inheritance from borrowing on simulated stories where the truth is known.",
+    "It is repeated on a second language family, such as Bantu or Austronesian."
+   ],
+   "wouldNotCount": "Two similar stories in distant places. People can invent the same plot twice.",
+   "firstStep": "Simulate tales that spread only by borrowing, and see how often the method still calls them ancient.",
+   "sources": [
+    {
+     "title": "Ancient roots of Indo-European folktales, Durham University",
+     "url": "https://durham-repository.worktribe.com/output/1393906",
+     "checked": "summary only"
+    },
+    {
+     "title": "Report, Science News",
+     "url": "https://www.sciencenews.org/article/no-fairy-tale-origins-some-famous-stories-go-back-thousands-years?tgt=nr",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "lost-books",
+   "order": 32,
+   "field": "literature",
+   "check": "rerun the code",
+   "title": "How much of the world’s literature has been lost?",
+   "summary": "For medieval European romances, a method from ecology says most manuscripts are gone.",
+   "whyItMatters": "Knowing what is missing changes what we can say about what remains.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "In 2022 Mike Kestemont, Folgert Karsdorp and colleagues borrowed a method ecologists use to count unseen species. They estimated that more than 90 percent of the manuscripts of medieval chivalric and heroic tales are lost.",
+    "Survival varied widely: about 19 percent of the Irish manuscripts against 5 percent of the English ones. The study covered European languages only."
+   ],
+   "wouldSettle": [
+    "The method predicts losses in a collection whose full original catalogue survives.",
+    "It is run on at least two traditions outside Europe, such as Arabic, Sanskrit, Chinese or Ge’ez.",
+    "The estimates come with error ranges and hold when copies are not lost at random."
+   ],
+   "wouldNotCount": "Counting what survives, or multiplying one library fire by a guess.",
+   "firstStep": "Find a library with both an old catalogue and a modern one, hide the old one, and test the prediction.",
+   "sources": [
+    {
+     "title": "Forgotten books, Science 2022, Oxford repository",
+     "url": "https://ora.ox.ac.uk/objects/uuid:3a462be7-d808-4267-a554-4ba199ddde72",
+     "checked": "summary only"
+    },
+    {
+     "title": "Summary, University of Oxford",
+     "url": "https://www.ox.ac.uk/news/2022-02-18-everyone-has-heard-king-arthur-90-medieval-manuscripts-chivalry-and-heroism-have",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "correction",
+     "note": "English manuscript survival changed from 7 to 5 percent. The first figure came from a press release; the authors’ published results give 4.9 percent."
+    }
+   ]
+  },
+  {
+   "id": "ai-minds",
+   "order": 33,
+   "field": "philosophy",
+   "check": "expert judgement",
+   "title": "How would we know if an AI were conscious?",
+   "summary": "There is a checklist. There is no agreement that a checklist can work.",
+   "whyItMatters": "We could wrong a new kind of being, or give moral weight to a tool.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "In 2023 Patrick Butlin, Robert Long and colleagues turned scientific theories of consciousness into a list of signs to look for in AI. They judged that no system at the time was conscious, and saw no obvious barrier to building one that is.",
+    "Their list assumes that the right kind of computation is enough for consciousness. Critics reject that assumption, or say the signs are ambiguous in machines trained on human writing."
+   ],
+   "wouldSettle": [
+    "Supporters and critics agree on what each sign would show, before any system is scored.",
+    "Independent raters score the same systems and largely agree.",
+    "The method gives sensible answers for people, animals and simple programs."
+   ],
+   "wouldNotCount": "A chatbot saying that it is conscious, or saying that it is not.",
+   "firstStep": "Have two groups score one simple, fully understood program on the list, and compare their reasons.",
+   "sources": [
+    {
+     "title": "Consciousness in Artificial Intelligence, 2023",
+     "url": "https://arxiv.org/abs/2308.08708v1",
+     "checked": "summary only"
+    },
+    {
+     "title": "Identifying indicators of consciousness in AI systems, 2025",
+     "url": "https://escholarship.org/uc/item/9wp8t1n8",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "moral-rules",
+   "order": 34,
+   "field": "philosophy",
+   "check": "rerun the code",
+   "title": "Are any moral rules shared by every culture?",
+   "summary": "Helping kin and returning favours look universal in the records. The records have limits.",
+   "whyItMatters": "Human rights law assumes that some values are common ground.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "Oliver Scott Curry and colleagues read the ethnographies of 60 societies for seven kinds of cooperation, such as helping family and dividing fairly. Almost wherever these appeared, they were described as good. A 2024 study extended the search to 256 societies by machine reading.",
+    "The rules were not equally common: helping family was found in 78 percent of the 60 societies, fairness in dividing things in 15 percent. In the larger study, the machine’s coding agreed only slightly with human readers. Critics also question whether cooperation is all there is to morality. The records were often written by outsiders, and societies rank the same values very differently."
+   ],
+   "wouldSettle": [
+    "The search looks as hard for counterexamples as for matches.",
+    "Readers who do not know the theory code the same passages and agree.",
+    "The findings hold in accounts written by members of the societies themselves."
+   ],
+   "wouldNotCount": "A shared word such as “fair”, without showing that people apply it to the same acts.",
+   "firstStep": "Take one rule and search the open records only for societies that seem to reject it.",
+   "sources": [
+    {
+     "title": "Is It Good to Cooperate? Current Anthropology 2019",
+     "url": "https://www.journals.uchicago.edu/doi/10.1086/701478",
+     "checked": "summary only"
+    },
+    {
+     "title": "Moral universals in 256 societies, Heliyon 2024",
+     "url": "https://doaj.org/article/0410aaac106a44aa91c5d2826bb7a886",
+     "doi": "10.1016/j.heliyon.2024.e25940",
+     "checked": "full text"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "correction",
+     "note": "Added how unequal the seven rules are, and the weak agreement between machine and human coding. Both are in the full paper and weaken the claim."
+    }
+   ]
+  },
+  {
+   "id": "animal-minds",
+   "order": 35,
+   "field": "philosophy",
+   "check": "new evidence",
+   "title": "Which animals can feel?",
+   "summary": "Scientists now call insect experience a realistic possibility. Others see no decisive evidence.",
+   "whyItMatters": "Farming and fishing affect enormous numbers of these animals every year.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "The New York Declaration on Animal Consciousness of April 2024 says there is at least a realistic possibility of conscious experience in fish, octopuses, crustaceans and insects. It points to behaviour, such as anxious crayfish that calm down when given medication.",
+    "The neuroscientist Hakwan Lau has said there is no decisive evidence so far. Behaviour that looks like feeling might happen without any experience."
+   ],
+   "wouldSettle": [
+    "Researchers agree on tasks that people can do only when they are conscious of what they see or feel.",
+    "The tasks are adapted for several distant species, with predictions written down first.",
+    "Simple robots built to imitate the behaviour fail the same tasks."
+   ],
+   "wouldNotCount": "An animal pulling away from harm. Reflexes do that too.",
+   "firstStep": "List the behaviours cited in the declaration, and mark which ones people can also do unconsciously.",
+   "sources": [
+    {
+     "title": "Report on the declaration, Quanta Magazine 2024",
+     "url": "https://www.quantamagazine.org/insects-and-other-animals-have-consciousness-experts-declare-20240419/",
+     "checked": "summary only"
+    },
+    {
+     "title": "Supporters and sceptics, NBC News 2024",
+     "url": "https://www.nbcnews.com/science/science-news/animal-consciousness-scientists-push-new-paradigm-rcna148213",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "future-people",
+   "order": 36,
+   "field": "philosophy",
+   "check": "expert judgement",
+   "title": "How much should we count people not yet born?",
+   "summary": "One small percentage shapes how much governments spend to prevent future climate harm.",
+   "whyItMatters": "It changes how much is spent now on climate, nuclear waste and pandemics.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "The social discount rate says how much less a benefit is worth because it comes later. A survey of more than 200 experts found recommendations from 0 to 10 percent, though most could accept 2 percent.",
+    "A 2023 survey found that philosophers and economists largely agree on about 2 percent, for different reasons. Philosophers are less willing to discount people simply for living later. Agreement on a number is not a justification for it."
+   ],
+   "wouldSettle": [
+    "Each argument is written out so that its moral and factual premises are separate.",
+    "Specialists on both sides agree which premise they reject.",
+    "People from low-income and climate-exposed countries take part, not only experts from rich ones."
+   ],
+   "wouldNotCount": "The market interest rate on its own. It shows what people do, not what they owe each other.",
+   "firstStep": "Write the case for 0 percent and the case for 2 percent as numbered premises, and mark the first point where they part.",
+   "sources": [
+    {
+     "title": "Discounting disentangled, LSE",
+     "url": "https://www.lse.ac.uk/granthaminstitute/publication/discounting-disentangled",
+     "checked": "summary only"
+    },
+    {
+     "title": "Philosophers and economists compared, CESifo working paper",
+     "url": "https://www.cesifo.org/DocDL/cesifo1_wp9930.pdf",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "faces",
+   "order": 37,
+   "field": "psychology",
+   "check": "new evidence",
+   "title": "Do faces show the same feelings everywhere?",
+   "summary": "Millions of videos suggest much in common. Studies in small societies suggest less.",
+   "whyItMatters": "Software that claims to read emotion from faces is already being sold.",
+   "place": "Kunene, Namibia",
+   "region": "Africa",
+   "coordinates": [
+    -18.1,
+    13.8
+   ],
+   "known": [
+    "In 2021 Alan Cowen and colleagues used machine learning on about 6 million videos from 144 countries. They reported that about 70 percent of the links between expressions and situations were shared across world regions.",
+    "Maria Gendron and colleagues found that Himba participants in Namibia did not sort faces into the expected “universal” groups. Lisa Feldman Barrett and others argue that a face does not map one to one onto a feeling."
+   ],
+   "wouldSettle": [
+    "The same people are studied both ways: in daily life, and with open questions that do not suggest emotion words.",
+    "Communities with little outside media are included as partners in the research.",
+    "Faces are compared with what people report feeling, not with a label chosen by the researcher."
+   ],
+   "wouldNotCount": "Asking people to match a posed face to a short list of words. The list does part of the work.",
+   "firstStep": "Compare studies that offered a list of words with studies that did not, and measure how far agreement drops.",
+   "sources": [
+    {
+     "title": "Sixteen facial expressions, Nature 2021",
+     "url": "https://www.nature.com/articles/s41586-020-3037-7",
+     "checked": "summary only"
+    },
+    {
+     "title": "Emotion Perception in Hadza Hunter-Gatherers, 2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7051983",
+     "doi": "10.1038/s41598-020-60257-2",
+     "checked": "full text"
+    },
+    {
+     "title": "Emotion perception, Himba study, author page",
+     "url": "https://nmr.mgh.harvard.edu/publications/journal_articles/2767",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "review",
+     "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+   ]
+  },
+  {
+   "id": "friendship-bench",
+   "order": 38,
+   "field": "psychology",
+   "check": "new evidence",
+   "title": "Can trained neighbours treat depression as well as clinics do?",
+   "summary": "A bench in Zimbabwe gave striking results. How far do they travel, and how long do they last?",
+   "whyItMatters": "The WHO estimates that over 75 percent of people with mental disorders in low- and middle-income countries get no treatment.",
+   "place": "Harare, Zimbabwe",
+   "region": "Africa",
+   "coordinates": [
+    -17.8,
+    31
+   ],
+   "known": [
+    "In a 2016 trial at 24 clinics in Harare, trained lay health workers offered six sessions of problem-solving talk. After six months, 14 percent of that group still had symptoms of depression, against 50 percent of those given standard care.",
+    "The trial followed people for six months only. A 2023 trial in rural Zimbabwe found no effect of the programme on HIV treatment outcomes. The comparison was with usual care, not with specialists."
+   ],
+   "wouldSettle": [
+    "A trial compares trained neighbours directly with professional care.",
+    "People are followed for at least two years.",
+    "The result holds in at least two other countries when local teams run the programme."
+   ],
+   "wouldNotCount": "Improvement with no comparison group. Many people recover with time.",
+   "firstStep": "Gather every trial of lay-delivered talking therapy that followed people for more than a year.",
+   "sources": [
+    {
+     "title": "The 2016 trial, London School of Hygiene & Tropical Medicine",
+     "url": "https://researchonline.lshtm.ac.uk/id/eprint/3429607",
+     "checked": "summary only"
+    },
+    {
+     "title": "The 2023 rural trial, PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37440230/",
+     "checked": "summary only"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "prebunking",
+   "order": 39,
+   "field": "psychology",
+   "check": "rerun the code",
+   "title": "Can people be vaccinated against misinformation?",
+   "summary": "Short warnings help people spot tricks. They may also make people doubt the truth.",
+   "whyItMatters": "Google has already shown these videos to millions of people.",
+   "place": "Worldwide",
+   "region": "Worldwide",
+   "coordinates": null,
+   "known": [
+    "In 2022 Jon Roozenbeek and colleagues tested short videos about manipulation tricks, including a field study on YouTube. Viewers became somewhat better at recognising the tricks about a day later.",
+    "Ariana Modirrousta-Galian and Philip Higham re-analysed five studies of two such games and found that players mostly became more suspicious of all news. A later analysis of 33 experiments found real improvement without added suspicion."
+   ],
+   "wouldSettle": [
+    "Both teams analyse the same open data with one agreed method.",
+    "True and false items are chosen by someone outside both teams.",
+    "The effect is measured on what people share, months later, in several countries."
+   ],
+   "wouldNotCount": "Better scores on fake items alone. Someone who doubts everything would get full marks.",
+   "firstStep": "Put the 33 experiments and the five game studies side by side, and find which choices of test items explain the gap.",
+   "sources": [
+    {
+     "title": "Inoculation videos, Science Advances 2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9401631",
+     "doi": "10.1126/sciadv.abo6254",
+     "checked": "full text"
+    },
+    {
+     "title": "Re-analysis of the games, 2023",
+     "url": "https://eprints.soton.ac.uk/475360/",
+     "checked": "summary only"
+    },
+    {
+     "title": "Analysis of 33 experiments, University of Bristol",
+     "url": "https://research-information.bris.ac.uk/en/publications/a-signal-detection-theory-meta-analysis-of-psychological-inoculat/",
+     "checked": "summary only"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "review",
+     "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+   ]
+  },
+  {
+   "id": "scarcity",
+   "order": 40,
+   "field": "psychology",
+   "check": "new evidence",
+   "title": "Does being poor use up mental capacity?",
+   "summary": "Farmers scored lower before harvest than after. Repeat tests have been mixed.",
+   "whyItMatters": "It changes how aid, benefits and deadlines should be designed.",
+   "place": "India",
+   "region": "Asia",
+   "coordinates": [
+    11.1,
+    78.7
+   ],
+   "known": [
+    "In 2013 Anandi Mani and colleagues reported that Indian sugarcane farmers did worse on thinking tests before harvest, when money was short, than after it. They argued that money worries take up attention.",
+    "A study of Vietnamese shopkeepers did not find the overall effect. In 2021 a team repeated 20 studies from the wider research on scarcity, with some clear successes and some clear failures."
+   ],
+   "wouldSettle": [
+    "A large study follows the same families through lean and good months in several countries.",
+    "Hunger, sleep, stress and practice at the test are measured separately.",
+    "A cash payment at a random time changes the scores as predicted."
+   ],
+   "wouldNotCount": "Comparing poor people with rich people. Schooling, health and test practice differ too.",
+   "firstStep": "Find cash-transfer trials that paid people at random times and also measured attention or memory.",
+   "sources": [
+    {
+     "title": "Poverty Impedes Cognitive Function, Science 2013",
+     "url": "https://collaborate.princeton.edu/en/publications/poverty-impedes-cognitive-function/",
+     "checked": "summary only"
+    },
+    {
+     "title": "Study of retailers in Vietnam",
+     "url": "https://assets.publishing.service.gov.uk/media/57a0895fe5274a27b2000049/61056_Vietnam_retailers.pdf",
+     "checked": "summary only"
+    },
+    {
+     "title": "Twenty scarcity studies repeated, PNAS 2021",
+     "url": "https://doi.org/10.1073/pnas.2103313118",
+     "doi": "10.1073/pnas.2103313118",
+     "checked": "full text"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-25",
+     "by": "Claude",
+     "type": "review",
+     "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+   ]
+  }
+ ]
+}

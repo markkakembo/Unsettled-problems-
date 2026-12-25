@@ -1,0 +1,39 @@
+{
+  "id": "fiction-empathy",
+  "order": 12,
+  "field": "literature",
+  "check": "new evidence",
+  "title": "Does reading literary fiction help you read people?",
+  "summary": "A famous 2013 result has been repeated by some teams and not by others.",
+  "whyItMatters": "Reading programmes in some schools and prisons rest on this hope.",
+  "place": "New York, USA",
+  "region": "Americas",
+  "coordinates": [
+    40.7,
+    -74
+  ],
+  "known": [
+    "Kidd and Castano reported that a short literary passage improved scores on a test of reading emotions from eyes. Three groups led by Panero, with 792 participants, found no such benefit.",
+    "Van Kuijk and colleagues did find a similar effect in 2018, but their pooled estimate across replications was small and not significant."
+  ],
+  "wouldSettle": [
+    "A preregistered study is large enough to detect a small effect.",
+    "It uses more than one measure of understanding others.",
+    "It tests months of reading, not only one short passage."
+  ],
+  "wouldNotCount": "Surveys showing that keen readers are more empathetic. Empathetic people may simply read more.",
+  "firstStep": "Work out the sample size needed for the pooled effect. It will show which past studies could have found it.",
+  "sources": [
+    {
+      "title": "Panero et al. 2016",
+      "url": "https://www.gwern.net/doc/culture/2016-panero.pdf",
+      "checked": "summary only"
+    },
+    {
+      "title": "Van Kuijk et al. 2018, Erasmus University",
+      "url": "https://pure.eur.nl/en/publications/the-effect-of-reading-a-short-passage-of-literary-fiction-on-theo/",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

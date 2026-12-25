@@ -1,0 +1,39 @@
+{
+  "id": "implicit-bias",
+  "order": 23,
+  "field": "psychology",
+  "check": "new evidence",
+  "title": "If you change implicit bias, does behaviour change?",
+  "summary": "492 studies later, the link has not shown up.",
+  "whyItMatters": "Companies and police forces buy training based on the link.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Forscher and colleagues pooled 492 studies with 87,418 participants. Implicit measures can be shifted, but those shifts did not explain changes in what people said or did.",
+    "That may mean the link is absent. It may also mean that behaviour was measured too briefly or too narrowly to see it."
+  ],
+  "wouldSettle": [
+    "The change in the implicit measure is large and lasts for weeks.",
+    "Behaviour is observed in a real setting and chosen in advance.",
+    "The study could detect a small link, so finding none would mean something."
+  ],
+  "wouldNotCount": "A training course that improves scores on the implicit test itself.",
+  "firstStep": "List the pooled studies that measured real behaviour more than a day later. The number will be telling.",
+  "sources": [
+    {
+      "title": "Forscher et al. 2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6687518/",
+      "doi": "10.1037/pspa0000160",
+      "checked": "full text"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "review",
+      "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+  ]
+}

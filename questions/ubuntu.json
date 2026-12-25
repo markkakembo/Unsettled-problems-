@@ -1,0 +1,49 @@
+{
+  "id": "ubuntu",
+  "order": 18,
+  "field": "philosophy",
+  "check": "expert judgement",
+  "title": "Can ubuntu ground individual rights?",
+  "summary": "If a person is a person through others, what protects the person from the others?",
+  "whyItMatters": "It shapes how African courts and constitutions balance person and community.",
+  "place": "Johannesburg, South Africa",
+  "region": "Africa",
+  "coordinates": [
+    -26.2,
+    28
+  ],
+  "known": [
+    "Thaddeus Metz built a moral theory from ubuntu in which right action honours relationships of shared life and care. He argues that it supports human rights.",
+    "Anthony Oyowe replies that making room for individual freedom changes the theory so much that it stops being communal. Motsamai Molefe raises a related problem about what we owe to ourselves and those close to us."
+  ],
+  "wouldSettle": [
+    "The theory is stated as explicit principles, fixed in advance.",
+    "It is applied to hard cases chosen by its critics.",
+    "Scholars of African philosophy, including critics, judge whether the answers follow and whether the result is still ubuntu."
+  ],
+  "wouldNotCount": "Showing that ubuntu and rights are both good things, or defining ubuntu so broadly that nothing conflicts with it.",
+  "firstStep": "Write Metz’s principle and Oyowe’s objection as numbered premises, then mark the exact step they dispute.",
+  "sources": [
+    {
+      "title": "Metz, Toward an African moral theory, PhilArchive",
+      "url": "https://philarchive.org/archive/METTAA",
+      "checked": "summary only"
+    },
+    {
+      "title": "Oyowe, African Human Rights Law Journal",
+      "url": "https://www.ahrlj.up.ac.za/oyowe-a-o",
+      "checked": "summary only"
+    },
+    {
+      "title": "Metz’s 2014 reply",
+      "url": "https://www.ahrlj.up.ac.za/metz-t-2014",
+      "checked": "summary only"
+    },
+    {
+      "title": "Molefe on partiality",
+      "url": "https://philarchive.org/archive/MOLREA-3",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

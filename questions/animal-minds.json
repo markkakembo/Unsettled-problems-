@@ -1,0 +1,36 @@
+{
+  "id": "animal-minds",
+  "order": 35,
+  "field": "philosophy",
+  "check": "new evidence",
+  "title": "Which animals can feel?",
+  "summary": "Scientists now call insect experience a realistic possibility. Others see no decisive evidence.",
+  "whyItMatters": "Farming and fishing affect enormous numbers of these animals every year.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "The New York Declaration on Animal Consciousness of April 2024 says there is at least a realistic possibility of conscious experience in fish, octopuses, crustaceans and insects. It points to behaviour, such as anxious crayfish that calm down when given medication.",
+    "The neuroscientist Hakwan Lau has said there is no decisive evidence so far. Behaviour that looks like feeling might happen without any experience."
+  ],
+  "wouldSettle": [
+    "Researchers agree on tasks that people can do only when they are conscious of what they see or feel.",
+    "The tasks are adapted for several distant species, with predictions written down first.",
+    "Simple robots built to imitate the behaviour fail the same tasks."
+  ],
+  "wouldNotCount": "An animal pulling away from harm. Reflexes do that too.",
+  "firstStep": "List the behaviours cited in the declaration, and mark which ones people can also do unconsciously.",
+  "sources": [
+    {
+      "title": "Report on the declaration, Quanta Magazine 2024",
+      "url": "https://www.quantamagazine.org/insects-and-other-animals-have-consciousness-experts-declare-20240419/",
+      "checked": "summary only"
+    },
+    {
+      "title": "Supporters and sceptics, NBC News 2024",
+      "url": "https://www.nbcnews.com/science/science-news/animal-consciousness-scientists-push-new-paradigm-rcna148213",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

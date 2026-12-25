@@ -1,0 +1,53 @@
+{
+  "id": "rongorongo",
+  "order": 29,
+  "field": "literature",
+  "check": "new evidence",
+  "title": "Did Rapa Nui invent writing on its own?",
+  "summary": "If so, it joins a very short list of places on Earth.",
+  "whyItMatters": "Writing was invented from nothing only a handful of times in human history.",
+  "place": "Rapa Nui, Chile",
+  "region": "Pacific",
+  "coordinates": [
+    -27.1,
+    -109.3
+  ],
+  "known": [
+    "Rongorongo is an unread script carved on wooden tablets from Rapa Nui, also called Easter Island. A 2024 study dated four tablets. The wood of one was most likely cut between about 1493 and 1509, long before Europeans arrived in the 1720s. Two others most likely date to the nineteenth century, and the last to between 1694 and 1840.",
+    "The date shows when the tree died, not when it was carved. The wood of the early tablet is identified as a tree from southeastern Africa, so it may have drifted in or come from a European ship. One early tablet is also a sample of one."
+  ],
+  "wouldSettle": [
+    "More tablets are dated, and at least one more is securely older than European contact.",
+    "A method dates the carving itself, or shows that the wood was carved while fresh.",
+    "Curators and the Rapa Nui community approve the sampling."
+  ],
+  "wouldNotCount": "The look of the signs, or old wood with no evidence of when it was carved.",
+  "firstStep": "List the surviving tablets, their wood species and whether each has been dated.",
+  "sources": [
+    {
+      "title": "New radiocarbon dates on rongorongo, Scientific Reports 2024",
+      "url": "https://doi.org/10.1038/s41598-024-53063-7",
+      "doi": "10.1038/s41598-024-53063-7",
+      "checked": "full text"
+    },
+    {
+      "title": "Summary, Archaeology magazine",
+      "url": "https://archaeology.org/news/2024/02/09/240212-rongorongo-tablet-glyph/",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "correction",
+      "note": "The dates of the other three tablets were too simple. The full paper gives a wider range for tablet C, and sets aside later ranges for tablets A and B because they fall after the tablets were collected."
+    },
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "correction",
+      "note": "Added the identification of the early tablet’s wood, which makes its history harder to read."
+    }
+  ]
+}

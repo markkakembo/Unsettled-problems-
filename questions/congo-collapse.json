@@ -1,0 +1,52 @@
+{
+  "id": "congo-collapse",
+  "order": 4,
+  "field": "history",
+  "check": "new evidence",
+  "title": "What emptied the Congo rainforest around 400 to 600 CE?",
+  "summary": "Dated sites thin out sharply, and the cause is unknown.",
+  "whyItMatters": "It is a test of how forest societies break and recover, in the world’s second-largest rainforest.",
+  "place": "Congo Basin",
+  "region": "Africa",
+  "coordinates": [
+    0,
+    22
+  ],
+  "known": [
+    "Seidensticker and colleagues combined 1,149 radiocarbon dates from 726 sites in the Congo rainforest. They found two busy periods separated by a widespread population collapse between 400 and 600 CE, with resettlement centuries later.",
+    "The collapse coincides with a wetter climate. The authors raised a long epidemic as a possibility, and one of them has said there is no firm evidence for it."
+  ],
+  "wouldSettle": [
+    "Ancient pathogen DNA, or its absence in well-preserved remains, tests the epidemic idea directly.",
+    "New dates from poorly surveyed areas show the gap is not just a gap in digging.",
+    "The cause predicts where people should have survived, and they did."
+  ],
+  "wouldNotCount": "A climate curve that lines up with the dates, on its own.",
+  "firstStep": "Use the authors’ open code to test how far uneven survey coverage alone could create the gap.",
+  "sources": [
+    {
+      "title": "Seidensticker et al. 2021, Science Advances",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7880602",
+      "doi": "10.1126/sciadv.abd8352",
+      "checked": "full text"
+    },
+    {
+      "title": "Data and code, Zenodo",
+      "url": "https://zenodo.org/records/4394894",
+      "checked": "summary only"
+    },
+    {
+      "title": "Authors on the epidemic idea, EurekAlert",
+      "url": "https://www.eurekalert.org/news-releases/884813",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "review",
+      "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+  ]
+}

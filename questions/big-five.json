@@ -1,0 +1,48 @@
+{
+  "id": "big-five",
+  "order": 20,
+  "field": "psychology",
+  "check": "new evidence",
+  "title": "Is the Big Five human nature, or a product of who was asked?",
+  "summary": "The five traits blur in face-to-face surveys outside rich countries.",
+  "whyItMatters": "The test is used worldwide, including with groups it was never checked on.",
+  "place": "Tsimane territory, Bolivia",
+  "region": "Americas",
+  "coordinates": [
+    -15,
+    -66.9
+  ],
+  "known": [
+    "Laajaj and colleagues studied 94,751 people surveyed face to face in 23 low- and middle-income countries. Standard questions often failed to measure the intended traits, though internet samples from the same countries looked much better.",
+    "Among the Tsimane of Bolivia, Gurven’s team found two broad factors instead of five. Is that a different personality structure, or a questionnaire that does not work there?"
+  ],
+  "wouldSettle": [
+    "Personality items are built from local descriptions in several non-industrial societies.",
+    "The habit of agreeing with every question is measured and removed.",
+    "Ratings by others give the same structure as self-ratings."
+  ],
+  "wouldNotCount": "Translating a Western questionnaire once more.",
+  "firstStep": "Reanalyse the open survey data to see how much structure returns once agreeing-with-everything is removed.",
+  "sources": [
+    {
+      "title": "Laajaj et al. 2019, Science Advances, PubMed record",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31309152/",
+      "doi": "10.1126/sciadv.aaw5226",
+      "checked": "full text"
+    },
+    {
+      "title": "Gurven et al. 2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4104167",
+      "doi": "10.1037/a0030841",
+      "checked": "full text"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "review",
+      "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+  ]
+}

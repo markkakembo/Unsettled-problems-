@@ -1,0 +1,49 @@
+{
+  "id": "prebunking",
+  "order": 39,
+  "field": "psychology",
+  "check": "rerun the code",
+  "title": "Can people be vaccinated against misinformation?",
+  "summary": "Short warnings help people spot tricks. They may also make people doubt the truth.",
+  "whyItMatters": "Google has already shown these videos to millions of people.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "In 2022 Jon Roozenbeek and colleagues tested short videos about manipulation tricks, including a field study on YouTube. Viewers became somewhat better at recognising the tricks about a day later.",
+    "Ariana Modirrousta-Galian and Philip Higham re-analysed five studies of two such games and found that players mostly became more suspicious of all news. A later analysis of 33 experiments found real improvement without added suspicion."
+  ],
+  "wouldSettle": [
+    "Both teams analyse the same open data with one agreed method.",
+    "True and false items are chosen by someone outside both teams.",
+    "The effect is measured on what people share, months later, in several countries."
+  ],
+  "wouldNotCount": "Better scores on fake items alone. Someone who doubts everything would get full marks.",
+  "firstStep": "Put the 33 experiments and the five game studies side by side, and find which choices of test items explain the gap.",
+  "sources": [
+    {
+      "title": "Inoculation videos, Science Advances 2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9401631",
+      "doi": "10.1126/sciadv.abo6254",
+      "checked": "full text"
+    },
+    {
+      "title": "Re-analysis of the games, 2023",
+      "url": "https://eprints.soton.ac.uk/475360/",
+      "checked": "summary only"
+    },
+    {
+      "title": "Analysis of 33 experiments, University of Bristol",
+      "url": "https://research-information.bris.ac.uk/en/publications/a-signal-detection-theory-meta-analysis-of-psychological-inoculat/",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "review",
+      "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+  ]
+}

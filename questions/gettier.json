@@ -1,0 +1,36 @@
+{
+  "id": "gettier",
+  "order": 16,
+  "field": "philosophy",
+  "check": "new evidence",
+  "title": "Do people everywhere mean the same thing by “knowing”?",
+  "summary": "Early studies said no. Larger ones mostly say yes, with loose ends.",
+  "whyItMatters": "If “knowing” differs by culture, so may the standards of courts and science.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Gettier cases are stories in which someone has a justified true belief that does not seem to be knowledge. In 2001 Weinberg, Nichols and Stich reported cultural differences in how people judge them, and later studies failed to repeat that.",
+    "A 2024 study of 4,724 people in 19 regions found the usual judgement again, but noted that it may also depend on features of the story unrelated to knowledge."
+  ],
+  "wouldSettle": [
+    "Stories are written within each culture, not only translated from English.",
+    "Languages with several verbs for “know” are included and analysed separately.",
+    "The story features that shift answers are predicted in advance."
+  ],
+  "wouldNotCount": "More samples of university students answering the same translated story.",
+  "firstStep": "Reanalyse the 2024 data to find which story features moved answers the most.",
+  "sources": [
+    {
+      "title": "2024 Registered Replication Report, Maastricht University",
+      "url": "https://cris.maastrichtuniversity.nl/en/publications/registered-replication-report-a-large-multilab-cross-cultural-con/",
+      "checked": "summary only"
+    },
+    {
+      "title": "Gonnerman et al. 2023, US and India",
+      "url": "https://link.springer.com/article/10.1007/s13164-021-00586-x",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

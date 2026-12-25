@@ -1,0 +1,44 @@
+{
+  "id": "indus",
+  "order": 25,
+  "field": "history",
+  "check": "rerun the code",
+  "title": "Is the Indus script writing at all?",
+  "summary": "Thousands of seals from one of the first great city cultures, and no agreement that they spell anything.",
+  "whyItMatters": "Between one and six million people are thought to have lived in this culture. We cannot read a word of theirs.",
+  "place": "Mohenjo-daro, Pakistan",
+  "region": "Asia",
+  "coordinates": [
+    27.3,
+    68.1
+  ],
+  "known": [
+    "In 2004 Farmer, Sproat and Witzel argued that the signs do not record language. In 2009 Rao and colleagues replied in Science that the order of the signs behaves more like language than like other systems. The two sides then disputed whether that comparison was fair.",
+    "In January 2025 the Indian state of Tamil Nadu offered one million US dollars for a decipherment that archaeologists accept. Several recent claims have reached the press, and at least one was still an unreviewed preprint when reported."
+  ],
+  "wouldSettle": [
+    "A test separates known writing from known non-writing, such as heraldry and makers’ marks, on examples held back in advance.",
+    "Both sides agree beforehand on which comparison systems are fair.",
+    "The Indus signs are then scored once, and the result is published whichever way it falls."
+  ],
+  "wouldNotCount": "A reading of a few seals in a favourite language, or a statistic tried only against invented data.",
+  "firstStep": "Collect short non-linguistic sign systems with a similar number of signs, and publish the set for both sides to criticise.",
+  "sources": [
+    {
+      "title": "Rao and colleagues, Science 2009, author copy",
+      "url": "https://homes.cs.washington.edu/~rao/ScienceIndus.pdf",
+      "checked": "summary only"
+    },
+    {
+      "title": "Critique and context, Language Log",
+      "url": "https://languagelog.ldc.upenn.edu/nll/?p=1374",
+      "checked": "summary only"
+    },
+    {
+      "title": "The 2025 prize, Scroll.in",
+      "url": "https://scroll.in/latest/1077596/tamil-nadu-announces-1-million-prize-for-deciphering-indus-valley-civilisation-script",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

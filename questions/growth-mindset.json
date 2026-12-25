@@ -1,0 +1,50 @@
+{
+  "id": "growth-mindset",
+  "order": 22,
+  "field": "psychology",
+  "check": "rerun the code",
+  "title": "Who, if anyone, does growth mindset training help?",
+  "summary": "Two teams reviewed the evidence in the same period and disagreed.",
+  "whyItMatters": "School systems in many countries have paid for it.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "A US study of 12,490 ninth-graders found that a session of under an hour raised grades for lower-achieving students.",
+    "Macnamara and Burgoyne pooled 63 studies and found a small average effect of 0.05, which fell to 0.02 in the best six and was no longer reliable. Burnette and colleagues found benefits in the groups each study had targeted, and critics answer that some of those groups may have been chosen after the fact."
+  ],
+  "wouldSettle": [
+    "Both teams agree one list of studies and one quality score.",
+    "Groups named in advance are separated from groups chosen later.",
+    "A new trial in the predicted group confirms the size of the benefit."
+  ],
+  "wouldNotCount": "An average across all students, or a benefit in a group picked after seeing the results.",
+  "firstStep": "Code every study in both reviews for whether its target group was registered beforehand.",
+  "sources": [
+    {
+      "title": "Commentary on the two reviews",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10495100/",
+      "doi": "10.1037/bul0000384",
+      "checked": "full text"
+    },
+    {
+      "title": "Macnamara and Burgoyne, PubMed record",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36326645/",
+      "checked": "summary only"
+    },
+    {
+      "title": "Yeager et al. 2019, Nature",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6786290",
+      "doi": "10.1038/s41586-019-1466-y",
+      "checked": "full text"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "review",
+      "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+  ]
+}

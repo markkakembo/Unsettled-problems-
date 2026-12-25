@@ -1,0 +1,52 @@
+{
+  "id": "faces",
+  "order": 37,
+  "field": "psychology",
+  "check": "new evidence",
+  "title": "Do faces show the same feelings everywhere?",
+  "summary": "Millions of videos suggest much in common. Studies in small societies suggest less.",
+  "whyItMatters": "Software that claims to read emotion from faces is already being sold.",
+  "place": "Kunene, Namibia",
+  "region": "Africa",
+  "coordinates": [
+    -18.1,
+    13.8
+  ],
+  "known": [
+    "In 2021 Alan Cowen and colleagues used machine learning on about 6 million videos from 144 countries. They reported that about 70 percent of the links between expressions and situations were shared across world regions.",
+    "Maria Gendron and colleagues found that Himba participants in Namibia did not sort faces into the expected “universal” groups. Lisa Feldman Barrett and others argue that a face does not map one to one onto a feeling."
+  ],
+  "wouldSettle": [
+    "The same people are studied both ways: in daily life, and with open questions that do not suggest emotion words.",
+    "Communities with little outside media are included as partners in the research.",
+    "Faces are compared with what people report feeling, not with a label chosen by the researcher."
+  ],
+  "wouldNotCount": "Asking people to match a posed face to a short list of words. The list does part of the work.",
+  "firstStep": "Compare studies that offered a list of words with studies that did not, and measure how far agreement drops.",
+  "sources": [
+    {
+      "title": "Sixteen facial expressions, Nature 2021",
+      "url": "https://www.nature.com/articles/s41586-020-3037-7",
+      "checked": "summary only"
+    },
+    {
+      "title": "Emotion Perception in Hadza Hunter-Gatherers, 2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7051983",
+      "doi": "10.1038/s41598-020-60257-2",
+      "checked": "full text"
+    },
+    {
+      "title": "Emotion perception, Himba study, author page",
+      "url": "https://nmr.mgh.harvard.edu/publications/journal_articles/2767",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "review",
+      "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+  ]
+}

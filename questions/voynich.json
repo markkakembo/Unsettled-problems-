@@ -1,0 +1,39 @@
+{
+  "id": "voynich",
+  "order": 7,
+  "field": "literature",
+  "check": "rerun the code",
+  "title": "Does the Voynich manuscript say anything?",
+  "summary": "It behaves like language in some ways and unlike it in others.",
+  "whyItMatters": "A method that can tell meaning from nonsense would help with every unread script.",
+  "place": "Northern Italy, by its style",
+  "region": "Europe",
+  "coordinates": [
+    45.4,
+    10.5
+  ],
+  "known": [
+    "The manuscript’s script has never been read. In 2025 Michael Greshko published a cipher that can be worked by hand and turns Latin or Italian into text sharing many of the manuscript’s statistical habits.",
+    "He says it is almost certainly not how the manuscript was made. It shows that a cipher is possible, not that there is a message."
+  ],
+  "wouldSettle": [
+    "A reading or generating method is fixed on some pages and tested on others.",
+    "It reproduces features that rival explanations, including meaningless copying, get wrong.",
+    "Any translation can be repeated by someone else using only the written rules."
+  ],
+  "wouldNotCount": "A translation that needs the translator’s judgement at every word.",
+  "firstStep": "Agree a public list of statistical features first, then score cipher, hoax and language models on the same list.",
+  "sources": [
+    {
+      "title": "Greshko 2025, Cryptologia",
+      "url": "https://tandfonline.com/doi/full/10.1080/01611194.2025.2566408",
+      "checked": "summary only"
+    },
+    {
+      "title": "Coverage with the author’s caveats, Live Science",
+      "url": "https://www.livescience.com/archaeology/mysterious-voynich-manuscript-may-be-a-cipher-a-new-study-suggests",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

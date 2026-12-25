@@ -1,0 +1,44 @@
+{
+  "id": "genji",
+  "order": 8,
+  "field": "literature",
+  "check": "rerun the code",
+  "title": "Did one author write all of The Tale of Genji?",
+  "summary": "The last ten chapters read differently. Style can shift with age as well as author.",
+  "whyItMatters": "It is often called the world’s first novel, and a woman wrote it.",
+  "place": "Kyoto, Japan",
+  "region": "Asia",
+  "coordinates": [
+    35,
+    135.8
+  ],
+  "known": [
+    "Readers have long noticed a change in the ten Uji chapters. A 1990s project led by Murakami found that their style does differ, but could not rule out Murasaki Shikibu’s own style changing over time.",
+    "Later work by Tsuchiyama and Murakami found no strong evidence for a second author. Most specialists accept single authorship."
+  ],
+  "wouldSettle": [
+    "A method first separates known authors of the period from each other.",
+    "It also measures how much one author drifts across a long career.",
+    "The Uji gap is then placed on that scale, with an error range."
+  ],
+  "wouldNotCount": "A significant difference between chapters with no measure of normal drift.",
+  "firstStep": "Build the drift scale from long works of undisputed authorship before touching Genji.",
+  "sources": [
+    {
+      "title": "Quantitative analysis of the authorship problem, De Gruyter",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110763560-014/html",
+      "checked": "summary only"
+    },
+    {
+      "title": "Murakami project summary, KAKEN",
+      "url": "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-06451163",
+      "checked": "summary only"
+    },
+    {
+      "title": "Tsuchiyama project, KAKEN",
+      "url": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-19K20627",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

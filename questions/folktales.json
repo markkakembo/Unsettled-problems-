@@ -1,0 +1,36 @@
+{
+  "id": "folktales",
+  "order": 31,
+  "field": "literature",
+  "check": "rerun the code",
+  "title": "Are some folktales older than writing?",
+  "summary": "One study traces a tale of a smith and a devil to the Bronze Age.",
+  "whyItMatters": "Stories could be a record of the past where no writing or ruins survive.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Sara Graça da Silva and Jamshid Tehrani compared 275 magic tales across Indo-European languages, treating stories as if they were inherited. They concluded that “The Smith and the Devil” may go back to the Bronze Age.",
+    "Stories also spread between neighbours, and there is little early evidence to check against. The study covers one language family, so most of the world’s storytelling is untested."
+  ],
+  "wouldSettle": [
+    "The method recovers the known age of tales whose history is documented.",
+    "It separates inheritance from borrowing on simulated stories where the truth is known.",
+    "It is repeated on a second language family, such as Bantu or Austronesian."
+  ],
+  "wouldNotCount": "Two similar stories in distant places. People can invent the same plot twice.",
+  "firstStep": "Simulate tales that spread only by borrowing, and see how often the method still calls them ancient.",
+  "sources": [
+    {
+      "title": "Ancient roots of Indo-European folktales, Durham University",
+      "url": "https://durham-repository.worktribe.com/output/1393906",
+      "checked": "summary only"
+    },
+    {
+      "title": "Report, Science News",
+      "url": "https://www.sciencenews.org/article/no-fairy-tale-origins-some-famous-stories-go-back-thousands-years?tgt=nr",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

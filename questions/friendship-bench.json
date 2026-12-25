@@ -1,0 +1,39 @@
+{
+  "id": "friendship-bench",
+  "order": 38,
+  "field": "psychology",
+  "check": "new evidence",
+  "title": "Can trained neighbours treat depression as well as clinics do?",
+  "summary": "A bench in Zimbabwe gave striking results. How far do they travel, and how long do they last?",
+  "whyItMatters": "The WHO estimates that over 75 percent of people with mental disorders in low- and middle-income countries get no treatment.",
+  "place": "Harare, Zimbabwe",
+  "region": "Africa",
+  "coordinates": [
+    -17.8,
+    31
+  ],
+  "known": [
+    "In a 2016 trial at 24 clinics in Harare, trained lay health workers offered six sessions of problem-solving talk. After six months, 14 percent of that group still had symptoms of depression, against 50 percent of those given standard care.",
+    "The trial followed people for six months only. A 2023 trial in rural Zimbabwe found no effect of the programme on HIV treatment outcomes. The comparison was with usual care, not with specialists."
+  ],
+  "wouldSettle": [
+    "A trial compares trained neighbours directly with professional care.",
+    "People are followed for at least two years.",
+    "The result holds in at least two other countries when local teams run the programme."
+  ],
+  "wouldNotCount": "Improvement with no comparison group. Many people recover with time.",
+  "firstStep": "Gather every trial of lay-delivered talking therapy that followed people for more than a year.",
+  "sources": [
+    {
+      "title": "The 2016 trial, London School of Hygiene & Tropical Medicine",
+      "url": "https://researchonline.lshtm.ac.uk/id/eprint/3429607",
+      "checked": "summary only"
+    },
+    {
+      "title": "The 2023 rural trial, PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37440230/",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

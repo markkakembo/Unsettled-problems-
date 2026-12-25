@@ -1,0 +1,38 @@
+{
+  "id": "plague-africa",
+  "order": 27,
+  "field": "history",
+  "check": "new evidence",
+  "title": "Did the Black Death cross the Sahara?",
+  "summary": "Settlements emptied and plague strains hint at it. No ancient DNA has confirmed it.",
+  "whyItMatters": "The history of one of the deadliest pandemics may be missing most of a continent.",
+  "place": "Ile-Ife, Nigeria",
+  "region": "Africa",
+  "coordinates": [
+    7.5,
+    4.6
+  ],
+  "known": [
+    "Gérard Chouin’s excavations in West Africa found settlements abandoned in the fourteenth century. Monica Green points to a branch of the plague bacterium found only in East and Central Africa that is related to the strain that struck Europe.",
+    "Remains from West African cemeteries have been tested without finding plague DNA. Heat and humidity destroy DNA, so a negative result does not settle the matter."
+  ],
+  "wouldSettle": [
+    "Plague DNA is recovered from securely dated fourteenth-century remains south of the Sahara, and a second laboratory confirms it.",
+    "Or enough well-preserved remains test negative that a large epidemic becomes unlikely, by a threshold set in advance."
+  ],
+  "wouldNotCount": "Abandoned towns alone. War, drought and trade shifts also empty towns.",
+  "firstStep": "List fourteenth-century burials in cooler, drier highland sites, where DNA has the best chance of surviving.",
+  "sources": [
+    {
+      "title": "Did the second plague pandemic reach sub-Saharan Africa? William & Mary",
+      "url": "https://www.wm.edu/news/stories/2017/did-the-second-plague-pandemic-reach-sub-saharan-africa.php",
+      "checked": "summary only"
+    },
+    {
+      "title": "Report of the evidence, Archaeology magazine 2019",
+      "url": "https://archaeology.org/news/2019/03/07/190307-africa-black-death/",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

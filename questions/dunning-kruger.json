@@ -1,0 +1,52 @@
+{
+  "id": "dunning-kruger",
+  "order": 19,
+  "field": "psychology",
+  "check": "rerun the code",
+  "title": "Is the Dunning–Kruger effect real?",
+  "summary": "The famous chart may come mostly from arithmetic.",
+  "whyItMatters": "It is used to dismiss people, often by those who have not seen the critique.",
+  "place": "Ithaca, New York, USA",
+  "region": "Americas",
+  "coordinates": [
+    42.4,
+    -76.5
+  ],
+  "known": [
+    "Low scorers overrate themselves, but a similar chart can appear from random error and from scores that have a floor and a ceiling. Gignac and Zajenkowski made that case in 2020 with 929 people.",
+    "Dunkel and colleagues, using a large national sample, reported that a small but significant effect remains."
+  ],
+  "wouldSettle": [
+    "Ability is measured twice, so error in the first test can be removed.",
+    "A model with no psychological effect is fitted first, and the data must beat it.",
+    "The leftover effect is given as a size, not just as significant."
+  ],
+  "wouldNotCount": "The classic four-bar chart of quartiles.",
+  "firstStep": "Simulate people with no self-insight problem at all, and see how much of the chart appears.",
+  "sources": [
+    {
+      "title": "Gignac and Zajenkowski 2020",
+      "url": "https://www.gwern.net/doc/iq/2020-gignac.pdf",
+      "checked": "summary only"
+    },
+    {
+      "title": "Dunkel et al. 2023, Intelligence",
+      "url": "https://ideas.repec.org/a/eee/intell/v96y2023ics0160289622000988.html",
+      "checked": "summary only"
+    },
+    {
+      "title": "Magnus and Peresetsky 2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8992690",
+      "doi": "10.3389/fpsyg.2022.840180",
+      "checked": "full text"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "review",
+      "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+  ]
+}

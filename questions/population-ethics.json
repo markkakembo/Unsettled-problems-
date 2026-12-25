@@ -1,0 +1,36 @@
+{
+  "id": "population-ethics",
+  "order": 15,
+  "field": "philosophy",
+  "check": "proof checker",
+  "title": "Do the impossibility theorems of population ethics check out?",
+  "summary": "Proofs say no theory of future populations can satisfy us. No machine has checked them, as far as we found.",
+  "whyItMatters": "Climate and family policy both assume an answer about how many people should live.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Gustaf Arrhenius proved that several modest-looking conditions on comparing populations cannot all hold. Teruji Thomas later rebuilt the theorems with explicit premises.",
+    "Parent and Benzmüller encoded the related repugnant conclusion in the Isabelle proof assistant. We found no machine-checked version of Arrhenius’s own theorems."
+  ],
+  "wouldSettle": [
+    "Each theorem is stated in Lean or Isabelle with every premise visible.",
+    "The proof is accepted with no gaps or added axioms.",
+    "A specialist confirms the formal conditions match the published ones."
+  ],
+  "wouldNotCount": "A proof of a simpler theorem under the same name.",
+  "firstStep": "Formalise the first theorem in Thomas’s reconstruction. Search again for existing work before you begin.",
+  "sources": [
+    {
+      "title": "Thomas, Reconstructing Arrhenius’s impossibility theorems",
+      "url": "https://users.ox.ac.uk/~mert2060/webfiles/Reconstructing-Arrhenius-for-web.pdf",
+      "checked": "summary only"
+    },
+    {
+      "title": "Parent and Benzmüller, arXiv",
+      "url": "https://arxiv.org/abs/2308.10686",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

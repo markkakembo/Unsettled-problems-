@@ -1,0 +1,39 @@
+{
+  "id": "meroitic",
+  "order": 2,
+  "field": "history",
+  "check": "rerun the code",
+  "title": "Can Meroitic be read without a bilingual text?",
+  "summary": "We can sound out the language of ancient Kush, but not understand most of it.",
+  "whyItMatters": "Kush was one of Africa’s great states. Its own account of itself is still mostly closed to us.",
+  "place": "Meroë, Sudan",
+  "region": "Africa",
+  "coordinates": [
+    16.9,
+    33.7
+  ],
+  "known": [
+    "The Meroitic script was read in 1911, yet most of the vocabulary and grammar of its roughly 2,000 texts is still unknown. Claude Rilly places the language in the Northern East Sudanic family, alongside Nubian and Nara.",
+    "No bilingual text large enough to unlock it has been found. In 2025 Otten and Anastasopoulos released the first machine-readable corpus and tried aligning it with Late Egyptian."
+  ],
+  "wouldSettle": [
+    "A method recovers the meanings of already accepted Meroitic words that were hidden from it.",
+    "It does so clearly better than guessing by word frequency.",
+    "It then proposes new meanings that specialists find consistent across several texts."
+  ],
+  "wouldNotCount": "Fluent translations from a language model with no hidden-word test.",
+  "firstStep": "Collect the accepted word meanings into one open list, hide a third, and measure a simple baseline.",
+  "sources": [
+    {
+      "title": "Otten and Anastasopoulos 2025, ACL Anthology",
+      "url": "https://aclanthology.org/2025.alp-1.11",
+      "checked": "summary only"
+    },
+    {
+      "title": "Rilly, talk on Meroitic phonology and family, University of Chicago",
+      "url": "https://voices.uchicago.edu/lvc/2024/03/05/claude-rilly-cnrs-ephe-paris-sorbonne-meroitic-phonology-syntax-and-linguistic-family",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

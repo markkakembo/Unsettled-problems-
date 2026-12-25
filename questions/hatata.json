@@ -1,0 +1,39 @@
+{
+  "id": "hatata",
+  "order": 13,
+  "field": "philosophy",
+  "check": "expert judgement",
+  "title": "Who wrote the Hatata of Zera Yacob?",
+  "summary": "Either a landmark of Ethiopian philosophy or a missionary’s invention.",
+  "whyItMatters": "The answer decides whether a founding text of African philosophy is what it says it is.",
+  "place": "Aksum, Ethiopia",
+  "region": "Africa",
+  "coordinates": [
+    14.1,
+    38.7
+  ],
+  "known": [
+    "The Hatata presents itself as the work of a seventeenth-century Ethiopian thinker. In 1920 Carlo Conti Rossini argued that Giusto da Urbino, the Italian missionary who supplied the manuscripts, had written it.",
+    "Claude Sumner and Getatchew Haile defended Ethiopian authorship. Anaïs Wion has argued for Giusto from the manuscripts themselves. An open-access volume in 2024 set the arguments side by side."
+  ],
+  "wouldSettle": [
+    "The text’s language is compared with Giusto’s known Ge’ez and with Ethiopian writers of both centuries.",
+    "Physical and textual evidence from the manuscripts is scored by specialists from both camps.",
+    "Both camps agree beforehand what each finding would mean."
+  ],
+  "wouldNotCount": "Arguments that the ideas are too modern, or too European, for their author.",
+  "firstStep": "Find out whether enough of Giusto’s own Ge’ez survives to compare. If not, say so: that narrows the question.",
+  "sources": [
+    {
+      "title": "In Search of Zär’a Ya‛ǝqob, De Gruyter 2024",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110725810/html",
+      "checked": "summary only"
+    },
+    {
+      "title": "On the origins of the controversy, Cambridge repository",
+      "url": "https://www.repository.cam.ac.uk/items/d5c5469f-1334-4aaa-95cd-c786a5b8cf03",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

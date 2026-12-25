@@ -1,0 +1,44 @@
+{
+  "id": "moral-rules",
+  "order": 34,
+  "field": "philosophy",
+  "check": "rerun the code",
+  "title": "Are any moral rules shared by every culture?",
+  "summary": "Helping kin and returning favours look universal in the records. The records have limits.",
+  "whyItMatters": "Human rights law assumes that some values are common ground.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "Oliver Scott Curry and colleagues read the ethnographies of 60 societies for seven kinds of cooperation, such as helping family and dividing fairly. Almost wherever these appeared, they were described as good. A 2024 study extended the search to 256 societies by machine reading.",
+    "The rules were not equally common: helping family was found in 78 percent of the 60 societies, fairness in dividing things in 15 percent. In the larger study, the machine’s coding agreed only slightly with human readers. Critics also question whether cooperation is all there is to morality. The records were often written by outsiders, and societies rank the same values very differently."
+  ],
+  "wouldSettle": [
+    "The search looks as hard for counterexamples as for matches.",
+    "Readers who do not know the theory code the same passages and agree.",
+    "The findings hold in accounts written by members of the societies themselves."
+  ],
+  "wouldNotCount": "A shared word such as “fair”, without showing that people apply it to the same acts.",
+  "firstStep": "Take one rule and search the open records only for societies that seem to reject it.",
+  "sources": [
+    {
+      "title": "Is It Good to Cooperate? Current Anthropology 2019",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/701478",
+      "checked": "summary only"
+    },
+    {
+      "title": "Moral universals in 256 societies, Heliyon 2024",
+      "url": "https://doaj.org/article/0410aaac106a44aa91c5d2826bb7a886",
+      "doi": "10.1016/j.heliyon.2024.e25940",
+      "checked": "full text"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "correction",
+      "note": "Added how unequal the seven rules are, and the weak agreement between machine and human coding. Both are in the full paper and weaken the claim."
+    }
+  ]
+}

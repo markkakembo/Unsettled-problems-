@@ -1,0 +1,36 @@
+{
+  "id": "theory-graveyard",
+  "order": 17,
+  "field": "philosophy",
+  "check": "expert judgement",
+  "title": "How often do successful scientific theories turn out false?",
+  "summary": "The case against trusting science rests on a list nobody drew at random.",
+  "whyItMatters": "It tells us how far to trust today’s best science.",
+  "place": "Worldwide",
+  "region": "Worldwide",
+  "coordinates": null,
+  "known": [
+    "The pessimistic induction says that past successful theories were mostly wrong, so ours probably are too. Critics reply that its examples were hand-picked.",
+    "Moti Mizrahi has tried random samples and argues that the graveyard of theories may be a myth. Others dispute how those samples were drawn."
+  ],
+  "wouldSettle": [
+    "“Successful”, “theory” and “abandoned” are defined before sampling.",
+    "Theories are drawn at random from a list historians accept as fair.",
+    "Two historians code each one separately, and their agreement is reported."
+  ],
+  "wouldNotCount": "Another list of famous failures, or of famous successes.",
+  "firstStep": "Write the definitions and try them on 20 theories. If two people cannot agree, that is a finding.",
+  "sources": [
+    {
+      "title": "Mizrahi 2016, PhilSci Archive",
+      "url": "https://philsci-archive.pitt.edu/12897",
+      "checked": "summary only"
+    },
+    {
+      "title": "Wray, Discarded theories, Cambridge",
+      "url": "https://www.cambridge.org/core/books/resisting-scientific-realism/discarded-theories/A1ECAFBD68554DD634C05A4A5FBB9DDF",
+      "checked": "summary only"
+    }
+  ],
+  "log": []
+}

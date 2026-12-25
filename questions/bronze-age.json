@@ -1,0 +1,47 @@
+{
+  "id": "bronze-age",
+  "order": 5,
+  "field": "history",
+  "check": "new evidence",
+  "title": "Did drought bring down the Hittite empire?",
+  "summary": "Tree rings show three terrible years at the right moment. Is that a cause?",
+  "whyItMatters": "It tests how much climate alone can do to a powerful state.",
+  "place": "Hattusa, Türkiye",
+  "region": "Asia",
+  "coordinates": [
+    40,
+    34.6
+  ],
+  "known": [
+    "Juniper rings from Gordion show severe drought in about 1198 to 1196 BC, close to when the Hittite capital was abandoned. Manning’s team argues that several bad years in a row could break a state that would survive one.",
+    "The authors do not claim drought acted alone. Other proposed causes include invasion, rebellion, earthquakes and disease."
+  ],
+  "wouldSettle": [
+    "A dated sequence shows food shortage before political breakdown, not after.",
+    "Similar multi-year droughts are checked across earlier centuries, to see how often the empire survived them.",
+    "Neighbouring regions with the same drought and a different outcome are explained."
+  ],
+  "wouldNotCount": "Another record showing it was dry. The open question is cause, not weather.",
+  "firstStep": "List every comparable drought in the same tree-ring record and what happened to the state each time.",
+  "sources": [
+    {
+      "title": "Manning et al. 2023, Nature",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9946833",
+      "doi": "10.1038/s41586-022-05693-y",
+      "checked": "full text"
+    },
+    {
+      "title": "Did climate change help cause the collapse?, Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2023/02/did-climate-change-help-cause-the-bronze-age-to-collapse/",
+      "checked": "summary only"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-25",
+      "by": "Claude",
+      "type": "review",
+      "note": "Compared the main figures taken from the source marked “full text” with that text. They matched. Other statements were not rechecked."
+    }
+  ]
+}
